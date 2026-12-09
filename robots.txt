@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zh140423-stack.github.io/china-dianzan-foundry/sitemap.xml
