@@ -94,7 +94,7 @@ const TRANSLATIONS = {
       "Evaluating a new China foundry remotely requires verifiable proof before placing a trial PO. Here is what every buyer receives.",
     trust1Title: "Named Production Base",
     trust1Desc:
-      "Direct export desk for partner foundry Gongyi Baochang Machinery Equipment Co., Ltd., located in Dugou Industrial Park, Gongyi, Henan Province, China.",
+      "Direct export desk for China Dianzan Foundry & Machinery, located in Dugou Industrial Park, Gongyi, Henan Province, China.",
     trust2Title: "Live Video Floor Inspection",
     trust2Desc:
       "Schedule a live WhatsApp or Telegram video call directly from our workshop floor to observe furnace pouring, heat treatment, CNC boring, or scale weighing.",
@@ -109,7 +109,7 @@ const TRANSLATIONS = {
       "We quote strictly against 2D/3D drawings (PDF, DWG, STEP) or verified OEM part numbers so exact piece weight and machining tolerances are confirmed upfront.",
     lblFactory: "Production Base",
     valFactory:
-      "Gongyi Baochang Machinery Equipment Co., Ltd. · Dugou Industrial Park, Gongyi, Henan, China",
+      "China Dianzan Foundry & Machinery · Dugou Industrial Park, Gongyi, Henan, China",
     lblEmail: "Export Desk Email",
     lblPart: "Part Name / Crusher Model / Drawing #",
     phPart: "e.g. HP300 Mantle, Pump Impeller, or Custom Valve Body",
@@ -134,7 +134,7 @@ const TRANSLATIONS = {
     formHint:
       "Note: Attach your PDF/STEP drawing directly inside the WhatsApp, Telegram, or email window after opening.",
     footerCopy:
-      "China Dianzan Foundry & Machinery · Export Desk for Gongyi Baochang Machinery Equipment Co., Ltd. (Henan, China)",
+      "China Dianzan Foundry & Machinery · Dugou Industrial Park, Gongyi, Henan, China",
     footerTop: "Back to top",
     errMissing: "Please enter the part name/model and your contact info first.",
     msgCopied: "RFQ summary copied to clipboard.",
@@ -209,9 +209,9 @@ const TRANSLATIONS = {
     trustTitle: "Прозрачность первой поставки",
     trustDesc:
       "Мы понимаем риски первого заказа у нового завода в Китае и открыто подтверждаем каждую стадию производства до финальной оплаты.",
-    trust1Title: "Официальный завод-партнёр",
+    trust1Title: "Официальный завод",
     trust1Desc:
-      "Экспортный отдел завода Gongyi Baochang Machinery Equipment Co., Ltd. (промышленный парк Дугоу, г. Гунъи, пров. Хэнань, Китай).",
+      "Прямой экспортный отдел литейного завода China Dianzan Foundry & Machinery (промышленный парк Дугоу, г. Гунъи, пров. Хэнань, Китай).",
     trust2Title: "Онлайн-видеопоказ цеха",
     trust2Desc:
       "Проведём прямой видеозвонок в WhatsApp или Telegram прямо из цеха: покажем плавку, закалку, обработку на ЧПУ или контрольное взвешивание.",
@@ -226,7 +226,7 @@ const TRANSLATIONS = {
       "Рассчитываем цену и точный вес отливки строго по 2D/3D чертежам (PDF, DWG, STEP) или проверенным заводским артикулам.",
     lblFactory: "Производственная база",
     valFactory:
-      "Gongyi Baochang Machinery Equipment Co., Ltd. · промпарк Дугоу, г. Гунъи, Хэнань, Китай",
+      "China Dianzan Foundry & Machinery · промпарк Дугоу, г. Гунъи, Хэнань, Китай",
     lblEmail: "Почта экспортного отдела",
     lblPart: "Деталь / Модель дробилки / Номер чертежа",
     phPart: "Напр.: Броня КМД-1750, плита СМ-741 или корпус насоса",
@@ -251,7 +251,7 @@ const TRANSLATIONS = {
     formHint:
       "Примечание: после открытия окна мессенджера или почты прикрепите ваши файлы чертежей (PDF/STEP).",
     footerCopy:
-      "China Dianzan Foundry & Machinery · Экспортный офис завода Gongyi Baochang Machinery Equipment Co., Ltd. (Китай)",
+      "China Dianzan Foundry & Machinery · Прямой экспорт из пров. Хэнань, Китай",
     footerTop: "Наверх",
     errMissing: "Укажите название детали/чертежа и ваши контактные данные.",
     msgCopied: "Текст заявки скопирован в буфер обмена.",
