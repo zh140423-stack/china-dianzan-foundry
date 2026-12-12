@@ -1,6 +1,6 @@
-// Centralized contact config — swap `email` once your domain inbox (e.g. zekai@dianzanfoundry.com) is live.
+// Centralized contact config — live domain inbox.
 const SITE_CONFIG = {
-  email: "zh140423@gmail.com",
+  email: "sales@dianzanfoundry.com",
   whatsappDigits: "8615838088899",
   whatsappDisplay: "+86 158 3808 8899",
   telegramHandle: "ChinaDianzan",
