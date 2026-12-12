@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://zh140423-stack.github.io/china-dianzan-foundry/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://zh140423-stack.github.io/china-dianzan-foundry/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://zh140423-stack.github.io/china-dianzan-foundry/ru/" />
+    <loc>https://dianzanfoundry.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://zh140423-stack.github.io/china-dianzan-foundry/ru/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://zh140423-stack.github.io/china-dianzan-foundry/ru/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://zh140423-stack.github.io/china-dianzan-foundry/" />
+    <loc>https://dianzanfoundry.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
