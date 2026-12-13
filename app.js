@@ -354,6 +354,7 @@ const TRANSLATIONS = {
     navGallery: "Workshop (14)",
     navTrust: "NDA & QC",
     navRfq: "Direct RFQ",
+    headerEmail: "Email",
     headerWa: "WhatsApp",
     heroTitle: "Wear Castings & CNC Components — Strictly to Your Drawing",
     heroLead:
@@ -480,11 +481,19 @@ const TRANSLATIONS = {
     btnSendEmail: "Email Draft",
     btnSendTg: "Telegram",
     btnCopy: "Copy Text",
+    btnCopyEmail: "Copy",
+    btnCopiedShort: "Copied!",
+    lblWa: "WhatsApp",
+    lblTg: "Telegram",
+    lblPhone: "Direct Phone",
+    defaultEmailSubject: "Quote Request — China Dianzan Foundry",
+    defaultGreeting: "Hello China Dianzan Foundry team, please send your quotation for our crusher wear parts / casting drawing.",
     formHint: "Attach your PDF/DWG/STEP drawing directly inside WhatsApp, Telegram, or email after opening.",
-    errMissing: "Please enter at least your part/model and contact email or WhatsApp.",
-    msgOpened: "Prepared RFQ text and opened your selected channel.",
-    msgCopied: "RFQ specification copied to clipboard.",
-    footerCopy: "China Dianzan Foundry & Machinery · Dugou Industrial Park, Gongyi, Henan, China · sales@dianzanfoundry.com",
+    msgEmailOpened: "Opening your email app for sales@dianzanfoundry.com — or send via:",
+    msgGmailLabel: "Open Gmail Web",
+    msgOpened: "Prepared message and opened your selected channel.",
+    msgCopied: "Specification copied to clipboard.",
+    footerCopy: "China Dianzan Foundry & Machinery · Dugou Industrial Park, Gongyi, Henan, China",
     footerTop: "Back to top",
   },
   ru: {
@@ -495,6 +504,7 @@ const TRANSLATIONS = {
     navGallery: "Фото цеха (14)",
     navTrust: "NDA и контроль",
     navRfq: "Запрос расчёта",
+    headerEmail: "Почта",
     headerWa: "WhatsApp",
     heroTitle: "Износостойкое литьё и ЧПУ обработка — строго по вашим чертежам",
     heroLead:
@@ -621,11 +631,19 @@ const TRANSLATIONS = {
     btnSendEmail: "Открыть в Почте",
     btnSendTg: "Написать в Telegram",
     btnCopy: "Копировать текст",
+    btnCopyEmail: "Копировать",
+    btnCopiedShort: "Скопировано!",
+    lblWa: "WhatsApp",
+    lblTg: "Telegram",
+    lblPhone: "Телефон",
+    defaultEmailSubject: "Запрос расчёта — China Dianzan Foundry",
+    defaultGreeting: "Здравствуйте! Просим рассчитать стоимость и сроки изготовления отливок/броней по нашему запросу.",
     formHint: "После открытия окна прикрепите файл чертежа (PDF/DWG/STEP) прямо в сообщении.",
-    errMissing: "Пожалуйста, укажите деталь/модель и ваш контакт (Email или телефон).",
-    msgOpened: "Текст заявки сформирован, открываем выбранный канал.",
-    msgCopied: "Текст заявки скопирован в буфер обмена.",
-    footerCopy: "China Dianzan Foundry & Machinery · Промпарк Дугоу, г. Гунъи, пров. Хэнань, КНР · sales@dianzanfoundry.com",
+    msgEmailOpened: "Открываем почту на sales@dianzanfoundry.com — или отправьте через:",
+    msgGmailLabel: "Открыть Gmail в браузере",
+    msgOpened: "Сообщение готово, открываем выбранный канал связи.",
+    msgCopied: "Текст запроса скопирован в буфер обмена.",
+    footerCopy: "China Dianzan Foundry & Machinery · Промпарк Дугоу, г. Гунъи, пров. Хэнань, КНР",
     footerTop: "Наверх",
   },
   es: {
@@ -636,6 +654,7 @@ const TRANSLATIONS = {
     navGallery: "Planta (14)",
     navTrust: "NDA y Calidad",
     navRfq: "Cotización",
+    headerEmail: "Email",
     headerWa: "WhatsApp",
     heroTitle: "Repuestos de Desgaste y Piezas CNC — Bajo Plano",
     heroLead:
@@ -762,11 +781,19 @@ const TRANSLATIONS = {
     btnSendEmail: "Abrir Borrador Email",
     btnSendTg: "Telegram",
     btnCopy: "Copiar Texto",
+    btnCopyEmail: "Copiar",
+    btnCopiedShort: "¡Copiado!",
+    lblWa: "WhatsApp",
+    lblTg: "Telegram",
+    lblPhone: "Teléfono Directo",
+    defaultEmailSubject: "Solicitud de Cotización — China Dianzan Foundry",
+    defaultGreeting: "Hola equipo de China Dianzan Foundry, por favor envíennos cotización para nuestros repuestos o planos.",
     formHint: "Adjunte su archivo PDF/DWG/STEP directamente dentro de WhatsApp o su correo.",
-    errMissing: "Por favor indique la pieza/modelo y su contacto de Email o WhatsApp.",
+    msgEmailOpened: "Abriendo correo para sales@dianzanfoundry.com — o envíe desde:",
+    msgGmailLabel: "Abrir Gmail Web",
     msgOpened: "Solicitud preparada en el canal seleccionado.",
     msgCopied: "Texto de cotización copiado.",
-    footerCopy: "China Dianzan Foundry & Machinery · Gongyi, Henan, China · sales@dianzanfoundry.com",
+    footerCopy: "China Dianzan Foundry & Machinery · Gongyi, Henan, China",
     footerTop: "Volver arriba",
   },
   ar: {
@@ -777,6 +804,7 @@ const TRANSLATIONS = {
     navGallery: "معرض المصنع (14)",
     navTrust: "الجودة والسرية",
     navRfq: "طلب عرض سعر",
+    headerEmail: "البريد",
     headerWa: "واتساب",
     heroTitle: "سبائك مقاومة للتآكل وتشغيل CNC — بدقة حسب رسمك الهندسي",
     heroLead:
@@ -905,11 +933,19 @@ const TRANSLATIONS = {
     btnSendEmail: "فتح مسودة بريد إلكتروني",
     btnSendTg: "تيليغرام",
     btnCopy: "نسخ النص",
+    btnCopyEmail: "نسخ",
+    btnCopiedShort: "تم النسخ!",
+    lblWa: "واتساب المباشر",
+    lblTg: "تيليغرام",
+    lblPhone: "الهاتف المباشر",
+    defaultEmailSubject: "طلب عرض سعر — China Dianzan Foundry",
+    defaultGreeting: "مرحباً فريق China Dianzan Foundry، نرجو تزويدنا بعرض سعر لقطع غيار الكسارات أو الرسومات الهندسية.",
     formHint: "أرفق ملف الرسم PDF/DWG/STEP مباشرة داخل نافذة واتساب أو البريد الإلكتروني.",
-    errMissing: "يرجى إدخال اسم القطعة/الطراز وبيانات التواصل (البريد أو الواتساب).",
+    msgEmailOpened: "تم فتح البريد إلى sales@dianzanfoundry.com — أو أرسل عبر:",
+    msgGmailLabel: "فتح Gmail على الويب",
     msgOpened: "تم تجهيز نص الطلب وفتح القناة المختارة.",
     msgCopied: "تم نسخ تفاصيل طلب التسعير.",
-    footerCopy: "China Dianzan Foundry & Machinery · غونغيي، خنان، الصين · sales@dianzanfoundry.com",
+    footerCopy: "China Dianzan Foundry & Machinery · غونغيي، خنان، الصين",
     footerTop: "العودة للأعلى",
   },
 };
@@ -962,6 +998,8 @@ function setLanguage(lang) {
   if (dl) {
     dl.setAttribute("href", resolveAssetPath(SITE_CONFIG.catalogs[lang] || SITE_CONFIG.catalogs.en));
   }
+
+  refreshDirectContactLinks(dict);
 
   const activeVidBtn = document.querySelector(".video-tab.active");
   if (activeVidBtn) {
@@ -1145,8 +1183,44 @@ function initLightbox() {
   });
 }
 
+function refreshDirectContactLinks(dict) {
+  const greeting = encodeURIComponent(dict.defaultGreeting || "");
+  const subject = encodeURIComponent(dict.defaultEmailSubject || "Quote Request — China Dianzan Foundry");
+
+  document.querySelectorAll("[data-config-email-link]").forEach((el) => {
+    el.setAttribute("href", `mailto:${SITE_CONFIG.email}?subject=${subject}&body=${greeting}`);
+    if (!el.querySelector("[data-i18n]")) {
+      el.textContent = SITE_CONFIG.email;
+    }
+  });
+  document.querySelectorAll("[data-config-wa]").forEach((el) => {
+    el.setAttribute("href", `https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${greeting}`);
+  });
+  document.querySelectorAll("[data-config-tg]").forEach((el) => {
+    el.setAttribute("href", `https://t.me/${SITE_CONFIG.telegramHandle}?text=${greeting}`);
+  });
+  document.querySelectorAll("[data-config-tel]").forEach((el) => {
+    el.setAttribute("href", `tel:+${SITE_CONFIG.whatsappDigits}`);
+  });
+}
+
 function initRfqActions() {
   const feedback = document.getElementById("formFeedback");
+
+  function setStatus(msg, gmailHref) {
+    if (!feedback) return;
+    feedback.textContent = msg;
+    feedback.classList.add("ok");
+    if (gmailHref) {
+      const link = document.createElement("a");
+      link.href = gmailHref;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.className = "feedback-link";
+      link.textContent = getDict().msgGmailLabel || "Open Gmail Web";
+      feedback.appendChild(link);
+    }
+  }
 
   function buildPayload() {
     const part = document.getElementById("partName")?.value.trim() || "";
@@ -1157,99 +1231,109 @@ function initRfqActions() {
     const notes = document.getElementById("notes")?.value.trim() || "";
     const dict = getDict();
 
-    if (!part || !contact) {
-      if (feedback) {
-        feedback.textContent = dict.errMissing;
-        feedback.classList.remove("ok");
-      }
-      return null;
+    if (!part && !contact && !qty && !notes) {
+      return {
+        part: dict.defaultEmailSubject || "Crusher Wear Parts",
+        text: `${dict.defaultGreeting}\n• ${dict.lblMaterial || "Alloy"}: ${material}\n• ${dict.lblMarking || "Marking"}: ${marking}`,
+      };
     }
 
-    const lines =
-      currentLang === "ru"
-        ? [
-            "Запрос расчёта (China Dianzan Foundry):",
-            `• Деталь / Модель: ${part}`,
-            `• Материал: ${material}`,
-            `• Клеймение: ${marking}`,
-            `• Объём / Порт: ${qty || "-"}`,
-            `• Контакт: ${contact}`,
-            `• Примечание: ${notes || "-"}`,
-            "(Прикреплю чертёж в следующем сообщении)",
-          ]
-        : [
-            "Drawing Quote Request (China Dianzan Foundry):",
-            `• Part / Model: ${part}`,
-            `• Material: ${material}`,
-            `• Marking: ${marking}`,
-            `• Qty / Port: ${qty || "-"}`,
-            `• Contact: ${contact}`,
-            `• Notes: ${notes || "-"}`,
-            "(Will attach PDF/DWG/STEP drawing next)",
-          ];
+    const linesByLang = {
+      ru: [
+        "Запрос расчёта (China Dianzan Foundry):",
+        `• Деталь / Модель: ${part || "-"}`,
+        `• Материал: ${material}`,
+        `• Клеймение: ${marking}`,
+        `• Объём / Порт: ${qty || "-"}`,
+        `• Контакт: ${contact || "-"}`,
+        `• Примечание: ${notes || "-"}`,
+        "(Прикреплю чертёж в следующем сообщении)",
+      ],
+      es: [
+        "Solicitud de Cotización (China Dianzan Foundry):",
+        `• Pieza / Modelo: ${part || "-"}`,
+        `• Aleación: ${material}`,
+        `• Marcado: ${marking}`,
+        `• Cantidad / Puerto: ${qty || "-"}`,
+        `• Contacto: ${contact || "-"}`,
+        `• Notas: ${notes || "-"}`,
+        "(Adjuntaré el plano PDF/DWG/STEP a continuación)",
+      ],
+      ar: [
+        "طلب عرض سعر (China Dianzan Foundry):",
+        `• القطعة / الطراز: ${part || "-"}`,
+        `• السبيكة: ${material}`,
+        `• العلامة: ${marking}`,
+        `• الكمية / الميناء: ${qty || "-"}`,
+        `• بيانات التواصل: ${contact || "-"}`,
+        `• ملاحظات: ${notes || "-"}`,
+        "(سيتم إرفاق الرسم الهندسي PDF/DWG/STEP)",
+      ],
+    };
 
-    return { part, text: lines.join("\n") };
+    const lines = linesByLang[currentLang] || [
+      "Drawing Quote Request (China Dianzan Foundry):",
+      `• Part / Model: ${part || "-"}`,
+      `• Material: ${material}`,
+      `• Marking: ${marking}`,
+      `• Qty / Port: ${qty || "-"}`,
+      `• Contact: ${contact || "-"}`,
+      `• Notes: ${notes || "-"}`,
+      "(Will attach PDF/DWG/STEP drawing next)",
+    ];
+
+    return { part: part || "Crusher Wear Parts", text: lines.join("\n") };
   }
 
   document.getElementById("sendWaBtn")?.addEventListener("click", () => {
     const payload = buildPayload();
-    if (!payload) return;
-    if (feedback) {
-      feedback.textContent = getDict().msgOpened;
-      feedback.classList.add("ok");
-    }
+    setStatus(getDict().msgOpened);
     window.open(`https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${encodeURIComponent(payload.text)}`, "_blank", "noopener,noreferrer");
   });
 
   document.getElementById("sendEmailBtn")?.addEventListener("click", () => {
     const payload = buildPayload();
-    if (!payload) return;
-    if (feedback) {
-      feedback.textContent = getDict().msgOpened;
-      feedback.classList.add("ok");
+    const subject = encodeURIComponent(`RFQ: ${payload.part}`);
+    const body = encodeURIComponent(payload.text);
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(SITE_CONFIG.email)}&su=${subject}&body=${body}`;
+    setStatus(getDict().msgEmailOpened || getDict().msgOpened, gmailUrl);
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(SITE_CONFIG.email).catch(() => {});
     }
-    window.location.href = `mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent(`RFQ: ${payload.part}`)}&body=${encodeURIComponent(payload.text)}`;
+    window.location.href = `mailto:${SITE_CONFIG.email}?subject=${subject}&body=${body}`;
   });
 
   document.getElementById("sendTgBtn")?.addEventListener("click", () => {
     const payload = buildPayload();
-    if (!payload) return;
-    if (feedback) {
-      feedback.textContent = getDict().msgOpened;
-      feedback.classList.add("ok");
-    }
+    setStatus(getDict().msgOpened);
     window.open(`https://t.me/${SITE_CONFIG.telegramHandle}?text=${encodeURIComponent(payload.text)}`, "_blank", "noopener,noreferrer");
   });
 
   document.getElementById("copyRfqBtn")?.addEventListener("click", async () => {
     const payload = buildPayload();
-    if (!payload) return;
     try {
       await navigator.clipboard.writeText(payload.text);
-      if (feedback) {
-        feedback.textContent = getDict().msgCopied;
-        feedback.classList.add("ok");
-      }
+      setStatus(getDict().msgCopied);
     } catch (_) {
-      if (feedback) {
-        feedback.textContent = payload.text;
-        feedback.classList.add("ok");
-      }
+      setStatus(payload.text);
     }
+  });
+
+  const copyEmailBtn = document.getElementById("copyEmailBtn");
+  copyEmailBtn?.addEventListener("click", async () => {
+    const dict = getDict();
+    try {
+      await navigator.clipboard.writeText(SITE_CONFIG.email);
+    } catch (_) {}
+    copyEmailBtn.textContent = dict.btnCopiedShort || "Copied!";
+    setTimeout(() => {
+      copyEmailBtn.textContent = getDict().btnCopyEmail || "Copy";
+    }, 2000);
   });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll("[data-config-email-link]").forEach((el) => {
-    el.setAttribute("href", `mailto:${SITE_CONFIG.email}`);
-    el.textContent = SITE_CONFIG.email;
-  });
-  document.querySelectorAll("[data-config-wa]").forEach((el) => {
-    el.setAttribute("href", `https://wa.me/${SITE_CONFIG.whatsappDigits}`);
-  });
-  document.querySelectorAll("[data-config-tg]").forEach((el) => {
-    el.setAttribute("href", `https://t.me/${SITE_CONFIG.telegramHandle}`);
-  });
+  refreshDirectContactLinks(getDict());
 
   initCrusherMatcher();
   initVideoTabs();
