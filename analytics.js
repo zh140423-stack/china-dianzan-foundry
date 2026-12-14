@@ -281,7 +281,7 @@
     };
 
     const controller = typeof AbortController === "function" ? new AbortController() : null;
-    const timeoutId = controller ? setTimeout(() => controller.abort(), 12000) : null;
+    const timeoutId = controller ? setTimeout(() => controller.abort(), 35000) : null;
     let res;
     try {
       res = await fetch(endpoint, {
