@@ -11,9 +11,9 @@
   "use strict";
 
   const ANALYTICS_CONFIG = window.DZ_ANALYTICS_CONFIG || {
-    // Configure real IDs once registered in Google Analytics 4 / Yandex Metrica:
-    ga4Id: "",
-    ymId: 0,
+    // Google Analytics 4 + Yandex Metrica (webvisor disabled):
+    ga4Id: "G-89TYLHH8CR",
+    ymId: 115073177,
     formSubmitEndpoint: "https://formsubmit.co/ajax/sales@dianzanfoundry.com"
   };
 
@@ -280,14 +280,22 @@
       UTM_Campaign: attr.utm_campaign || "none"
     };
 
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json"
-      },
-      body: JSON.stringify(payload)
-    });
+    const controller = typeof AbortController === "function" ? new AbortController() : null;
+    const timeoutId = controller ? setTimeout(() => controller.abort(), 12000) : null;
+    let res;
+    try {
+      res = await fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify(payload),
+        signal: controller ? controller.signal : undefined
+      });
+    } finally {
+      if (timeoutId) clearTimeout(timeoutId);
+    }
 
     const data = await res.json().catch(() => ({}));
     if (!res.ok || data.success === "false" || data.success === false) {

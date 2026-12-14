@@ -1438,10 +1438,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const urlLang = new URLSearchParams(window.location.search).get("lang");
   const pageDefault = document.documentElement.dataset.defaultLang || "en";
+  const pageType = document.documentElement.dataset.pageType || "home";
   let initial = pageDefault;
   if (urlLang && TRANSLATIONS[urlLang]) {
     initial = urlLang;
-  } else if (pageDefault === "en") {
+  } else if (pageDefault === "en" && pageType !== "product") {
     try {
       const saved = localStorage.getItem("dianzan_lang");
       if (saved && TRANSLATIONS[saved]) initial = saved;
