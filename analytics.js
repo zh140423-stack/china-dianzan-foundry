@@ -4,7 +4,7 @@
      PDF catalog downloads, crusher matcher & gallery actions, and RFQ events.
    - Strictly strips/blocks any buyer PII (emails, phones, names, notes, URLs).
    - Yandex Metrica webvisor is explicitly disabled (webvisor: false).
-   - Zero-cost direct online RFQ submission via FormSubmit AJAX endpoint.
+   - Zero-cost direct online RFQ submission via Web3Forms API.
    ========================================================================== */
 
 (function () {
@@ -14,7 +14,8 @@
     // Google Analytics 4 + Yandex Metrica (webvisor disabled):
     ga4Id: "G-89TYLHH8CR",
     ymId: 115073177,
-    formSubmitEndpoint: "https://formsubmit.co/ajax/sales@dianzanfoundry.com"
+    web3formsEndpoint: "https://api.web3forms.com/submit",
+    web3formsAccessKey: "98cdad66-dc13-4671-9e6a-b794dcf9f2f6"
   };
 
   const ATTR_KEY = "dz_attribution_v1";
@@ -248,8 +249,9 @@
   window.dzGetAttribution = getAttribution;
 
   window.dzSubmitDirectRfq = async function dzSubmitDirectRfq(rfqData) {
-    const endpoint = ANALYTICS_CONFIG.formSubmitEndpoint;
-    if (!endpoint) {
+    const endpoint = ANALYTICS_CONFIG.web3formsEndpoint;
+    const accessKey = ANALYTICS_CONFIG.web3formsAccessKey;
+    if (!endpoint || !accessKey) {
       throw new Error("Form endpoint missing");
     }
 
@@ -266,9 +268,9 @@
     }
 
     const payload = {
-      _subject: `[Dianzan RFQ] ${partModel || pageCategory} (${material || "Casting"})`,
-      _template: "table",
-      _captcha: "false",
+      access_key: accessKey,
+      subject: `[Dianzan RFQ] ${partModel || pageCategory} (${material || "Casting"})`,
+      from_name: "China Dianzan Foundry Website",
       Part_or_Crusher_Model: partModel || "(not specified)",
       Material_Alloy: material || "Mn18Cr2",
       Quantity_or_Batch: quantity || "Trial / Sample order",
@@ -281,7 +283,7 @@
     };
 
     const controller = typeof AbortController === "function" ? new AbortController() : null;
-    const timeoutId = controller ? setTimeout(() => controller.abort(), 35000) : null;
+    const timeoutId = controller ? setTimeout(() => controller.abort(), 15000) : null;
     let res;
     try {
       res = await fetch(endpoint, {
@@ -298,7 +300,7 @@
     }
 
     const data = await res.json().catch(() => ({}));
-    if (!res.ok || data.success === "false" || data.success === false) {
+    if (!res.ok || data.success !== true) {
       throw new Error(data.message || `HTTP ${res.status}`);
     }
 

@@ -27,7 +27,7 @@ Combined architecture synthesized from visual design options 1, 2, and 3:
 ## Privacy-Safe Analytics, Attribution & Direct RFQ (`analytics.js`)
 - Supports GA4 (`ga4Id`) and Yandex Metrica (`ymId`) with `webvisor: false` (no session recording) and zero buyer PII in analytics payloads (`dzTrack` strips emails, phones, names, notes, and full inquiry URLs).
 - Stores UTM & referrer marketing channel classification (`whatsapp`, `telegram`, `email`, `facebook`, `youtube`, `organic_google`, `organic_yandex`, etc.) in `sessionStorage`.
-- Direct online RFQ submission (`#submitOnlineBtn` via `dzSubmitDirectRfq`) sends inquiries to `sales@dianzanfoundry.com` at `$0` cost via FormSubmit AJAX without leaking buyer details into analytics tags.
+- Direct online RFQ submission (`#submitOnlineBtn` via `dzSubmitDirectRfq`) sends inquiries to `sales@dianzanfoundry.com` at `$0` cost via Web3Forms (`api.web3forms.com/submit`) without leaking buyer details into analytics tags.
 
 ## Technical Accuracy Standards
 - **Alloy Classification**: Stainless & duplex steels (`304`, `316L`, `2205`) are separated cleanly from carbon & structural alloy steels (`WCB`, `40Cr`, `42CrMo` per `GB/T 3077`).
