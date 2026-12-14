@@ -27,13 +27,13 @@ const SITE_CONFIG = {
 const CRUSHER_DATA = {
   metso: {
     seriesLabel: "Metso HP / C Series",
-    alloyTag: "Mn18Cr2 / Mn22Cr2 · ±0.01 mm CNC",
+    alloyTag: "Mn18Cr2 / Mn22Cr2 · CNC Fit",
     en: {
       title: "Metso Nordberg HP & C Series Compatibility",
       summary: "Drop-in mantles, bowl liners, jaw plates, and cheek plates water-quenched in austenitic manganese steel and precision-turned on vertical CNC lathes.",
       alloy: "Mn18Cr2 / Mn22Cr2 (Hard-rock granite & basalt)",
-      tolerance: "±0.01 mm Vertical CNC Seating Faces",
-      lead: "15–25 Days EXW / FOB / CIF",
+      tolerance: "Machined to drawing tolerances (CNC)",
+      lead: "Typical 15–25 Days · Confirmed by Drawing",
       nda: "Zero Third-Party Foundry Marks · Custom Drawing #",
       models: [
         "Cone: HP100, HP200, HP300, HP400, HP500, HP800",
@@ -47,8 +47,8 @@ const CRUSHER_DATA = {
       title: "Совместимость с Metso Nordberg (серии HP, C, GP)",
       summary: "Брони конусов, чаш и дробящие плиты с закалкой в воде и точной проточкой посадочных мест на карусельных станках с ЧПУ.",
       alloy: "Mn18Cr2 / Mn22Cr2 (гранит, диабаз, базальт)",
-      tolerance: "±0,01 мм ЧПУ посадочный конус и торец",
-      lead: "15–25 дней EXW / FCA / FOB / CIF",
+      tolerance: "ЧПУ проточка посадки по допускам чертежа",
+      lead: "Обычно 15–25 дней · Уточняется по чертежу",
       nda: "Без чужих клейм · Литьё с вашим номером по NDA",
       models: [
         "Конусные: HP100, HP200, HP300, HP400, HP500, HP800",
@@ -62,8 +62,8 @@ const CRUSHER_DATA = {
       title: "Compatibilidad Metso Nordberg Series HP, C y GP",
       summary: "Mantos, cóncavos, mandíbulas y placas laterales templadas en agua y torneadas en torno vertical CNC para ajuste directo sin retrabajo.",
       alloy: "Mn18Cr2 / Mn22Cr2 (Roca dura, granito y cobre)",
-      tolerance: "±0,01 mm Asiento CNC de precisión",
-      lead: "15–25 días EXW / FOB / CIF",
+      tolerance: "Mecanizado CNC según tolerancias del plano",
+      lead: "Plazo típico 15–25 días · Según plano",
       nda: "Sin marcas de terceros · Grabado de su plano NDA",
       models: [
         "Cono: HP100, HP200, HP300, HP400, HP500, HP800",
@@ -77,8 +77,8 @@ const CRUSHER_DATA = {
       title: "قطع غيار متوافقة مع كسارات Metso HP و C",
       summary: "بطانات مخروطية وفكوك كسارات مصبوبة من فولاذ المنغنيز المعالج بالماء ومشغولة بدقة CNC على مخارط رأسية.",
       alloy: "Mn18Cr2 / Mn22Cr2 (للجرانيت والبازلت)",
-      tolerance: "±0.01 مم دقة تشغيل CNC",
-      lead: "15–25 يوم تسليم EXW / FOB / CIF",
+      tolerance: "تشغيل CNC حسب سماحات الرسم الهندسي",
+      lead: "15–25 يوم تسليم تقريباً حسب الرسم",
       nda: "صب بدون شعارات خارجية مع نقش رقم العميل",
       models: [
         "الكسارات المخروطية: HP100 – HP800",
@@ -96,8 +96,8 @@ const CRUSHER_DATA = {
       title: "Sandvik CH / CS & CJ Crusher Wear Liners",
       summary: "High-toughness cone mantles, concaves, and jaw dies cast to verified OEM drawings with spectrometer chemistry proof on every heat.",
       alloy: "Mn18Cr2 / Mn22Cr2 / Cr26 (Impactors)",
-      tolerance: "±0.01 mm Tapered Bore & Seating Ring",
-      lead: "15–25 Days EXW / FOB / CIF",
+      tolerance: "CNC tapered bore & seating to drawing",
+      lead: "Typical 15–25 Days · Confirmed by Drawing",
       nda: "Custom Part Stamping & Protective Rust-Free Export Crating",
       models: [
         "Cone: CH420, CH430, CH440, CH660, CH880, CS430, CS440",
@@ -111,8 +111,8 @@ const CRUSHER_DATA = {
       title: "Брони и щёки для Sandvik (CH / CS / CJ)",
       summary: "Конусные и неподвижные брони, щёки и била по оригинальным чертежам с паспортом спектрального анализа на каждую плавку.",
       alloy: "Mn18Cr2 / Mn22Cr2 / Высокохромистый чугун Cr26",
-      tolerance: "±0,01 мм ЧПУ обработка посадочных мест",
-      lead: "15–25 дней EXW / FCA / FOB",
+      tolerance: "ЧПУ обработка посадки по допускам чертежа",
+      lead: "Обычно 15–25 дней · Уточняется по чертежу",
       nda: "Любой ваш артикул литья по соглашению NDA",
       models: [
         "Конусные: CH420, CH430, CH440, CH660, CH880, CS430",
@@ -126,8 +126,8 @@ const CRUSHER_DATA = {
       title: "Repuestos de Desgaste para Sandvik CH, CS y CJ",
       summary: "Mantos, cóncavos, mandíbulas y barras de impacto fabricados bajo plano OEM con reporte espectrométrico por lote.",
       alloy: "Mn18Cr2 / Mn22Cr2 / Cr26",
-      tolerance: "±0,01 mm Acabado CNC en asiento",
-      lead: "15–25 días EXW / FOB / CIF",
+      tolerance: "Acabado CNC en asiento según plano",
+      lead: "Plazo típico 15–25 días · Según plano",
       nda: "Sin marcas ajenas · Fundición confidencial bajo NDA",
       models: [
         "Cono: CH420, CH430, CH440, CH660, CH880, CS430",
@@ -141,8 +141,8 @@ const CRUSHER_DATA = {
       title: "بطانات وفكوك متوافقة مع Sandvik CH و CJ",
       summary: "مخاريط سحق وألواح فك وقضبان صدم عالية الكروم مصبوبة حسب الرسم الفني مع شهادة تحليل طيفي لكل صبة.",
       alloy: "Mn18Cr2 / Mn22Cr2 / Cr26",
-      tolerance: "±0.01 مم تشغيل دقيق بالكمبيوتر",
-      lead: "15–25 يوم تسليم",
+      tolerance: "تشغيل CNC لأسطح التثبيت حسب الرسم",
+      lead: "15–25 يوم تسليم تقريباً حسب الرسم",
       nda: "بدون علامات تجارية خارجية وفق اتفاقية سرية",
       models: [
         "كسارات مخروطية: CH420, CH430, CH440, CH660, CH880",
@@ -223,8 +223,8 @@ const CRUSHER_DATA = {
       title: "Terex Pegson, Finlay, Powerscreen & Symons Cone Parts",
       summary: "Jaw dies, cone mantles, concaves, and high-chrome blow bars engineered for mobile and stationary crushers.",
       alloy: "Mn18Cr2 / Cr26 / Martensitic Ceramic-Matrix",
-      tolerance: "±0.01 mm CNC Seating & Match-Checked Weight",
-      lead: "15–25 Days EXW / FOB / CIF",
+      tolerance: "CNC seating faces & weight match to drawing",
+      lead: "Typical 15–25 Days · Confirmed by Drawing",
       nda: "NDA OEM Supply · Export-Grade Timber Crates",
       models: [
         "Mobile Jaw & Cone: XA400, XR400, 1000SR, 1165, 1300 Maxtrak",
@@ -238,8 +238,8 @@ const CRUSHER_DATA = {
       title: "Запчасти для Terex, Symons, Powerscreen, Kleemann",
       summary: "Щёки, мантии, чаши и высокохромистые била для мобильных и стационарных дробильно-сортировочных комплексов.",
       alloy: "Mn18Cr2 / Cr26 (высокохромистый чугун HRC 58–62)",
-      tolerance: "±0,01 мм ЧПУ проточка посадки",
-      lead: "15–25 дней EXW / FOB / CIF",
+      tolerance: "ЧПУ проточка посадки по чертежу",
+      lead: "Обычно 15–25 дней · Уточняется по чертежу",
       nda: "Индивидуальная маркировка по заказу дилера",
       models: [
         "Terex: XA400, XR400, 1000SR, 1165, 1300 Maxtrak",
@@ -253,8 +253,8 @@ const CRUSHER_DATA = {
       title: "Repuestos para Terex, Powerscreen, Finlay y Symons",
       summary: "Mantos, cóncavos, placas de mandíbula y barras de alto cromo para trituradoras móviles y estacionarias.",
       alloy: "Mn18Cr2 / Cr26 (HRC 58–62)",
-      tolerance: "±0,01 mm Torneado CNC",
-      lead: "15–25 días EXW / FOB / CIF",
+      tolerance: "Torneado CNC según tolerancias del plano",
+      lead: "Plazo típico 15–25 días · Según plano",
       nda: "Suministro OEM bajo acuerdo NDA",
       models: [
         "Terex: XA400, XR400, 1000SR, 1165, 1300 Maxtrak",
@@ -268,8 +268,8 @@ const CRUSHER_DATA = {
       title: "قطع غيار Terex و Symons و Powerscreen",
       summary: "بطانات مخروطية وألواح فك وقضبان صدم عالية الكروم للكسارات الثابتة والمتنقلة.",
       alloy: "Mn18Cr2 / Cr26",
-      tolerance: "±0.01 مم دقة تشغيل CNC",
-      lead: "15–25 يوم تسليم",
+      tolerance: "تشغيل CNC للأسطح حسب الرسم",
+      lead: "15–25 يوم تسليم تقريباً حسب الرسم",
       nda: "تغليف تصدير خشبي مع علامات العميل حسب الطلب",
       models: [
         "Terex: XA400, XR400, 1000SR, 1300",
@@ -284,62 +284,62 @@ const CRUSHER_DATA = {
     alloyTag: "Cr27 · 316L · Duplex · 42CrMo",
     en: {
       title: "Slurry Pump Wet Ends, Valve Bodies & CNC Shafts",
-      summary: "High-chrome Cr26/Cr27 impellers and volute liners, stainless/duplex valve bodies, precision lost-wax castings, and CNC-turned drive gears and sleeves.",
-      alloy: "Cr26 / Cr27 / 304 / 316L / 2205 Duplex / WCB / 42CrMo",
-      tolerance: "ISO IT6–IT7 (±0.01 mm) Vertical & Horizontal CNC",
-      lead: "15–25 Days · Rough Blanks or Finished Assemblies",
+      summary: "High-chrome Cr26/Cr27 impellers and volute liners, stainless/duplex valve bodies, GB/T 3077 42CrMo/40Cr alloy steel shafts, and CNC-turned bronze sleeves.",
+      alloy: "Cr26/Cr27 · Stainless 304/316L/2205 · Alloy 40Cr/42CrMo",
+      tolerance: "Turned & bored strictly to 2D/3D drawing tolerances",
+      lead: "Typical 15–25 Days · Rough Blanks or Finished Assemblies",
       nda: "Full 3.1 Chemistry & Bore-Gauge Inspection Log",
       models: [
         "Slurry Pumps: High-Cr impellers, throatbush, volute liners",
-        "Valves & Flanges: WCB, CF8M (316), 2205 Duplex housings",
-        "Transmission & CNC: Main shafts, bronze bushings, bevel gears",
+        "Valves & Flanges: WCB, CF8M (316), 2205 Duplex stainless",
+        "Alloy & CNC: 42CrMo / 40Cr shafts, bronze bushings, bevel gears",
       ],
-      prefillPart: "Cr27 Impeller / Custom 316L CNC Casting",
+      prefillPart: "Cr27 Impeller / Custom 316L or 42CrMo CNC Casting",
       prefillMaterial: "Stainless / Duplex",
     },
     ru: {
-      title: "Насосы, клапаны, валы и точное литьё по выплавляемым моделям",
-      summary: "Рабочие колеса шламовых насосов (Cr26/Cr27), корпуса клапанов из 316L/Duplex/WCB, шестерни, втулки и детали по чертежам 2D/3D.",
-      alloy: "Cr26 / Cr27 / 304 / 316L / 2205 / 42CrMo / Бронза",
-      tolerance: "±0,01 мм (ISO IT6–IT7) ЧПУ точение и расточка",
-      lead: "15–25 дней · Заготовки или готовые детали",
+      title: "Насосы, клапаны, валы и точное литьё по чертежам",
+      summary: "Рабочие колеса шламовых насосов (Cr26/Cr27), корпуса клапанов из нержавейки 316L/2205, валы из стали 42CrMo/40Cr (GB/T 3077), шестерни и втулки по 2D/3D.",
+      alloy: "Cr26/Cr27 · Нержавейка 304/316L/2205 · 40Cr/42CrMo · Бронза",
+      tolerance: "ЧПУ точение и расточка по допускам чертежа",
+      lead: "Обычно 15–25 дней · Заготовки или готовые детали",
       nda: "Паспорт химсостава 3.1 и фото замеров нутромером",
       models: [
         "Шламовые насосы: рабочие колеса, улитки, бронедиски Cr27",
-        "Арматура: корпуса клапанов и фланцы 316L / WCB / Duplex",
-        "Привод: валы, косозубые шестерни, бронзовые втулки",
+        "Арматура: корпуса клапанов 316L / 2205 Duplex / WCB",
+        "Привод: валы 42CrMo / 40Cr, шестерни, бронзовые втулки",
       ],
       prefillPart: "Рабочее колесо Cr27 / Втулка или вал ЧПУ",
       prefillMaterial: "High-Cr Iron",
     },
     es: {
       title: "Bombas de Pulpa Cr27, Válvulas y Ejes Mecanizados CNC",
-      summary: "Impulsores y volutas en alto cromo Cr27, cuerpos de válvula 316L/WCB, microfusión y engranajes/ejes torneados a ±0,01 mm.",
-      alloy: "Cr26 / Cr27 / 316L / 2205 Duplex / 42CrMo",
-      tolerance: "±0,01 mm Acabado CNC completo o bruto",
-      lead: "15–25 días EXW / FOB / CIF",
+      summary: "Impulsores y volutas en alto cromo Cr27, cuerpos de válvula 316L/2205, aceros estructurales 42CrMo/40Cr y engranajes/ejes mecanizados según plano.",
+      alloy: "Cr26/Cr27 · Inox 316L/2205 · Acero Aleado 42CrMo/WCB",
+      tolerance: "Mecanizado CNC o en bruto según plano",
+      lead: "Plazo típico 15–25 días · Según plano",
       nda: "Certificado químico 3.1 y control dimensional",
       models: [
         "Bombas de pulpa: impulsores, revestimientos de voluta Cr27",
-        "Válvulas y bridas: 316L / WCB / acero aleado",
-        "Transmisión CNC: ejes, engranajes, bujes de bronce",
+        "Válvulas y bridas: Inox 316L / 2205 / WCB",
+        "Transmisión CNC: ejes 42CrMo, engranajes, bujes de bronce",
       ],
-      prefillPart: "Impulsor Cr27 / Pieza CNC 316L",
+      prefillPart: "Impulsor Cr27 / Pieza CNC 316L o 42CrMo",
       prefillMaterial: "High-Cr Iron",
     },
     ar: {
       title: "مضخات الملاط Cr27 وهياكل الصمامات وأعمدة CNC",
-      summary: "مراوح وبطانات مضخات مقاومة للتآكل Cr27، هياكل صمامات من الفولاذ المقاوم للصدأ 316L/Duplex، وتروس وأعمدة مشغولة بدقة ±0.01 مم.",
-      alloy: "Cr26 / Cr27 / 316L / 2205 / 42CrMo",
-      tolerance: "±0.01 مم تشغيل دقيق CNC",
-      lead: "15–25 يوم تسليم",
+      summary: "مراوح وبطانات مضخات Cr27، هياكل صمامات 316L/Duplex، وأعمدة وتروس من فولاذ 42CrMo/40Cr مشغولة CNC حسب الرسم.",
+      alloy: "Cr26/Cr27 · ستانلس 316L/2205 · فولاذ 42CrMo/WCB",
+      tolerance: "تشغيل دقيق CNC حسب سماحات الرسم",
+      lead: "15–25 يوم تسليم تقريباً حسب الرسم",
       nda: "تقرير فحص كيميائي وأبعاد كامل قبل الشحن",
       models: [
         "قطع مضخات الملاط Cr27",
         "هياكل صمامات 316L / Duplex / WCB",
-        "تروس وأعمدة وجلب برونزية حسب الرسم",
+        "تروس وأعمدة 42CrMo وجلب برونزية حسب الرسم",
       ],
-      prefillPart: "مروحة مضخة Cr27 / صب 316L",
+      prefillPart: "مروحة مضخة Cr27 / صب 316L أو 42CrMo",
       prefillMaterial: "High-Cr Iron",
     },
   },
@@ -362,9 +362,9 @@ const TRANSLATIONS = {
     specLabelAlloys: "Wear & Alloy Grades",
     specValAlloys: "Mn13 / Mn18 / Mn22 · Cr27 · 316L",
     specLabelTolerance: "In-House Machining",
-    specValTolerance: "±0.01 mm Vertical CNC",
+    specValTolerance: "CNC Turning & Boring to Drawing",
     specLabelLead: "Production & Casting",
-    specValLead: "15–25 Days · NDA No-Mark",
+    specValLead: "Typical 15–25 Days · NDA",
     ctaQuote: "Send Drawing for 24h Quote",
     ctaCatalog: "Download 2026 Catalog (PDF)",
     vidTab1: "Heat Treatment & Quench",
@@ -373,7 +373,7 @@ const TRANSLATIONS = {
     vidCap2: "Workshop inspection: melting floor, finished manganese castings, and crated export orders.",
     photoCapStage1: "Vertical CNC lathe boring finished cone mantles & heavy drive gears",
     photoCapStage2: "Crated export frames staged for container dispatch",
-    series1Sub: "Rec: Mn18Cr2 / Mn22 · ±0.01 mm Fit",
+    series1Sub: "Rec: Mn18Cr2 / Mn22 · CNC Fit",
     series2Sub: "Rec: Mn18Cr2 / Cr26 · Heavy Duty",
     series3Sub: "Rec: 110G13L / Mn18Cr2 · GOST Match",
     series4Sub: "Rec: Mn18Cr2 · Mobile & Symons",
@@ -392,11 +392,11 @@ const TRANSLATIONS = {
     btnPrefillRfq: "Pre-fill Quote Form With This Spec",
     idx1Title: "01 Austenitic Manganese Steel",
     idx1Desc: "Water-quenched Mn13Cr2, Mn18Cr2, and Mn22Cr2 (110G13L) work-hardening liners engineered for granite, basalt, and iron ore impact.",
-    idx2Title: "02 High-Chrome & Martensitic Alloys",
-    idx2Desc: "Cr20 / Cr26 / Cr27 white irons and alloy steels (316L, 2205 Duplex, 42CrMo, WCB) for impactor blow bars, slurry impellers, and valves.",
+    idx2Title: "02 High-Chrome, Stainless & Alloy Steels",
+    idx2Desc: "Cr20 / Cr26 / Cr27 white irons, stainless/duplex (304, 316L, 2205), and structural alloy steels (WCB, 40Cr, 42CrMo GB/T 3077) for blow bars, pumps, and shafts.",
     idx3Title: "03 NDA Custom Marking & Vertical CNC",
-    idx3Desc: "Cast strictly with zero third-party logos or stamped with your own drawing number under NDA, bored and turned in-house to ±0.01 mm.",
-    idx3Tag: "200–5,000 kg Castings · ISO IT6–IT7",
+    idx3Desc: "Cast strictly with zero third-party logos or stamped with your own drawing number under NDA, machined in-house to your drawing tolerances.",
+    idx3Tag: "200–5,000 kg Castings · Spec Checked",
     thProcess: "Process / Material",
     thGrades: "Standard Grades",
     thParts: "Typical Parts",
@@ -407,12 +407,16 @@ const TRANSLATIONS = {
     tr2Col1: "High-Chrome & Martensitic Iron",
     tr2Col3: "Impactor blow bars, slurry pump impellers & volutes",
     tr2Col4: "Spectrometer + HRC hardness check",
-    tr3Col1: "Stainless, Duplex & Alloy Steel",
-    tr3Col3: "Valve housings, pump casings, brackets, manifolds",
+    tr3Col1: "Stainless (304/316L/2205) & Alloy Steel",
+    tr3Col3: "Valve housings, 42CrMo/40Cr shafts, pump casings, brackets",
     tr3Col4: "Heat-batch 3.1 chemical & dimension log",
     tr4Col1: "Vertical CNC Turning & Boring",
+    tr4Col2: "Machined to drawing tolerances",
     tr4Col3: "Cone seating faces, drive gears, splines, bronze bushings",
     tr4Col4: "Caliper & bore-gauge photo verification",
+    prodGridHeading: "Dedicated Casting & Wear Part Lines",
+    prodGridSub: "Explore dedicated product specs, supported OEM crusher models, and drawing checklists by category.",
+    prodCardCta: "View Specs & Order Guide →",
     galHeading: "Real Workshop & Shipping Gallery (14 Photos)",
     galSub: "Unretouched floor photos from heat treatment, jaw-plate finishing, vertical CNC turning, and crated export loads. Click any image to zoom.",
     fltAll: "All (14)",
@@ -476,7 +480,8 @@ const TRANSLATIONS = {
     lblContact: "Your Name, Company & Email / WhatsApp",
     phContact: "e.g. Ivan, Mining Supply LLC (+7 / info@...)",
     lblNotes: "Machining Scope & Notes",
-    phNotes: "Rough blank or ±0.01 mm finish CNC, drawing format (PDF/DWG/STEP)...",
+    phNotes: "Rough blank or finish CNC per drawing, format (PDF/DWG/STEP)...",
+    btnSubmitOnline: "Submit Online Inquiry",
     btnSendWa: "WhatsApp",
     btnSendEmail: "Email Draft",
     btnSendTg: "Telegram",
@@ -488,7 +493,11 @@ const TRANSLATIONS = {
     lblPhone: "Direct Phone",
     defaultEmailSubject: "Quote Request — China Dianzan Foundry",
     defaultGreeting: "Hello China Dianzan Foundry team, please send your quotation for our crusher wear parts / casting drawing.",
-    formHint: "Attach your PDF/DWG/STEP drawing directly inside WhatsApp, Telegram, or email after opening.",
+    formHint: "Submit online above, or attach PDF/DWG/STEP drawings directly inside WhatsApp, Telegram, or Email.",
+    msgOnlineSending: "Sending inquiry to sales@dianzanfoundry.com...",
+    msgOnlineSent: "Sent to sales@dianzanfoundry.com! To attach PDF/DWG/STEP files, use WhatsApp or Email below.",
+    msgOnlineErr: "Online send failed — please use Email Draft or WhatsApp below.",
+    msgNeedContact: "Please enter a part model or your Email / WhatsApp contact first.",
     msgEmailOpened: "Opening your email app for sales@dianzanfoundry.com — or send via:",
     msgGmailLabel: "Open Gmail Web",
     msgOpened: "Prepared message and opened your selected channel.",
@@ -512,9 +521,9 @@ const TRANSLATIONS = {
     specLabelAlloys: "Сплавы и стали",
     specValAlloys: "110Г13Л / Mn18Cr2 · Cr27 · 316L",
     specLabelTolerance: "Мехобработка ЧПУ",
-    specValTolerance: "±0,01 мм карусельные станки",
+    specValTolerance: "ЧПУ проточка по чертежу",
     specLabelLead: "Срок и отгрузка",
-    specValLead: "15–25 дней · NDA без клейм",
+    specValLead: "Обычно 15–25 дней · NDA",
     ctaQuote: "Отправить чертёж на расчёт",
     ctaCatalog: "Скачать каталог (PDF)",
     vidTab1: "Термообработка и закалка",
@@ -523,7 +532,7 @@ const TRANSLATIONS = {
     vidCap2: "Реальный цех: индукционная плавка, готовые отливки и экспортная упаковка.",
     photoCapStage1: "Точная проточка посадочных мест на карусельном станке с ЧПУ",
     photoCapStage2: "Готовые партии в деревянных ящиках перед погрузкой",
-    series1Sub: "Реком.: Mn18Cr2 / Mn22 · ±0,01 мм",
+    series1Sub: "Реком.: Mn18Cr2 / Mn22 · ЧПУ",
     series2Sub: "Реком.: Mn18Cr2 / Cr26 · Высокий ресурс",
     series3Sub: "Реком.: 110Г13Л / Mn18Cr2 · ГОСТ",
     series4Sub: "Реком.: Mn18Cr2 · Мобильные и Symons",
@@ -542,11 +551,11 @@ const TRANSLATIONS = {
     btnPrefillRfq: "Подставить в форму заявки",
     idx1Title: "01 Высокомарганцовистая сталь",
     idx1Desc: "Стали 110Г13Л, Mn18Cr2 и Mn22Cr2 с водяной закалкой — наклёпываются при ударе о гранит, диабаз, базальт и руду.",
-    idx2Title: "02 Высокохромистый чугун и легированные стали",
-    idx2Desc: "Чугун Cr20 / Cr26 / Cr27 и стали 316L, 2205 Duplex, 42CrMo, WCB для бил роторных дробилок, шламовых насосов и клапанов.",
+    idx2Title: "02 Хромистый чугун, нержавейка и сталь 42CrMo",
+    idx2Desc: "Чугун Cr20 / Cr26 / Cr27, нержавейка (304, 316L, 2205 Duplex) и конструкционные стали (WCB, 40Cr, 42CrMo по GB/T 3077) для бил, насосов и валов.",
     idx3Title: "03 Литьё без чужих клейм и ЧПУ проточка",
-    idx3Desc: "Отливаем без сторонних логотипов или ставим ваш артикул (например, «ИС») по договору NDA; проточка конуса до ±0,01 мм.",
-    idx3Tag: "200–5000 кг · ЧПУ карусель ISO IT6–IT7",
+    idx3Desc: "Отливаем без сторонних логотипов или ставим ваш артикул (например, «ИС») по договору NDA; проточка конуса по допускам вашего чертежа.",
+    idx3Tag: "200–5000 кг · Замеры по чертежу",
     thProcess: "Процесс / Материал",
     thGrades: "Марки стали и чугуна",
     thParts: "Типовые изделия",
@@ -557,12 +566,16 @@ const TRANSLATIONS = {
     tr2Col1: "Высокохромистый чугун",
     tr2Col3: "Била роторных дробилок, рабочие колеса и улитки шламовых насосов",
     tr2Col4: "Спектрометр + проверка твёрдости HRC",
-    tr3Col1: "Нержавеющая, Duplex и конструкционная сталь",
-    tr3Col3: "Корпуса клапанов, фланцы, детали по выплавляемым моделям",
+    tr3Col1: "Нержавейка (304/316L/2205) и конструкционная сталь",
+    tr3Col3: "Корпуса клапанов, валы 42CrMo/40Cr, фланцы, детали по чертежам",
     tr3Col4: "Сертификат химсостава 3.1 и лист замеров",
     tr4Col1: "Токарно-карусельная и ЧПУ обработка",
+    tr4Col2: "По допускам чертежа (ЧПУ)",
     tr4Col3: "Посадочные поверхности броней, валы, шестерни, бронзовые втулки",
     tr4Col4: "Фотоконтроль нутромером и штангенциркулем",
+    prodGridHeading: "Отдельные разделы по видам литья и запчастей",
+    prodGridSub: "Откройте нужное направление, чтобы посмотреть перечень моделей ДРО, марки стали и порядок расчёта по чертежам.",
+    prodCardCta: "Характеристики и заказ по чертежу →",
     galHeading: "Реальные фото цеха и отгрузок (14 фото)",
     galSub: "Необработанные фото с производства: термообработка, карусельные станки ЧПУ, склад готовых броней и плит. Нажмите на фото для увеличения.",
     fltAll: "Все (14)",
@@ -626,7 +639,8 @@ const TRANSLATIONS = {
     lblContact: "Ваше имя, компания и Email / WhatsApp",
     phContact: "Напр.: Алексей, ООО «...» (+7... / mail@...)",
     lblNotes: "Требования к ЧПУ и чертежу",
-    phNotes: "Заготовка или чистовая ЧПУ обработка, формат чертежа (PDF/DWG/STEP)...",
+    phNotes: "Заготовка или чистовая ЧПУ обработка по чертежу (PDF/DWG/STEP)...",
+    btnSubmitOnline: "Отправить заявку на сайте",
     btnSendWa: "Отправить в WhatsApp",
     btnSendEmail: "Открыть в Почте",
     btnSendTg: "Написать в Telegram",
@@ -638,7 +652,11 @@ const TRANSLATIONS = {
     lblPhone: "Телефон",
     defaultEmailSubject: "Запрос расчёта — China Dianzan Foundry",
     defaultGreeting: "Здравствуйте! Просим рассчитать стоимость и сроки изготовления отливок/броней по нашему запросу.",
-    formHint: "После открытия окна прикрепите файл чертежа (PDF/DWG/STEP) прямо в сообщении.",
+    formHint: "Отправьте заявку на сайте выше или прикрепите чертёж (PDF/DWG/STEP) в WhatsApp, Telegram или Почту.",
+    msgOnlineSending: "Отправляем заявку на sales@dianzanfoundry.com...",
+    msgOnlineSent: "Заявка отправлена на sales@dianzanfoundry.com! Чтобы приложить файл чертежа PDF/DWG/STEP, отправьте его в WhatsApp или на почту.",
+    msgOnlineErr: "Не удалось отправить с сайта — используйте «Открыть в Почте» или WhatsApp ниже.",
+    msgNeedContact: "Укажите, пожалуйста, модель детали или ваш Email / WhatsApp.",
     msgEmailOpened: "Открываем почту на sales@dianzanfoundry.com — или отправьте через:",
     msgGmailLabel: "Открыть Gmail в браузере",
     msgOpened: "Сообщение готово, открываем выбранный канал связи.",
@@ -662,9 +680,9 @@ const TRANSLATIONS = {
     specLabelAlloys: "Aleaciones",
     specValAlloys: "Mn13 / Mn18 / Mn22 · Cr27 · 316L",
     specLabelTolerance: "Mecanizado CNC",
-    specValTolerance: "±0,01 mm Torno Vertical",
+    specValTolerance: "Torneado CNC según plano",
     specLabelLead: "Plazo y NDA",
-    specValLead: "15–25 Días · Sin marcas ajenas",
+    specValLead: "Típico 15–25 Días · NDA",
     ctaQuote: "Enviar Plano para Cotizar",
     ctaCatalog: "Descargar Catálogo (PDF)",
     vidTab1: "Tratamiento Térmico",
@@ -673,7 +691,7 @@ const TRANSLATIONS = {
     vidCap2: "Recorrido real por planta: colada, piezas terminadas y embalaje de exportación.",
     photoCapStage1: "Mecanizado vertical CNC de mantos cónicos y engranajes",
     photoCapStage2: "Cajas de exportación listas para despacho marítimo",
-    series1Sub: "Rec: Mn18Cr2 / Mn22 · ±0,01 mm",
+    series1Sub: "Rec: Mn18Cr2 / Mn22 · CNC",
     series2Sub: "Rec: Mn18Cr2 / Cr26 · Alto Impacto",
     series3Sub: "Rec: 110G13L / Mn18Cr2 · Repuestos",
     series4Sub: "Rec: Mn18Cr2 · Móviles y Symons",
@@ -692,11 +710,11 @@ const TRANSLATIONS = {
     btnPrefillRfq: "Cargar en Formulario de Cotización",
     idx1Title: "01 Acero Austenítico al Manganeso",
     idx1Desc: "Mn13Cr2, Mn18Cr2 y Mn22Cr2 templados en agua para endurecimiento por impacto en granito, basalto y minería de cobre/hierro.",
-    idx2Title: "02 Hierro Alto Cromo y Aceros Aleados",
-    idx2Desc: "Hierro blanco Cr20 / Cr26 / Cr27 y aceros 316L, 2205 Duplex, 42CrMo, WCB para barras de impacto, bombas de pulpa y válvulas.",
+    idx2Title: "02 Hierro Alto Cromo, Inox y Aceros 42CrMo",
+    idx2Desc: "Hierro blanco Cr20 / Cr26 / Cr27, aceros inoxidables (304, 316L, 2205 Duplex) y aceros aleados (WCB, 40Cr, 42CrMo GB/T 3077) para barras, bombas y ejes.",
     idx3Title: "03 Fundición NDA y Torno Vertical CNC",
-    idx3Desc: "Fundición sin logotipos de terceros o con su código de parte bajo NDA, mecanizada internamente a ±0,01 mm.",
-    idx3Tag: "Piezas de 200–5.000 kg · ISO IT6–IT7",
+    idx3Desc: "Fundición sin logotipos de terceros o con su código de parte bajo NDA, mecanizada internamente según las tolerancias de su plano.",
+    idx3Tag: "Piezas de 200–5.000 kg · Control dimensional",
     thProcess: "Proceso / Material",
     thGrades: "Grados Estándar",
     thParts: "Aplicaciones Típicas",
@@ -708,11 +726,15 @@ const TRANSLATIONS = {
     tr2Col3: "Barras de impacto, impulsores y volutas para pulpa",
     tr2Col4: "Espectrómetro + prueba de dureza HRC",
     tr3Col1: "Acero Inoxidable y Aleado",
-    tr3Col3: "Cuerpos de válvula, carcasas, bridas y microfusión",
+    tr3Col3: "Cuerpos de válvula, ejes 42CrMo, carcasas y bridas",
     tr3Col4: "Certificado químico 3.1 y reporte dimensional",
     tr4Col1: "Mecanizado CNC Vertical",
+    tr4Col2: "Según tolerancias del plano",
     tr4Col3: "Asientos cónicos, engranajes, ejes y bujes de bronce",
     tr4Col4: "Fotos de control con micrómetro y galgas",
+    prodGridHeading: "Líneas Especializadas de Fundición y Desgaste",
+    prodGridSub: "Consulte especificaciones de placas de mandíbula, mantos cónicos, barras Cr26 y piezas CNC bajo plano.",
+    prodCardCta: "Ver Especificaciones →",
     galHeading: "Galería Real de Planta y Despacho (14 Fotos)",
     galSub: "Fotografías reales sin retoques del taller de mecanizado, tratamiento térmico y embalaje de exportación.",
     fltAll: "Todas (14)",
@@ -776,7 +798,8 @@ const TRANSLATIONS = {
     lblContact: "Nombre, Empresa y Email / WhatsApp",
     phContact: "Ej.: Carlos, Minera del Sur (+56 / ...)",
     lblNotes: "Notas de Mecanizado y Plano",
-    phNotes: "Pieza en bruto o acabado CNC ±0,01 mm, formato PDF/DWG/STEP...",
+    phNotes: "Pieza en bruto o acabado CNC según plano, formato PDF/DWG/STEP...",
+    btnSubmitOnline: "Enviar Consulta Online",
     btnSendWa: "Enviar por WhatsApp",
     btnSendEmail: "Abrir Borrador Email",
     btnSendTg: "Telegram",
@@ -788,7 +811,11 @@ const TRANSLATIONS = {
     lblPhone: "Teléfono Directo",
     defaultEmailSubject: "Solicitud de Cotización — China Dianzan Foundry",
     defaultGreeting: "Hola equipo de China Dianzan Foundry, por favor envíennos cotización para nuestros repuestos o planos.",
-    formHint: "Adjunte su archivo PDF/DWG/STEP directamente dentro de WhatsApp o su correo.",
+    formHint: "Envíe su consulta arriba o adjunte su plano PDF/DWG/STEP en WhatsApp, Telegram o Email.",
+    msgOnlineSending: "Enviando consulta a sales@dianzanfoundry.com...",
+    msgOnlineSent: "¡Enviado a sales@dianzanfoundry.com! Para adjuntar planos PDF/DWG/STEP, use Email o WhatsApp abajo.",
+    msgOnlineErr: "Error al enviar — use Borrador Email o WhatsApp abajo.",
+    msgNeedContact: "Ingrese un modelo de pieza o su Email / WhatsApp primero.",
     msgEmailOpened: "Abriendo correo para sales@dianzanfoundry.com — o envíe desde:",
     msgGmailLabel: "Abrir Gmail Web",
     msgOpened: "Solicitud preparada en el canal seleccionado.",
@@ -812,9 +839,9 @@ const TRANSLATIONS = {
     specLabelAlloys: "درجات السبائك",
     specValAlloys: "Mn13 / Mn18 / Mn22 · Cr27 · 316L",
     specLabelTolerance: "دقة التشغيل CNC",
-    specValTolerance: "±0.01 مم مخارط رأسية",
+    specValTolerance: "تشغيل CNC حسب الرسم",
     specLabelLead: "مدة التسليم والسرية",
-    specValLead: "15–25 يوم · صب وفق NDA",
+    specValLead: "15–25 يوم تقريباً · NDA",
     ctaQuote: "أرسل الرسم لعرض سعر خلال 24 ساعة",
     ctaCatalog: "تحميل الكتالوج (PDF)",
     vidTab1: "المعالجة الحرارية والتبريد",
@@ -823,7 +850,7 @@ const TRANSLATIONS = {
     vidCap2: "توثيق حقيقي من المصنع: الأفران والقطع المشغولة والتغليف للتصدير.",
     photoCapStage1: "تشغيل دقيق للأسطح المخروطية والتروس على المخارط الرأسية CNC",
     photoCapStage2: "صناديق خشبية مجهزة للشحن البحري",
-    series1Sub: "مقترح: Mn18Cr2 / Mn22 · ±0.01 مم",
+    series1Sub: "مقترح: Mn18Cr2 / Mn22 · CNC",
     series2Sub: "مقترح: Mn18Cr2 / Cr26 · للعمل الشاق",
     series3Sub: "مقترح: 110G13L / Mn18Cr2",
     series4Sub: "مقترح: Mn18Cr2 · للكسارات المتنقلة",
@@ -842,11 +869,11 @@ const TRANSLATIONS = {
     btnPrefillRfq: "تعبئة نموذج طلب السعر بهذه المواصفات",
     idx1Title: "01 فولاذ المنغنيز الأوستنيتي",
     idx1Desc: "سبائك Mn13Cr2 و Mn18Cr2 و Mn22Cr2 المعالجة بالماء لزيادة الصلابة مع الصدمات في محاجر الجرانيت والبازلت.",
-    idx2Title: "02 حديد عالي الكروم وسبائك خاصة",
-    idx2Desc: "حديد أبيض Cr20/Cr26/Cr27 وفولاذ 316L و Duplex 2205 لمراوح مضخات الملاط وقضبان الصدم والصمامات.",
+    idx2Title: "02 حديد عالي الكروم وفولاذ مقاوم للصدأ و 42CrMo",
+    idx2Desc: "حديد أبيض Cr20/Cr26/Cr27 وفولاذ مقاوم للصدأ (304/316L/2205) وفولاذ سبائكي إنشائي (WCB/40Cr/42CrMo) لقضبان الصدم والمضخات والصمامات.",
     idx3Title: "03 صب بدون شعار خارجي وتشغيل CNC",
-    idx3Desc: "صب وفق اتفاقية سرية برقم الرسم الخاص بالعميل دون علامات مصانع أخرى مع تشغيل داخلي بدقة ±0.01 مم.",
-    idx3Tag: "مسبوكات 200–5,000 كجم · ISO IT6–IT7",
+    idx3Desc: "صب وفق اتفاقية سرية برقم الرسم الخاص بالعميل دون علامات مصانع أخرى مع تشغيل داخلي حسب سماحات الرسم.",
+    idx3Tag: "مسبوكات 200–5,000 كجم · فحص أبعاد",
     thProcess: "العملية / المادة",
     thGrades: "الدرجات القياسية",
     thParts: "القطع النموذجية",
@@ -858,11 +885,15 @@ const TRANSLATIONS = {
     tr2Col3: "قضبان الصدم ومراوح وبطانات مضخات الملاط",
     tr2Col4: "تحليل طيفي + اختبار صلابة HRC",
     tr3Col1: "فولاذ مقاوم للصدأ وسبائكي",
-    tr3Col3: "هياكل الصمامات، حوامل الماكينات، الفلنجات",
+    tr3Col3: "هياكل الصمامات، أعمدة 42CrMo، حوامل الماكينات والفلنجات",
     tr3Col4: "شهادة كيميائية 3.1 + قياسات الأبعاد",
     tr4Col1: "تشغيل وخراطة CNC رأسية",
+    tr4Col2: "حسب سماحات الرسم الهندسي",
     tr4Col3: "أسطح تثبيت المخاريط، التروس، الأعمدة، الجلب البرونزية",
     tr4Col4: "صور قياسات الميكرومتر قبل التعبئة",
+    prodGridHeading: "خطوط الإنتاج المتخصصة والسبائك",
+    prodGridSub: "استعرض الصفحات التفصيلية لألواح الفك والمخاريط وقضبان الصدم والمسبوكات حسب الرسم.",
+    prodCardCta: "عرض المواصفات والطلب →",
     galHeading: "معرض المصنع الحقيقي والشحنات (14 صورة)",
     galSub: "صور حقيقية بدون تعديل من صالة الخراطة الرأسية CNC والمعالجة الحرارية وساحة تجهيز التصدير.",
     fltAll: "الكل (14)",
@@ -928,7 +959,8 @@ const TRANSLATIONS = {
     lblContact: "الاسم والشركة والبريد أو الواتساب",
     phContact: "مثال: أحمد، شركة المحاجر (+966...)",
     lblNotes: "ملاحظات التشغيل والرسم",
-    phNotes: "صب خام أو تشطيب CNC ±0.01 مم، صيغة الملف PDF/DWG/STEP...",
+    phNotes: "صب خام أو تشطيب CNC حسب الرسم، صيغة الملف PDF/DWG/STEP...",
+    btnSubmitOnline: "إرسال الطلب مباشرة",
     btnSendWa: "إرسال عبر واتساب",
     btnSendEmail: "فتح مسودة بريد إلكتروني",
     btnSendTg: "تيليغرام",
@@ -940,7 +972,11 @@ const TRANSLATIONS = {
     lblPhone: "الهاتف المباشر",
     defaultEmailSubject: "طلب عرض سعر — China Dianzan Foundry",
     defaultGreeting: "مرحباً فريق China Dianzan Foundry، نرجو تزويدنا بعرض سعر لقطع غيار الكسارات أو الرسومات الهندسية.",
-    formHint: "أرفق ملف الرسم PDF/DWG/STEP مباشرة داخل نافذة واتساب أو البريد الإلكتروني.",
+    formHint: "أرسل الطلب مباشرة أعلاه أو أرفق ملف الرسم PDF/DWG/STEP عبر واتساب أو البريد الإلكتروني.",
+    msgOnlineSending: "جارٍ إرسال الطلب إلى sales@dianzanfoundry.com...",
+    msgOnlineSent: "تم الإرسال إلى sales@dianzanfoundry.com! لإرفاق الرسومات استخدم واتساب أو البريد.",
+    msgOnlineErr: "تعذر الإرسال المباشر — يرجى الإرسال عبر البريد الإلكتروني أو واتساب أدناه.",
+    msgNeedContact: "يرجى إدخال طراز القطعة أو البريد الإلكتروني / الواتساب أولاً.",
     msgEmailOpened: "تم فتح البريد إلى sales@dianzanfoundry.com — أو أرسل عبر:",
     msgGmailLabel: "فتح Gmail على الويب",
     msgOpened: "تم تجهيز نص الطلب وفتح القناة المختارة.",
@@ -972,7 +1008,9 @@ function setLanguage(lang) {
 
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  if (dict.pageTitle) document.title = dict.pageTitle;
+  if (document.documentElement.dataset.pageType !== "product" && dict.pageTitle) {
+    document.title = dict.pageTitle;
+  }
 
   try {
     localStorage.setItem("dianzan_lang", lang);
@@ -1053,12 +1091,16 @@ function renderCrusherPanel(key) {
 
 function initCrusherMatcher() {
   document.querySelectorAll(".matcher-tab").forEach((btn) => {
-    btn.addEventListener("click", () => renderCrusherPanel(btn.dataset.crusher));
+    btn.addEventListener("click", () => {
+      renderCrusherPanel(btn.dataset.crusher);
+      window.dzTrack?.("matcher_select", { crusher_series: btn.dataset.crusher });
+    });
   });
 
   document.querySelectorAll(".series-strip-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       renderCrusherPanel(btn.dataset.crusher);
+      window.dzTrack?.("matcher_select", { crusher_series: btn.dataset.crusher, slot: "hero_strip" });
       const target = document.getElementById("matcher");
       if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
     });
@@ -1071,6 +1113,7 @@ function initCrusherMatcher() {
     const matSelect = document.getElementById("materialGrade");
     if (partInput) partInput.value = loc.prefillPart;
     if (matSelect && loc.prefillMaterial) matSelect.value = loc.prefillMaterial;
+    window.dzTrack?.("matcher_prefill_rfq", { crusher_series: currentCrusher, material: loc.prefillMaterial || "" });
     const rfq = document.getElementById("rfq");
     if (rfq) rfq.scrollIntoView({ behavior: "smooth", block: "start" });
     partInput?.focus({ preventScroll: true });
@@ -1101,6 +1144,7 @@ function initVideoTabs() {
       video.play().catch(() => {});
       const dict = getDict();
       if (caption && dict[cfg.captionKey]) caption.textContent = dict[cfg.captionKey];
+      window.dzTrack?.("workshop_video_switch", { video_id: tab.dataset.videoId });
     });
   });
 }
@@ -1124,6 +1168,7 @@ function initGalleryFilter() {
         card.hidden = !match;
       });
       refreshVisibleTriggers();
+      window.dzTrack?.("gallery_filter", { category: currentGalleryFilter });
     });
   });
   refreshVisibleTriggers();
@@ -1207,10 +1252,11 @@ function refreshDirectContactLinks(dict) {
 function initRfqActions() {
   const feedback = document.getElementById("formFeedback");
 
-  function setStatus(msg, gmailHref) {
+  function setStatus(msg, gmailHref, isError = false) {
     if (!feedback) return;
     feedback.textContent = msg;
-    feedback.classList.add("ok");
+    feedback.classList.toggle("ok", !isError);
+    feedback.classList.toggle("err", Boolean(isError));
     if (gmailHref) {
       const link = document.createElement("a");
       link.href = gmailHref;
@@ -1285,14 +1331,52 @@ function initRfqActions() {
     return { part: part || "Crusher Wear Parts", text: lines.join("\n") };
   }
 
+  const submitOnlineBtn = document.getElementById("submitOnlineBtn");
+  submitOnlineBtn?.addEventListener("click", async () => {
+    const dict = getDict();
+    const partModel = document.getElementById("partName")?.value.trim() || "";
+    const material = document.getElementById("materialGrade")?.value || "Mn18Cr2";
+    const marking = document.getElementById("castingMark")?.value || "";
+    const quantity = document.getElementById("quantity")?.value.trim() || "";
+    const buyerContact = document.getElementById("buyerContact")?.value.trim() || "";
+    const rawNotes = document.getElementById("notes")?.value.trim() || "";
+    const notes = marking ? `${rawNotes ? rawNotes + " | " : ""}Marking: ${marking}` : rawNotes;
+
+    if (!partModel && !buyerContact) {
+      setStatus(dict.msgNeedContact || "Please enter a part model or your Email / WhatsApp contact first.", null, true);
+      document.getElementById("buyerContact")?.focus();
+      return;
+    }
+
+    if (typeof window.dzSubmitDirectRfq !== "function") {
+      setStatus(dict.msgOnlineErr || "Online send unavailable — use Email Draft or WhatsApp below.", null, true);
+      return;
+    }
+
+    submitOnlineBtn.disabled = true;
+    setStatus(dict.msgOnlineSending || "Sending inquiry...", null, false);
+    try {
+      await window.dzSubmitDirectRfq({ partModel, material, quantity, buyerContact, notes });
+      setStatus(dict.msgOnlineSent || "Inquiry sent to sales@dianzanfoundry.com!", null, false);
+    } catch (_) {
+      setStatus(dict.msgOnlineErr || "Could not submit directly — use Email Draft or WhatsApp below.", null, true);
+    } finally {
+      submitOnlineBtn.disabled = false;
+    }
+  });
+
   document.getElementById("sendWaBtn")?.addEventListener("click", () => {
     const payload = buildPayload();
+    const material = document.getElementById("materialGrade")?.value || "";
+    window.dzTrack?.("rfq_channel_click", { channel: "whatsapp", material });
     setStatus(getDict().msgOpened);
     window.open(`https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${encodeURIComponent(payload.text)}`, "_blank", "noopener,noreferrer");
   });
 
   document.getElementById("sendEmailBtn")?.addEventListener("click", () => {
     const payload = buildPayload();
+    const material = document.getElementById("materialGrade")?.value || "";
+    window.dzTrack?.("rfq_channel_click", { channel: "email_draft", material });
     const subject = encodeURIComponent(`RFQ: ${payload.part}`);
     const body = encodeURIComponent(payload.text);
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(SITE_CONFIG.email)}&su=${subject}&body=${body}`;
@@ -1305,12 +1389,15 @@ function initRfqActions() {
 
   document.getElementById("sendTgBtn")?.addEventListener("click", () => {
     const payload = buildPayload();
+    const material = document.getElementById("materialGrade")?.value || "";
+    window.dzTrack?.("rfq_channel_click", { channel: "telegram", material });
     setStatus(getDict().msgOpened);
     window.open(`https://t.me/${SITE_CONFIG.telegramHandle}?text=${encodeURIComponent(payload.text)}`, "_blank", "noopener,noreferrer");
   });
 
   document.getElementById("copyRfqBtn")?.addEventListener("click", async () => {
     const payload = buildPayload();
+    window.dzTrack?.("rfq_channel_click", { channel: "copy_text" });
     try {
       await navigator.clipboard.writeText(payload.text);
       setStatus(getDict().msgCopied);
@@ -1322,6 +1409,7 @@ function initRfqActions() {
   const copyEmailBtn = document.getElementById("copyEmailBtn");
   copyEmailBtn?.addEventListener("click", async () => {
     const dict = getDict();
+    window.dzTrack?.("contact_email_copy", { slot: "rfq_panel" });
     try {
       await navigator.clipboard.writeText(SITE_CONFIG.email);
     } catch (_) {}
@@ -1342,7 +1430,10 @@ document.addEventListener("DOMContentLoaded", () => {
   initRfqActions();
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+    btn.addEventListener("click", () => {
+      setLanguage(btn.dataset.lang);
+      window.dzTrack?.("language_switch", { lang: btn.dataset.lang });
+    });
   });
 
   const urlLang = new URLSearchParams(window.location.search).get("lang");

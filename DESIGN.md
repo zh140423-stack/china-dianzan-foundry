@@ -18,8 +18,22 @@ Combined architecture synthesized from visual design options 1, 2, and 3:
 - **Technical Specs / Part Numbers**: `JetBrains Mono` with `tabular-nums`.
 - **Arabic RTL (`html[lang="ar"]`)**: Uses `Cairo` font stack, sets `dir="rtl"` at document root, updates localized `document.title`, and enforces `dir="ltr"` on phone numbers (`+86 158 3808 8899`), Telegram handles (`@ChinaDianzan`), and email addresses (`sales@dianzanfoundry.com`).
 - **Russian Default Entrypoint**: `/ru/index.html` preserves `https://dianzanfoundry.com/ru/` canonical metadata, Yandex verification meta tag, and Russian structured data (`data-default-lang="ru"`, `data-asset-prefix="../"`).
+- **8 Dedicated EN/RU Product Landing Pages** (`sitemap.xml` total `10` URLs with mutual `hreflang`):
+  - Jaw Crusher Plates: `/jaw-crusher-plates/` & `/ru/jaw-crusher-plates/`
+  - Cone Crusher Liners: `/cone-crusher-liners/` & `/ru/cone-crusher-liners/`
+  - High-Chrome Wear Parts: `/high-chrome-wear-parts/` & `/ru/high-chrome-wear-parts/`
+  - Custom CNC Castings: `/custom-cnc-castings/` & `/ru/custom-cnc-castings/`
+
+## Privacy-Safe Analytics, Attribution & Direct RFQ (`analytics.js`)
+- Supports GA4 (`ga4Id`) and Yandex Metrica (`ymId`) with `webvisor: false` (no session recording) and zero buyer PII in analytics payloads (`dzTrack` strips emails, phones, names, notes, and full inquiry URLs).
+- Stores UTM & referrer marketing channel classification (`whatsapp`, `telegram`, `email`, `facebook`, `youtube`, `organic_google`, `organic_yandex`, etc.) in `sessionStorage`.
+- Direct online RFQ submission (`#submitOnlineBtn` via `dzSubmitDirectRfq`) sends inquiries to `sales@dianzanfoundry.com` at `$0` cost via FormSubmit AJAX without leaking buyer details into analytics tags.
+
+## Technical Accuracy Standards
+- **Alloy Classification**: Stainless & duplex steels (`304`, `316L`, `2205`) are separated cleanly from carbon & structural alloy steels (`WCB`, `40Cr`, `42CrMo` per `GB/T 3077`).
+- **Machining Tolerances**: Avoid blanket `±0.01 mm` claims on raw/machined castings; state `"Machined to drawing tolerances"` / `"ЧПУ проточка по допускам чертежа"` verified with caliper & bore-gauge inspection photos.
 
 ## Media Inventory (Real Assets Only)
-- **Workshop Videos**: 2 vertical MP4 clips (`assets/video-quench.mp4`, `assets/video-tour.mp4`) with real JPG posters.
+- **Workshop Videos**: 2 vertical MP4 clips (`assets/foundry-showcase-new.mp4`, `assets/workshop-tour-2026.mp4`) with real JPG posters.
 - **Photography**: 14 unretouched factory photos (`3` Stratum/gallery anchors + `11` categorized gallery photos under `assets/gallery/` across jaw plates, cone liners, blow bars/hammers, and CNC/precision parts).
 - **Catalogs**: Localized PDF downloads (`assets/China-Dianzan-Catalog-{EN,RU,ES,AR}-2026.pdf`).

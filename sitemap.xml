@@ -1,19 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dianzanfoundry.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/"/>
   </url>
   <url>
     <loc>https://dianzanfoundry.com/ru/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/jaw-crusher-plates/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/jaw-crusher-plates/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/jaw-crusher-plates/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/ru/jaw-crusher-plates/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/jaw-crusher-plates/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/jaw-crusher-plates/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/cone-crusher-liners/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/cone-crusher-liners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/cone-crusher-liners/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/ru/cone-crusher-liners/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/cone-crusher-liners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/cone-crusher-liners/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/high-chrome-wear-parts/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/high-chrome-wear-parts/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/high-chrome-wear-parts/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/ru/high-chrome-wear-parts/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/high-chrome-wear-parts/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/high-chrome-wear-parts/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/custom-cnc-castings/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/custom-cnc-castings/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/custom-cnc-castings/"/>
+  </url>
+  <url>
+    <loc>https://dianzanfoundry.com/ru/custom-cnc-castings/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/custom-cnc-castings/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/custom-cnc-castings/"/>
   </url>
 </urlset>
