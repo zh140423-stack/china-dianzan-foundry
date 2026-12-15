@@ -464,8 +464,8 @@ const TRANSLATIONS = {
     lblPart: "Part Name / Crusher Model / Drawing #",
     phPart: "e.g. HP300 Mantle, SMD-110 Jaw Plate, or Custom Drawing",
     lblMaterial: "Material Grade",
-    optMn18: "Mn18Cr2 / 110G13L Upgraded High Manganese",
-    optMn13: "Mn13Cr2 / 110G13L Standard Manganese",
+    optMn18: "Mn18Cr2 Upgraded High-Manganese (18% Mn)",
+    optMn13: "Mn13Cr2 / 110G13L Standard Manganese (GOST)",
     optMn22: "Mn22Cr2 Heavy-Duty High Manganese",
     optCr: "Cr20 / Cr26 / Cr27 High-Chrome White Iron",
     optSS: "304 / 316L / 2205 Duplex Stainless",
@@ -497,7 +497,7 @@ const TRANSLATIONS = {
     msgOnlineSending: "Sending inquiry to sales@dianzanfoundry.com...",
     msgOnlineSent: "Sent to sales@dianzanfoundry.com! To attach PDF/DWG/STEP files, use WhatsApp or Email below.",
     msgOnlineErr: "Online send failed — please use Email Draft or WhatsApp below.",
-    msgNeedContact: "Please enter a part model or your Email / WhatsApp contact first.",
+    msgNeedContact: "Please enter your Email or WhatsApp contact so we can reply with your quote.",
     msgEmailOpened: "Opening your email app for sales@dianzanfoundry.com — or send via:",
     msgGmailLabel: "Open Gmail Web",
     msgOpened: "Prepared message and opened your selected channel.",
@@ -623,8 +623,8 @@ const TRANSLATIONS = {
     lblPart: "Деталь / Модель дробилки / Номер чертежа",
     phPart: "Напр.: Броня КСД-1750, Щека СМД-110 или № чертежа",
     lblMaterial: "Марка стали / чугуна",
-    optMn18: "Mn18Cr2 / усиленная 110Г13Л",
-    optMn13: "110Г13Л / Mn13Cr2 (стандарт ГОСТ)",
+    optMn18: "Mn18Cr2 усиленная высокомарганцовистая (18% Mn)",
+    optMn13: "110Г13Л / Mn13Cr2 стандартная (ГОСТ 977-88)",
     optMn22: "Mn22Cr2 сверхпрочная марганцовистая",
     optCr: "Cr20 / Cr26 / Cr27 высокохромистый чугун",
     optSS: "304 / 316L / 2205 Duplex нержавеющая сталь",
@@ -656,7 +656,7 @@ const TRANSLATIONS = {
     msgOnlineSending: "Отправляем заявку на sales@dianzanfoundry.com...",
     msgOnlineSent: "Заявка отправлена на sales@dianzanfoundry.com! Чтобы приложить файл чертежа PDF/DWG/STEP, отправьте его в WhatsApp или на почту.",
     msgOnlineErr: "Не удалось отправить с сайта — используйте «Открыть в Почте» или WhatsApp ниже.",
-    msgNeedContact: "Укажите, пожалуйста, модель детали или ваш Email / WhatsApp.",
+    msgNeedContact: "Укажите, пожалуйста, ваш Email или WhatsApp, чтобы мы могли отправить расчёт.",
     msgEmailOpened: "Открываем почту на sales@dianzanfoundry.com — или отправьте через:",
     msgGmailLabel: "Открыть Gmail в браузере",
     msgOpened: "Сообщение готово, открываем выбранный канал связи.",
@@ -782,8 +782,8 @@ const TRANSLATIONS = {
     lblPart: "Pieza / Chancadora / Nº de Plano",
     phPart: "Ej.: Manto HP300, Mandíbula C125 o Nº de parte",
     lblMaterial: "Grado de Material",
-    optMn18: "Mn18Cr2 / 110G13L Alto Manganeso",
-    optMn13: "Mn13Cr2 Manganeso Estándar",
+    optMn18: "Mn18Cr2 Alto Manganeso Reforzado (18% Mn)",
+    optMn13: "Mn13Cr2 / 110G13L Manganeso Estándar",
     optMn22: "Mn22Cr2 Uso Severo",
     optCr: "Cr20 / Cr26 / Cr27 Hierro Alto Cromo",
     optSS: "304 / 316L / 2205 Duplex Inoxidable",
@@ -815,7 +815,7 @@ const TRANSLATIONS = {
     msgOnlineSending: "Enviando consulta a sales@dianzanfoundry.com...",
     msgOnlineSent: "¡Enviado a sales@dianzanfoundry.com! Para adjuntar planos PDF/DWG/STEP, use Email o WhatsApp abajo.",
     msgOnlineErr: "Error al enviar — use Borrador Email o WhatsApp abajo.",
-    msgNeedContact: "Ingrese un modelo de pieza o su Email / WhatsApp primero.",
+    msgNeedContact: "Ingrese su Email o WhatsApp para poder enviarle la cotización.",
     msgEmailOpened: "Abriendo correo para sales@dianzanfoundry.com — o envíe desde:",
     msgGmailLabel: "Abrir Gmail Web",
     msgOpened: "Solicitud preparada en el canal seleccionado.",
@@ -943,8 +943,8 @@ const TRANSLATIONS = {
     lblPart: "اسم القطعة / طراز الكسارة / رقم الرسم",
     phPart: "مثال: بطانة HP300 أو فك C125",
     lblMaterial: "نوع السبيكة",
-    optMn18: "فولاذ منغنيز عالي Mn18Cr2 / 110G13L",
-    optMn13: "فولاذ منغنيز قياسي Mn13Cr2",
+    optMn18: "فولاذ منغنيز عالي مقوى Mn18Cr2",
+    optMn13: "فولاذ منغنيز قياسي Mn13Cr2 / 110G13L",
     optMn22: "فولاذ منغنيز فائق التحمل Mn22Cr2",
     optCr: "حديد عالي الكروم Cr20 / Cr26 / Cr27",
     optSS: "فولاذ مقاوم للصدأ 304 / 316L / 2205",
@@ -976,7 +976,7 @@ const TRANSLATIONS = {
     msgOnlineSending: "جارٍ إرسال الطلب إلى sales@dianzanfoundry.com...",
     msgOnlineSent: "تم الإرسال إلى sales@dianzanfoundry.com! لإرفاق الرسومات استخدم واتساب أو البريد.",
     msgOnlineErr: "تعذر الإرسال المباشر — يرجى الإرسال عبر البريد الإلكتروني أو واتساب أدناه.",
-    msgNeedContact: "يرجى إدخال طراز القطعة أو البريد الإلكتروني / الواتساب أولاً.",
+    msgNeedContact: "يرجى إدخال بريدك الإلكتروني أو رقم الواتساب حتى نتمكن من إرسال عرض السعر.",
     msgEmailOpened: "تم فتح البريد إلى sales@dianzanfoundry.com — أو أرسل عبر:",
     msgGmailLabel: "فتح Gmail على الويب",
     msgOpened: "تم تجهيز نص الطلب وفتح القناة المختارة.",
@@ -1342,8 +1342,8 @@ function initRfqActions() {
     const rawNotes = document.getElementById("notes")?.value.trim() || "";
     const notes = marking ? `${rawNotes ? rawNotes + " | " : ""}Marking: ${marking}` : rawNotes;
 
-    if (!partModel && !buyerContact) {
-      setStatus(dict.msgNeedContact || "Please enter a part model or your Email / WhatsApp contact first.", null, true);
+    if (!buyerContact) {
+      setStatus(dict.msgNeedContact || "Please enter your Email or WhatsApp contact so we can reply with your quote.", null, true);
       document.getElementById("buyerContact")?.focus();
       return;
     }

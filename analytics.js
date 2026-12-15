@@ -263,8 +263,8 @@
     const buyerContact = (rfqData && rfqData.buyerContact ? String(rfqData.buyerContact) : "").trim();
     const notes = (rfqData && rfqData.notes ? String(rfqData.notes) : "").trim();
 
-    if (!partModel && !buyerContact) {
-      throw new Error("Please enter part model/dimensions or your contact.");
+    if (!buyerContact) {
+      throw new Error("Please enter your Email or WhatsApp contact.");
     }
 
     const payload = {
