@@ -1780,3 +1780,56 @@ html[lang="ar"] .section-head h2 {
   .lang-btn { padding-inline: .38rem; }
   .header-actions .btn svg { display: none; }
 }
+
+/* Each hammer view opens separately, including in the filtered gallery. */
+.hammer-pair {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 3px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--bg-bone);
+}
+.hammer-pair .gallery-trigger { aspect-ratio: auto; min-height: 0; height: 100%; }
+.gallery-trigger .jaw-load { object-position: center 69%; }
+.gallery-trigger .blade-shot { object-fit: contain; background: #212520; }
+.gallery-trigger .pallet-shot, .stage-photo-card .pallet-shot { object-fit: contain; background: white; }
+.gallery-trigger img.jaw-frame, .stage-photo-card img.jaw-frame,
+.lightbox-frame img.jaw-frame {
+  /* Show just the photograph inside the original vertical phone capture. */
+  object-fit: cover;
+  object-position: 50% 44.35%;
+}
+.gallery-trigger img.jaw-frame { transform: scale(1.015); }
+.gallery-trigger:hover img.jaw-frame { transform: scale(1.04); }
+.stage-photo-stack:has(.jaw-frame) { align-self: center; }
+.stage-photo-stack:has(.jaw-frame) .stage-photo-card { flex: none; }
+.stage-photo-card img.jaw-load, .stage-photo-card img.jaw-frame {
+  width: 100%;
+  aspect-ratio: 1.36;
+  min-height: 0;
+  height: auto;
+}
+.stage-photo-card img.jaw-load { object-position: center 69%; }
+@media (min-width: 781px) {
+  .gallery-card.featured + .gallery-card .gallery-trigger { aspect-ratio: .86; }
+}
+.lightbox-frame { min-width: 0; }
+.lightbox-frame img { max-width: 100%; max-height: min(76vh, calc(100dvh - 10rem)); object-fit: contain; }
+.lightbox-frame img.jaw-frame {
+  width: min(100%, 99vh, calc((100dvh - 10rem) * 1.32));
+  aspect-ratio: 1.35;
+  height: auto;
+  max-height: none;
+}
+.gallery-grid:has(> .gallery-card:nth-child(2):last-child) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+@media (max-width: 1024px) {
+  .stage-photo-stack:has(.jaw-frame) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .hero-copy h1, .spec-cell dd, .gallery-card, .related-product-card, .section-head h2,
+  .prod-spec-card, .rfq-ivory-head h3 { overflow-wrap: anywhere; }
+}
+@media (max-width: 780px) {
+  .gallery-grid:has(> .gallery-card:nth-child(2):last-child) { grid-template-columns: 1fr; }
+  .lightbox { padding: .8rem; }
+  .lightbox-bar { flex-direction: column; gap: .6rem; }
+}

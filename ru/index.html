@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=20261219a" />
+  <link rel="stylesheet" href="../styles.css?v=20261219gallery" />
   <link rel="canonical" href="https://dianzanfoundry.com/ru/" />
   <link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
   <link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
@@ -77,7 +77,7 @@
 
       <nav class="nav-links" aria-label="Навигация">
         <a href="#matcher" data-i18n="navMatcher">Подбор дробилки</a>
-        <a href="#workshop" data-i18n="navGallery">Фото цеха (14)</a>
+        <a href="#workshop" data-i18n="navGallery">Фото цеха</a>
         <a href="#trust" data-i18n="navTrust">NDA и контроль</a>
         <a href="#rfqForm" data-i18n="navRfq">Запрос расчёта</a>
       </nav>
@@ -345,115 +345,108 @@
     <section id="workshop" class="section-bone-alt">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="galHeading">Реальные фото цеха и отгрузок (14 фото)</h2>
-          <p data-i18n="galSub">Необработанные фото с производства: термообработка, карусельные станки ЧПУ, склад готовых броней и плит. Нажмите на фото для увеличения.</p>
+          <h2 data-i18n="galHeading">Цех и отгрузка</h2>
+          <p data-i18n="galSub">Нажмите на фото, чтобы увеличить его. Каждый снимок молотков открывается отдельно.</p>
         </div>
 
         <div class="gallery-filters" role="group" aria-label="Фильтр галереи">
-          <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">Все (14)</button>
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">Все</button>
           <button type="button" class="filter-btn" data-filter="jaw" data-i18n="fltJaw">Щековые плиты</button>
           <button type="button" class="filter-btn" data-filter="cone" data-i18n="fltCone">Конусные брони</button>
-          <button type="button" class="filter-btn" data-filter="hammer" data-i18n="fltHammer">Била и молотки</button>
-          <button type="button" class="filter-btn" data-filter="precision" data-i18n="fltPrecision">ЧПУ и точное литьё</button>
+          <button type="button" class="filter-btn" data-filter="hammer" data-i18n="fltHammer">Износостойкие детали</button>
+          <button type="button" class="filter-btn" data-filter="heavy" data-i18n="fltHeavy">Крупные детали</button>
+          <button type="button" class="filter-btn" data-filter="precision" data-i18n="fltPrecision">Мехобработка и литьё</button>
         </div>
 
         <div class="gallery-grid">
           <figure class="gallery-card featured" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="../assets/photo-cnc-cone-liners.jpg" data-caption-key="galCap1" aria-label="Увеличить фото карусельного станка">
-              <img src="../assets/photo-cnc-cone-liners.jpg" alt="Обработка конусной брони на карусельном станке ЧПУ" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/photo-cnc-cone-liners.jpg" data-caption-key="galCap1">
+              <img src="../assets/photo-cnc-cone-liners.jpg" alt="Синие брони конусной дробилки у карусельного станка." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap1">Обработка конусной брони на тяжёлом карусельном станке с ЧПУ, приводные шестерни и ящики.</figcaption>
+            <figcaption data-i18n="galCap1">Синие брони конусной дробилки у карусельного станка.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="../assets/photo-orange-concaves.jpg" data-caption-key="galCap2" aria-label="Увеличить фото сегментных броней">
-              <img src="../assets/photo-orange-concaves.jpg" alt="Сегментные брони чаши в экспортной обвязке" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/photo-orange-concaves.jpg" data-caption-key="galCap2">
+              <img src="../assets/photo-orange-concaves.jpg" alt="Оранжевые секции футеровки, стянутые стальной лентой." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap2">Упакованные сегментные брони и обработанные на ЧПУ посадочные кольца.</figcaption>
+            <figcaption data-i18n="galCap2">Оранжевые секции футеровки, стянутые стальной лентой.</figcaption>
           </figure>
-
-          <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="../assets/photo-export-yard-blowbars.jpg" data-caption-key="galCap3" aria-label="Увеличить фото склада отгрузки">
-              <img src="../assets/photo-export-yard-blowbars.jpg" alt="Высокохромистые била, щеки и брони перед погрузкой" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap3">Зона ОТК: высокохромистые била, щековые плиты и конусные брони перед упаковкой.</figcaption>
-          </figure>
-
           <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/jaw-01.jpg" data-caption-key="galCap4" aria-label="Увеличить фото плит Mn18Cr2">
-              <img src="../assets/gallery/jaw-01.jpg" alt="Рифленые щековые плиты Mn18Cr2 в цехе" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/jaw-yellow.jpg" data-caption-key="galCap3">
+              <img class="jaw-frame" src="../assets/gallery/jaw-yellow.jpg" alt="Щековые плиты в штабелях. Видны разные профили зубьев." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap4">Рифлёные дробящие плиты Mn18Cr2 после зачистки и контроля геометрии зуба.</figcaption>
+            <figcaption data-i18n="galCap3">Щековые плиты в штабелях. Видны разные профили зубьев.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/jaw-02.jpg" data-caption-key="galCap5" aria-label="Увеличить фото щек СМД">
-              <img src="../assets/gallery/jaw-02.jpg" alt="Подвижные и неподвижные щеки для СМД-109 и Metso" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/jaw-load.jpg" data-caption-key="galCap4">
+              <img class="jaw-load" src="../assets/gallery/jaw-load.jpg" alt="Поддоны со щековыми плитами в кузове грузовика." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap5">Подвижные и неподвижные щёки для СМД-109 / СМД-110 и Metso C-серии.</figcaption>
+            <figcaption data-i18n="galCap4">Поддоны со щековыми плитами в кузове грузовика.</figcaption>
           </figure>
-
-          <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/jaw-03.jpg" data-caption-key="galCap6" aria-label="Увеличить фото партии плит">
-              <img src="../assets/gallery/jaw-03.jpg" alt="Партия марганцовистых щековых плит перед упаковкой" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap6">Партия высокомарганцовистых плит перед укладкой в деревянную тару.</figcaption>
-          </figure>
-
-          <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/jaw-04.jpg" data-caption-key="galCap7" aria-label="Увеличить фото склада">
-              <img src="../assets/gallery/jaw-04.jpg" alt="Склад готовых плит дробилок со строповкой краном" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap7">Склад готовой продукции со строповкой краном для отгрузки.</figcaption>
-          </figure>
-
-          <figure class="gallery-card" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/cone-01.jpg" data-caption-key="galCap8" aria-label="Увеличить фото расточки конуса">
-              <img src="../assets/gallery/cone-01.jpg" alt="Проточка внутреннего конуса брони ЧПУ" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap8">Чистая проточка внутреннего посадочного конуса брони на станке с ЧПУ.</figcaption>
-          </figure>
-
-          <figure class="gallery-card" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/cone-02.jpg" data-caption-key="galCap9" aria-label="Увеличить фото конусов">
-              <img src="../assets/gallery/cone-02.jpg" alt="Конусные и неподвижные брони разных размеров" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap9">Приёмка конусных и неподвижных броней разных типоразмеров перед покраской.</figcaption>
-          </figure>
-
           <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/hammer-01.jpg" data-caption-key="galCap10" aria-label="Увеличить фото бил">
-              <img src="../assets/gallery/hammer-01.jpg" alt="Высокохромистые била и молотки на паллетах" loading="lazy" />
+            <div class="hammer-pair">
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/hammers-batch.jpg" data-caption-key="galCap15">
+              <img src="../assets/gallery/hammers-batch.jpg" alt="Партия литых молотков в цехе." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap10">Высокохромистые била и молотки роторных дробилок на паллетах в цехе.</figcaption>
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/hammers-close.jpg" data-caption-key="galCap5">
+              <img src="../assets/gallery/hammers-close.jpg" alt="Молотки дробилки с обработанными отверстиями под пальцы." loading="lazy" decoding="async" />
+            </button>
+            </div>
+            <figcaption data-i18n="hammerPair">Партия молотков дробилки и отверстия под пальцы крупным планом.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/hammer-02.jpg" data-caption-key="galCap11" aria-label="Увеличить фото молотков">
-              <img src="../assets/gallery/hammer-02.jpg" alt="Износостойкие молотки и отливки на проверке" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/blow-bars-packed.png" data-caption-key="galCap6">
+              <img class="pallet-shot" src="../assets/gallery/blow-bars-packed.png" alt="Била на деревянном поддоне со стальной обвязкой." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap11">Износостойкие молотки и отливки на проверке перед термообработкой и упаковкой.</figcaption>
+            <figcaption data-i18n="galCap6">Била на деревянном поддоне со стальной обвязкой.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/hammer-03.jpg" data-caption-key="galCap12" aria-label="Увеличить фото роторных бил">
-              <img src="../assets/gallery/hammer-03.jpg" alt="Комплекты роторных бил перед отгрузкой" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/boxed-parts.jpg" data-caption-key="galCap7">
+              <img src="../assets/gallery/boxed-parts.jpg" alt="Круглые и прямоугольные отливки в деревянном ящике." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap12">Готовые комплекты бил роторных дробилок и легированных деталей под отгрузку.</figcaption>
+            <figcaption data-i18n="galCap7">Круглые и прямоугольные отливки в деревянном ящике.</figcaption>
           </figure>
-
+          <figure class="gallery-card" data-category="heavy">
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/roller-dispatch.jpg" data-caption-key="galCap8">
+              <img src="../assets/gallery/roller-dispatch.jpg" alt="Валок в сборе с деревянной защитой вала." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap8">Валок в сборе с деревянной защитой вала.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="heavy">
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/flanged-body.jpg" data-caption-key="galCap9">
+              <img src="../assets/gallery/flanged-body.jpg" alt="Крупная цилиндрическая отливка с верхним и нижним фланцами." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap9">Крупная цилиндрическая отливка с верхним и нижним фланцами.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="heavy">
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/ribbed-casting.jpg" data-caption-key="galCap10">
+              <img src="../assets/gallery/ribbed-casting.jpg" alt="Отливка с рёбрами жёсткости и обработанной цилиндрической частью." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap10">Отливка с рёбрами жёсткости и обработанной цилиндрической частью.</figcaption>
+          </figure>
           <figure class="gallery-card" data-category="precision">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/precision-01.jpg" data-caption-key="galCap13" aria-label="Увеличить фото насосного литья">
-              <img src="../assets/gallery/precision-01.jpg" alt="Литьё деталей насосов, клапанов и кронштейнов" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/sleeves.jpg" data-caption-key="galCap11">
+              <img src="../assets/gallery/sleeves.jpg" alt="Обработанные втулки разных диаметров в цехе." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap13">Точно отлитые и обработанные детали насосов, клапанов и кронштейнов.</figcaption>
+            <figcaption data-i18n="galCap11">Обработанные втулки разных диаметров в цехе.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="precision">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/precision-02.jpg" data-caption-key="galCap14" aria-label="Увеличить фото нержавеющих деталей">
-              <img src="../assets/gallery/precision-02.jpg" alt="Сложные детали из нержавеющей и легированной стали ЧПУ" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/bored-flanges.jpg" data-caption-key="galCap12">
+              <img src="../assets/gallery/bored-flanges.jpg" alt="Фланцевые детали со ступенчатой расточкой и отверстиями под болты." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap14">Сложные детали из нержавеющей и легированной стали после ЧПУ обработки.</figcaption>
+            <figcaption data-i18n="galCap12">Фланцевые детали со ступенчатой расточкой и отверстиями под болты.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="precision">
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/brake-discs.jpg" data-caption-key="galCap13">
+              <img src="../assets/gallery/brake-discs.jpg" alt="Обработанные тормозные диски у контрольного стола." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap13">Обработанные тормозные диски у контрольного стола.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="precision">
+            <button type="button" class="gallery-trigger" data-img="../assets/gallery/cast-blade.jpg" data-caption-key="galCap14">
+              <img class="blade-shot" src="../assets/gallery/cast-blade.jpg" alt="Литая деталь с ребром и шестигранным отверстием." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap14">Литая деталь с ребром и шестигранным отверстием.</figcaption>
           </figure>
         </div>
       </div>
@@ -712,6 +705,6 @@
   </div>
 
   <script src="../analytics.js" defer></script>
-  <script src="../app.js?v=20261219a"></script>
+  <script src="../app.js?v=20261219gallery"></script>
 </body>
 </html>

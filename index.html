@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261219a" />
+  <link rel="stylesheet" href="styles.css?v=20261219gallery" />
   <link rel="canonical" href="https://dianzanfoundry.com/" />
   <link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
   <link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
@@ -76,7 +76,7 @@
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#matcher" data-i18n="navMatcher">Crusher Match</a>
-        <a href="#workshop" data-i18n="navGallery">Workshop (14)</a>
+        <a href="#workshop" data-i18n="navGallery">Workshop</a>
         <a href="#trust" data-i18n="navTrust">NDA &amp; QC</a>
         <a href="#rfqForm" data-i18n="navRfq">Direct RFQ</a>
       </nav>
@@ -344,119 +344,112 @@
       </div>
     </section>
 
-    <!-- STRATUM 2B: 14-PHOTO REAL WORKSHOP GALLERY -->
+    <!-- STRATUM 2B: WORKSHOP GALLERY -->
     <section id="workshop" class="section-bone-alt">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="galHeading">Real Workshop &amp; Shipping Gallery (14 Photos)</h2>
-          <p data-i18n="galSub">Unretouched floor photos from heat treatment, jaw-plate finishing, vertical CNC turning, and crated export loads. Click any image to zoom.</p>
+          <h2 data-i18n="galHeading">Workshop &amp; shipping gallery</h2>
+          <p data-i18n="galSub">Select a photo to see the full detail. The hammer pair opens one view at a time.</p>
         </div>
 
         <div class="gallery-filters" role="group" aria-label="Gallery Category Filter">
-          <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">All (14)</button>
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">All</button>
           <button type="button" class="filter-btn" data-filter="jaw" data-i18n="fltJaw">Jaw Plates</button>
           <button type="button" class="filter-btn" data-filter="cone" data-i18n="fltCone">Cone Liners</button>
-          <button type="button" class="filter-btn" data-filter="hammer" data-i18n="fltHammer">Blow Bars &amp; Hammers</button>
-          <button type="button" class="filter-btn" data-filter="precision" data-i18n="fltPrecision">CNC &amp; Precision</button>
+          <button type="button" class="filter-btn" data-filter="hammer" data-i18n="fltHammer">Wear parts</button>
+          <button type="button" class="filter-btn" data-filter="heavy" data-i18n="fltHeavy">Heavy components</button>
+          <button type="button" class="filter-btn" data-filter="precision" data-i18n="fltPrecision">Machining &amp; castings</button>
         </div>
 
         <div class="gallery-grid">
           <figure class="gallery-card featured" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="assets/photo-cnc-cone-liners.jpg" data-caption-key="galCap1" aria-label="Zoom CNC cone mantles photo">
-              <img src="assets/photo-cnc-cone-liners.jpg" alt="Vertical CNC lathe turning blue cone crusher mantles and drive gears" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/photo-cnc-cone-liners.jpg" data-caption-key="galCap1">
+              <img src="assets/photo-cnc-cone-liners.jpg" alt="Blue cone liners beside the vertical lathe." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap1">Heavy vertical CNC lathe turning finished blue cone crusher mantles, drive gears, and wooden export crates.</figcaption>
+            <figcaption data-i18n="galCap1">Blue cone liners beside the vertical lathe.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="assets/photo-orange-concaves.jpg" data-caption-key="galCap2" aria-label="Zoom bowl liners photo">
-              <img src="assets/photo-orange-concaves.jpg" alt="Export-strapped orange crusher bowl liner segments" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/photo-orange-concaves.jpg" data-caption-key="galCap2">
+              <img src="assets/photo-orange-concaves.jpg" alt="Orange liner segments secured with steel straps." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap2">Export-strapped orange crusher bowl liner segments alongside CNC-turned seating rings.</figcaption>
+            <figcaption data-i18n="galCap2">Orange liner segments secured with steel straps.</figcaption>
           </figure>
-
-          <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="assets/photo-export-yard-blowbars.jpg" data-caption-key="galCap3" aria-label="Zoom export yard blow bars photo">
-              <img src="assets/photo-export-yard-blowbars.jpg" alt="High-chrome blow bars in steel racks and jaw plates ready for export" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap3">Inspection bay staging high-chrome blow bars on steel racks, jaw plates, and machined cone mantles.</figcaption>
-          </figure>
-
           <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/jaw-01.jpg" data-caption-key="galCap4" aria-label="Zoom jaw plates stack photo">
-              <img src="assets/gallery/jaw-01.jpg" alt="Corrugated Mn18Cr2 jaw crusher plates stacked in foundry workshop" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/jaw-yellow.jpg" data-caption-key="galCap3">
+              <img class="jaw-frame" src="assets/gallery/jaw-yellow.jpg" alt="Jaw plates stacked by size, with the tooth profiles visible." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap4">Corrugated Mn18Cr2 jaw crusher plates stacked after grinding and edge inspection.</figcaption>
+            <figcaption data-i18n="galCap3">Jaw plates stacked by size, with the tooth profiles visible.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/jaw-02.jpg" data-caption-key="galCap5" aria-label="Zoom SMD and Metso jaw dies photo">
-              <img src="assets/gallery/jaw-02.jpg" alt="Heavy movable and fixed jaw dies ready for SMD-109 and Metso C-series" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/jaw-load.jpg" data-caption-key="galCap4">
+              <img class="jaw-load" src="assets/gallery/jaw-load.jpg" alt="Pallets of jaw plates strapped down on a truck." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap5">Heavy movable and fixed jaw dies ready for SMD-109 / Metso C-series replacement.</figcaption>
+            <figcaption data-i18n="galCap4">Pallets of jaw plates strapped down on a truck.</figcaption>
           </figure>
-
-          <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/jaw-03.jpg" data-caption-key="galCap6" aria-label="Zoom manganese jaw castings photo">
-              <img src="assets/gallery/jaw-03.jpg" alt="Freshly cast high-manganese jaw dies grouped before export crating" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap6">Freshly cast high-manganese jaw dies grouped by crusher model before timber crating.</figcaption>
-          </figure>
-
-          <figure class="gallery-card" data-category="jaw">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/jaw-04.jpg" data-caption-key="galCap7" aria-label="Zoom warehouse jaw dispatch bay photo">
-              <img src="assets/gallery/jaw-04.jpg" alt="Warehouse dispatch bay holding finished jaw crusher plates with overhead crane" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap7">Warehouse dispatch bay holding finished jaw crusher plates with crane lifting slings.</figcaption>
-          </figure>
-
-          <figure class="gallery-card" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/cone-01.jpg" data-caption-key="galCap8" aria-label="Zoom CNC cone mantle bore photo">
-              <img src="assets/gallery/cone-01.jpg" alt="CNC-machined cone crusher mantle inner bore taper" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap8">CNC-machined cone crusher mantle bores showing smooth metallic seating taper.</figcaption>
-          </figure>
-
-          <figure class="gallery-card" data-category="cone">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/cone-02.jpg" data-caption-key="galCap9" aria-label="Zoom multi-size cone mantles photo">
-              <img src="assets/gallery/cone-02.jpg" alt="Multi-size cone mantles and concave rings inspected before painting" loading="lazy" />
-            </button>
-            <figcaption data-i18n="galCap9">Multi-size cone mantles and concave rings inspected before protective export painting.</figcaption>
-          </figure>
-
           <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/hammer-01.jpg" data-caption-key="galCap10" aria-label="Zoom blow bars pallet photo">
-              <img src="assets/gallery/hammer-01.jpg" alt="High-chrome impactor blow bars and quarry hammers racked for QC" loading="lazy" />
+            <div class="hammer-pair">
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/hammers-batch.jpg" data-caption-key="galCap15">
+              <img src="assets/gallery/hammers-batch.jpg" alt="Rows of cast hammers on the workshop floor." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap10">High-chrome impactor blow bars and quarry hammers racked for heat-batch QC.</figcaption>
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/hammers-close.jpg" data-caption-key="galCap5">
+              <img src="assets/gallery/hammers-close.jpg" alt="Crusher hammers with machined pin bores." loading="lazy" decoding="async" />
+            </button>
+            </div>
+            <figcaption data-i18n="hammerPair">Crusher hammers in batches and a close-up of the pin bores.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/hammer-02.jpg" data-caption-key="galCap11" aria-label="Zoom crusher hammers photo">
-              <img src="assets/gallery/hammer-02.jpg" alt="Alloy crusher hammers and wear castings staged on shop pallets" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/blow-bars-packed.png" data-caption-key="galCap6">
+              <img class="pallet-shot" src="assets/gallery/blow-bars-packed.png" alt="Blow bars strapped to a wooden pallet." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap11">Alloy crusher hammers and heavy wear castings staged across shop floor pallets.</figcaption>
+            <figcaption data-i18n="galCap6">Blow bars strapped to a wooden pallet.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="hammer">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/hammer-03.jpg" data-caption-key="galCap12" aria-label="Zoom impact rotor bars photo">
-              <img src="assets/gallery/hammer-03.jpg" alt="Finished rotor impact bars and heavy alloy components awaiting shipment" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/boxed-parts.jpg" data-caption-key="galCap7">
+              <img src="assets/gallery/boxed-parts.jpg" alt="Round and rectangular castings packed in a wooden crate." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap12">Finished rotor impact bars and heavy alloy wear components awaiting shipment.</figcaption>
+            <figcaption data-i18n="galCap7">Round and rectangular castings packed in a wooden crate.</figcaption>
           </figure>
-
+          <figure class="gallery-card" data-category="heavy">
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/roller-dispatch.jpg" data-caption-key="galCap8">
+              <img src="assets/gallery/roller-dispatch.jpg" alt="Heavy roller assembly with timber protection around the shaft." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap8">Heavy roller assembly with timber protection around the shaft.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="heavy">
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/flanged-body.jpg" data-caption-key="galCap9">
+              <img src="assets/gallery/flanged-body.jpg" alt="Large cylindrical casting with upper and lower flanges." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap9">Large cylindrical casting with upper and lower flanges.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="heavy">
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/ribbed-casting.jpg" data-caption-key="galCap10">
+              <img src="assets/gallery/ribbed-casting.jpg" alt="Ribbed casting and machined cylindrical section in the workshop." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap10">Ribbed casting and machined cylindrical section in the workshop.</figcaption>
+          </figure>
           <figure class="gallery-card" data-category="precision">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/precision-01.jpg" data-caption-key="galCap13" aria-label="Zoom precision pump valve castings photo">
-              <img src="assets/gallery/precision-01.jpg" alt="Precision-cast and machined industrial pump, valve, and bracket castings" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/sleeves.jpg" data-caption-key="galCap11">
+              <img src="assets/gallery/sleeves.jpg" alt="Machined sleeves of different diameters on the shop floor." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap13">Precision-cast and machined industrial pump, valve, and mechanical bracket castings.</figcaption>
+            <figcaption data-i18n="galCap11">Machined sleeves of different diameters on the shop floor.</figcaption>
           </figure>
-
           <figure class="gallery-card" data-category="precision">
-            <button type="button" class="gallery-trigger" data-img="assets/gallery/precision-02.jpg" data-caption-key="galCap14" aria-label="Zoom stainless CNC components photo">
-              <img src="assets/gallery/precision-02.jpg" alt="Complex stainless and alloy steel components turned to strict tolerances" loading="lazy" />
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/bored-flanges.jpg" data-caption-key="galCap12">
+              <img src="assets/gallery/bored-flanges.jpg" alt="Flanged components with stepped bores and bolt holes." loading="lazy" decoding="async" />
             </button>
-            <figcaption data-i18n="galCap14">Complex multi-alloy steel and stainless components turned to strict drawing tolerances.</figcaption>
+            <figcaption data-i18n="galCap12">Flanged components with stepped bores and bolt holes.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="precision">
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/brake-discs.jpg" data-caption-key="galCap13">
+              <img src="assets/gallery/brake-discs.jpg" alt="Machined brake discs stacked by the inspection bench." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap13">Machined brake discs stacked by the inspection bench.</figcaption>
+          </figure>
+          <figure class="gallery-card" data-category="precision">
+            <button type="button" class="gallery-trigger" data-img="assets/gallery/cast-blade.jpg" data-caption-key="galCap14">
+              <img class="blade-shot" src="assets/gallery/cast-blade.jpg" alt="Cast component with a raised rib and hexagonal opening." loading="lazy" decoding="async" />
+            </button>
+            <figcaption data-i18n="galCap14">Cast component with a raised rib and hexagonal opening.</figcaption>
           </figure>
         </div>
       </div>
@@ -717,6 +710,6 @@
   </div>
 
   <script src="analytics.js" defer></script>
-  <script src="app.js?v=20261219a"></script>
+  <script src="app.js?v=20261219gallery"></script>
 </body>
 </html>
