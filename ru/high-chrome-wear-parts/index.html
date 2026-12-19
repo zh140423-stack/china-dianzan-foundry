@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="../../assets/logo-dianzan.png" />
-  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../styles.css?v=20261219a" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Била роторных дробилок, молотки и насосы из чугуна Cr20 / Cr26 / Cr27","description":"Литьё из высокохромистого чугуна Cr20, Cr26, Cr27: била роторных дробилок Hazemag, Kleemann, СМД, молотки и рабочие колеса шламовых насосов с проверкой твёрдости HRC.","brand":{"@type":"Brand","name":"China Dianzan Foundry & Machinery"},"url":"https://dianzanfoundry.com/ru/high-chrome-wear-parts/"}</script>
 </head>
 <body id="top" data-product-category="high-chrome-wear-parts">
@@ -33,7 +33,7 @@
         <a href="#specs">Модели и марки</a>
         <a href="#workshop">Фото цеха</a>
         <a href="#trust">NDA и контроль</a>
-        <a href="#rfq">Запрос расчёта</a>
+        <a href="#rfqForm">Запрос расчёта</a>
       </nav>
 
       <div class="header-actions">
@@ -78,7 +78,7 @@
           </dl>
 
           <div class="hero-cta-row">
-            <a href="#rfq" class="btn btn-primary btn-lg">Отправить чертёж на расчёт</a>
+            <a href="#rfqForm" class="btn btn-primary btn-lg">Отправить чертёж на расчёт</a>
             <a href="../../assets/China-Dianzan-Catalog-RU-2026.pdf" download class="btn btn-outline-dark btn-lg">
               <span>Скачать каталог (PDF)</span>
             </a>
@@ -341,7 +341,8 @@
             </div>
           </aside>
 
-          <form class="rfq-ivory-card" id="rfqForm">
+          <form id="rfqForm" class="rfq-ivory-card" method="post" enctype="multipart/form-data" action="https://formsubmit.co/sales@dianzanfoundry.com" novalidate>
+            <input type="hidden" name="_subject" value="Dianzan RFQ | Parts enquiry" />
             <div class="rfq-card-head">
               <h3>Отправить чертёж или артикул на расчёт</h3>
               <span class="mono">Ответ завода в течение 24 часов</span>
@@ -350,18 +351,22 @@
             <div class="form-grid">
               <div class="form-row">
                 <label for="partName">Деталь / Модель ДРО / Номер чертежа</label>
-                <input type="text" id="partName" name="partName" value="Била Cr26 / Рабочее колесо шламового насоса Cr27" placeholder="Напр.: КСД-1750 1280.05.206 или СМД-109" />
+                <input type="text" id="partName" name="partName" placeholder="Била Cr26 / Рабочее колесо шламового насоса Cr27" />
               </div>
 
               <div class="form-split">
                 <div class="form-row">
                   <label for="materialGrade">Требуемый сплав / сталь</label>
                   <select id="materialGrade" name="materialGrade">
+                    <option value="Per drawing / mixed grades" data-i18n="unknownGrade">По чертежу / разные марки / требуется подбор</option>
+                    <option value="110G13L" data-i18n="optGost">110Г13Л · ГОСТ</option>
                     <option value="Mn18Cr2">Mn18Cr2 усиленная высокомарганцовистая (18% Mn)</option>
-                    <option value="Mn13Cr2">110Г13Л / Mn13Cr2 стандартная (ГОСТ 977-88)</option>
+                    <option value="Mn13Cr2" data-i18n="optMn13">Mn13Cr2</option>
                     <option value="Mn22Cr2">Mn22Cr2 сверхпрочная марганцовистая</option>
-                    <option value="High-Cr Iron" selected="selected">Cr20 / Cr26 / Cr27 высокохромистый чугун</option>
-                    <option value="Stainless / Duplex">304 / 316L / 2205 Duplex нержавеющая сталь</option>
+                    <option value="Cr27">Cr27</option>
+                    <option value="Cr26">Cr26</option>
+                    <option value="Cr20">Cr20</option>
+                    <option value="Stainless / Duplex" data-i18n="optSS">304 / 316L нержавеющая · 2205 дуплекс</option>
                     <option value="Carbon / Alloy Steel">WCB / 40Cr / 42CrMo конструкционная сталь</option>
                     <option value="Ductile Iron / Bronze">ВЧШГ высокопрочный чугун / бронза</option>
                   </select>
@@ -394,6 +399,14 @@
                 <textarea id="notes" name="notes" rows="2" placeholder="Заготовка или чистовая ЧПУ обработка по чертежу (PDF/DWG/STEP)..."></textarea>
               </div>
 
+              <div class="form-row attachment-row">
+                <label for="rfqAttachment" data-i18n="fileLabel">Чертёж, фото или список деталей (необязательно)</label>
+                <div id="fileLimits"><span data-i18n="fileLimits">Один файл до 10 МБ</span> · <bdi>PDF, DWG, STEP/STP, XLS/XLSX, JPG, PNG</bdi></div>
+                <p id="filePolicy"><span data-i18n="filePolicy">Файл передаётся через FormSubmit только при отправке заявки на сайте. Конфиденциальные чертежи и большие файлы отправляйте напрямую на почту.</span> <a dir="ltr" href="mailto:sales@dianzanfoundry.com">sales@dianzanfoundry.com</a></p>
+                <input type="file" id="rfqAttachment" name="attachment" accept=".pdf,.dwg,.step,.stp,.xls,.xlsx,.jpg,.jpeg,.png" aria-describedby="fileLimits filePolicy formFeedback" />
+                <button type="button" id="removeFile" data-i18n="clearFile" hidden>Удалить файл</button>
+              </div>
+
               <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
 
               <div class="form-actions">
@@ -403,7 +416,7 @@
                 <button type="button" id="sendTgBtn" class="btn btn-outline-bone btn-md">Написать в Telegram</button>
                 <button type="button" id="copyRfqBtn" class="btn btn-outline-bone btn-md">Копировать текст</button>
               </div>
-              <p class="form-hint">Отправьте заявку на сайте выше или прикрепите чертёж (PDF/DWG/STEP) в WhatsApp, Telegram или Почту.</p>
+              <p class="form-hint" data-i18n="formHint">В почте, WhatsApp и Telegram прикрепите файлы вручную.</p>
             </div>
           </form>
         </div>
@@ -441,6 +454,6 @@
   </div>
 
   <script src="../../analytics.js" defer></script>
-  <script src="../../app.js"></script>
+  <script src="../../app.js?v=20261219a"></script>
 </body>
 </html>

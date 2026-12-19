@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../styles.css?v=20261219a" />
   <link rel="canonical" href="https://dianzanfoundry.com/ru/" />
   <link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
   <link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
@@ -79,7 +79,7 @@
         <a href="#matcher" data-i18n="navMatcher">Подбор дробилки</a>
         <a href="#workshop" data-i18n="navGallery">Фото цеха (14)</a>
         <a href="#trust" data-i18n="navTrust">NDA и контроль</a>
-        <a href="#rfq" data-i18n="navRfq">Запрос расчёта</a>
+        <a href="#rfqForm" data-i18n="navRfq">Запрос расчёта</a>
       </nav>
 
       <div class="header-actions">
@@ -110,10 +110,8 @@
     <section class="hero-monolith">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h1 data-i18n="heroTitle">Износостойкое литьё и ЧПУ обработка — строго по вашим чертежам</h1>
-          <p class="hero-lead" data-i18n="heroLead">
-            Прямой литейный завод с собственной плавкой и карусельными станками ЧПУ в Китае (пров. Хэнань). Поставляем брони, щековые плиты, била из стали 110Г13Л / Mn18Cr2 / Mn22Cr2 и насосное литьё строго по 2D/3D чертежам или каталожным номерам.
-          </p>
+          <h1 data-i18n="heroTitle">Брони дробилок и литьё с обработкой на ЧПУ</h1>
+          <p class="hero-lead" data-i18n="heroLead">Отливаем и обрабатываем щековые плиты, конусные брони, била и детали насосов в Хэнани, Китай. Для расчёта пришлите чертёж, номер детали или список позиций.</p>
 
           <dl class="hero-specs">
             <div class="spec-cell">
@@ -131,15 +129,16 @@
           </dl>
 
           <div class="hero-cta-row">
-            <a href="#rfq" class="btn btn-primary btn-lg" data-i18n="ctaQuote">Отправить чертёж на расчёт</a>
+            <a href="#rfqForm" class="btn btn-primary btn-lg" data-i18n="ctaQuote">Запросить цену</a>
             <a href="../assets/China-Dianzan-Catalog-RU-2026.pdf" id="catalogDownloadLink" download class="btn btn-outline-dark btn-lg">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
                 <polyline points="7 10 12 15 17 10" />
                 <line x1="12" y1="15" x2="12" y2="3" />
               </svg>
-              <span data-i18n="ctaCatalog">Скачать каталог (PDF)</span>
+              <span data-i18n="ctaCatalog">Каталог 2026 · PDF</span>
             </a>
+            <a class="dealer-link" href="#dealers" data-i18n="dealerLink">Для дилеров</a>
           </div>
         </div>
 
@@ -274,7 +273,7 @@
             <tbody>
               <tr>
                 <td data-i18n="tr1Col1">Марганцовистое литьё</td>
-                <td class="mono">Mn13Cr2 / Mn18Cr2 / Mn22Cr2 (110Г13Л)</td>
+                <td class="mono">Mn13Cr2 / Mn18Cr2 / Mn22Cr2 / 110Г13Л</td>
                 <td data-i18n="tr1Col3">Щековые плиты СМД, брони КСД/КМД, мантии и чаши Metso/Sandvik</td>
                 <td data-i18n="tr1Col4">Режим закалки + паспорт спектрометра</td>
               </tr>
@@ -306,35 +305,35 @@
             <p data-i18n="prodGridSub">Откройте нужное направление, чтобы посмотреть перечень моделей ДРО, марки стали и порядок расчёта по чертежам.</p>
           </div>
           <div class="product-links-grid">
-            <a class="product-link-card" href="jaw-crusher-plates/">
+            <a class="product-link-card" data-line="jaw-crusher-plates" href="jaw-crusher-plates/">
               <div>
-                <span class="prod-tag mono">110Г13Л / Mn18Cr2 / Mn22Cr2</span>
-                <h4>Щековые дробящие плиты</h4>
-                <p>Неподвижные и подвижные щёки для СМД-108/109/110/111, Metso C-серии и Sandvik CJ.</p>
+                <span class="prod-tag mono" data-i18n="line0Tag">110Г13Л / Mn18Cr2 / Mn22Cr2</span>
+                <h4 data-i18n="line0Name">Щековые дробящие плиты</h4>
+                <p data-i18n="line0Desc">Неподвижные и подвижные щёки для СМД-108/109/110/111, Metso C-серии и Sandvik CJ.</p>
               </div>
               <span class="product-link-cta" data-i18n="prodCardCta">Характеристики и заказ по чертежу →</span>
             </a>
-            <a class="product-link-card" href="cone-crusher-liners/">
+            <a class="product-link-card" data-line="cone-crusher-liners" href="cone-crusher-liners/">
               <div>
-                <span class="prod-tag mono">Mn18Cr2 / Mn22Cr2 · ЧПУ расточка</span>
-                <h4>Брони конусных дробилок</h4>
-                <p>Подвижные и неподвижные конусы для КСД/КМД-1200/1750/2200, Metso HP и Sandvik CH.</p>
+                <span class="prod-tag mono" data-i18n="line1Tag">Mn18Cr2 / Mn22Cr2 · ЧПУ расточка</span>
+                <h4 data-i18n="line1Name">Брони конусных дробилок</h4>
+                <p data-i18n="line1Desc">Подвижные и неподвижные конусы для КСД/КМД-1200/1750/2200, Metso HP и Sandvik CH.</p>
               </div>
               <span class="product-link-cta" data-i18n="prodCardCta">Характеристики и заказ по чертежу →</span>
             </a>
-            <a class="product-link-card" href="high-chrome-wear-parts/">
+            <a class="product-link-card" data-line="high-chrome-wear-parts" href="high-chrome-wear-parts/">
               <div>
-                <span class="prod-tag mono">Cr20 / Cr26 / Cr27 чугун</span>
-                <h4>Била и детали из Cr26/Cr27</h4>
-                <p>Била роторных дробилок, молотки и рабочие колеса шламовых насосов Cr27.</p>
+                <span class="prod-tag mono" data-i18n="line2Tag">Cr20 / Cr26 / Cr27 чугун</span>
+                <h4 data-i18n="line2Name">Била и детали из Cr26/Cr27</h4>
+                <p data-i18n="line2Desc">Била роторных дробилок, молотки и рабочие колеса шламовых насосов Cr27.</p>
               </div>
               <span class="product-link-cta" data-i18n="prodCardCta">Характеристики и заказ по чертежу →</span>
             </a>
-            <a class="product-link-card" href="custom-cnc-castings/">
+            <a class="product-link-card" data-line="custom-cnc-castings" href="custom-cnc-castings/">
               <div>
-                <span class="prod-tag mono">316L / 2205 · 42CrMo · WCB · NDA</span>
-                <h4>Литьё и ЧПУ по чертежам</h4>
-                <p>Отливки 200–5000 кг, валы 42CrMo и корпуса клапанов строго по вашим чертежам.</p>
+                <span class="prod-tag mono" data-i18n="line3Tag">316L / 2205 · 42CrMo · WCB · NDA</span>
+                <h4 data-i18n="line3Name">Литьё и ЧПУ по чертежам</h4>
+                <p data-i18n="line3Desc">Отливки 200–5000 кг, валы 42CrMo и корпуса клапанов строго по вашим чертежам.</p>
               </div>
               <span class="product-link-cta" data-i18n="prodCardCta">Характеристики и заказ по чертежу →</span>
             </a>
@@ -460,6 +459,26 @@
       </div>
     </section>
 
+    <section id="dealers" aria-labelledby="dealerHeading">
+      <div class="container dealer-row">
+        <div>
+          <h2 id="dealerHeading" data-i18n="dealerTitle">Поставки для дилеров и ремонтных предприятий</h2>
+          <p data-i18n="dealerText">Готовите тендер или пополняете склад? Пришлите перечень деталей, количество, пункт доставки и срок подачи предложения. Укажите, нужны ли отливки без маркировки, ваш номер детали или соглашение о конфиденциальности. Проверим каждую позицию по чертежам.</p>
+        </div>
+        <button type="button" id="dealerQuote" class="btn btn-primary btn-lg" data-i18n="dealerAction">Запросить расчёт по списку</button>
+      </div>
+    </section>
+
+    <dialog id="orderGuide" aria-labelledby="guideTitle">
+      <button type="button" class="guide-close" data-i18n="guideClose">Close</button>
+      <h3 id="guideTitle"></h3>
+      <strong class="guide-spec mono" dir="ltr"></strong>
+      <p class="guide-summary"></p>
+      <p data-i18n="guideOrder"></p>
+      <button type="button" class="btn btn-primary btn-md guide-quote" data-i18n="ctaQuote">Запросить цену</button>
+      <a class="guide-details" data-i18n="guideDetails"></a>
+    </dialog>
+
     <section id="trust" class="section-blueprint">
       <div class="container">
         <div class="section-head">
@@ -581,7 +600,8 @@
             </div>
           </div>
 
-          <form id="rfqForm" class="rfq-ivory-card" novalidate>
+          <form id="rfqForm" class="rfq-ivory-card" method="post" enctype="multipart/form-data" action="https://formsubmit.co/sales@dianzanfoundry.com" novalidate>
+            <input type="hidden" name="_subject" value="Dianzan RFQ | Parts enquiry" />
             <div class="rfq-ivory-head">
               <h3 data-i18n="rfqFormTitle">Быстрый запрос цены по чертежу</h3>
               <span class="mono" data-i18n="rfqBadge">Ответ завода за 24 часа</span>
@@ -590,18 +610,22 @@
             <div class="form-grid">
               <div class="form-row">
                 <label for="partName" data-i18n="lblPart">Деталь / Модель дробилки / Номер чертежа</label>
-                <input type="text" id="partName" name="partName" required data-i18n-placeholder="phPart" placeholder="Напр.: Броня КСД-1750, Щека СМД-110 или № чертежа" />
+                <input type="text" id="partName" name="partName" data-i18n-placeholder="phPart" placeholder="Напр.: Броня КСД-1750, Щека СМД-110 или № чертежа" />
               </div>
 
               <div class="form-split">
                 <div class="form-row">
                   <label for="materialGrade" data-i18n="lblMaterial">Марка стали / чугуна</label>
                   <select id="materialGrade" name="materialGrade">
+                    <option value="Per drawing / mixed grades" data-i18n="unknownGrade">По чертежу / разные марки / требуется подбор</option>
+                    <option value="110G13L" data-i18n="optGost">110Г13Л · ГОСТ</option>
                     <option value="Mn18Cr2" data-i18n="optMn18">Mn18Cr2 усиленная высокомарганцовистая (18% Mn)</option>
-                    <option value="Mn13Cr2" data-i18n="optMn13">110Г13Л / Mn13Cr2 стандартная (ГОСТ 977-88)</option>
+                    <option value="Mn13Cr2" data-i18n="optMn13">Mn13Cr2</option>
                     <option value="Mn22Cr2" data-i18n="optMn22">Mn22Cr2 сверхпрочная марганцовистая</option>
-                    <option value="High-Cr Iron" data-i18n="optCr">Cr20 / Cr26 / Cr27 высокохромистый чугун</option>
-                    <option value="Stainless / Duplex" data-i18n="optSS">304 / 316L / 2205 Duplex нержавеющая сталь</option>
+                    <option value="Cr27">Cr27</option>
+                    <option value="Cr26">Cr26</option>
+                    <option value="Cr20">Cr20</option>
+                    <option value="Stainless / Duplex" data-i18n="optSS">304 / 316L нержавеющая · 2205 дуплекс</option>
                     <option value="Carbon / Alloy Steel" data-i18n="optAlloy">WCB / 40Cr / 42CrMo конструкционная сталь</option>
                     <option value="Ductile Iron / Bronze" data-i18n="optIron">ВЧШГ высокопрочный чугун / бронза</option>
                   </select>
@@ -634,6 +658,14 @@
                 <textarea id="notes" name="notes" rows="2" data-i18n-placeholder="phNotes" placeholder="Заготовка или чистовая ЧПУ обработка по чертежу (PDF/DWG/STEP)..."></textarea>
               </div>
 
+              <div class="form-row attachment-row">
+                <label for="rfqAttachment" data-i18n="fileLabel">Чертёж, фото или список деталей (необязательно)</label>
+                <div id="fileLimits"><span data-i18n="fileLimits">Один файл до 10 МБ</span> · <bdi>PDF, DWG, STEP/STP, XLS/XLSX, JPG, PNG</bdi></div>
+                <p id="filePolicy"><span data-i18n="filePolicy">Файл передаётся через FormSubmit только при отправке заявки на сайте. Конфиденциальные чертежи и большие файлы отправляйте напрямую на почту.</span> <a dir="ltr" href="mailto:sales@dianzanfoundry.com">sales@dianzanfoundry.com</a></p>
+                <input type="file" id="rfqAttachment" name="attachment" accept=".pdf,.dwg,.step,.stp,.xls,.xlsx,.jpg,.jpeg,.png" aria-describedby="fileLimits filePolicy formFeedback" />
+                <button type="button" id="removeFile" data-i18n="clearFile" hidden>Удалить файл</button>
+              </div>
+
               <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
 
               <div class="form-actions">
@@ -643,7 +675,7 @@
                 <button type="button" id="sendTgBtn" class="btn btn-outline-bone btn-md" data-i18n="btnSendTg">Написать в Telegram</button>
                 <button type="button" id="copyRfqBtn" class="btn btn-outline-bone btn-md" data-i18n="btnCopy">Копировать текст</button>
               </div>
-              <p class="form-hint" data-i18n="formHint">Отправьте заявку на сайте выше или прикрепите чертёж (PDF/DWG/STEP) в WhatsApp, Telegram или Почту.</p>
+              <p class="form-hint" data-i18n="formHint">В почте, WhatsApp и Telegram прикрепите файлы вручную.</p>
             </div>
           </form>
         </div>
@@ -680,6 +712,6 @@
   </div>
 
   <script src="../analytics.js" defer></script>
-  <script src="../app.js"></script>
+  <script src="../app.js?v=20261219a"></script>
 </body>
 </html>

@@ -158,8 +158,8 @@ const CRUSHER_DATA = {
     alloyTag: "110Г13Л · ГОСТ 977-88",
     en: {
       title: "CIS & Russian Crushers: SMD, KSD, KMD Series",
-      summary: "Direct foundry supply of jaw plates and cone mantles/concaves for CIS quarries and tender distributors in 110G13L (Mn13Cr2 / Mn18Cr2).",
-      alloy: "110G13L (Mn13Cr2) / Mn18Cr2 Upgraded Alloy",
+      summary: "Direct foundry supply of jaw plates and cone mantles/concaves for CIS quarries and tender distributors in 110G13L, Mn13Cr2 or Mn18Cr2.",
+      alloy: "110G13L / Mn13Cr2 / Mn18Cr2 Upgraded Alloy",
       tolerance: "Ready-to-fit Cast & CNC-Turned Seating",
       lead: "15–25 Days · FCA Border / CIF Port",
       nda: "Casting Strictly with Buyer Mark (e.g. IS / Drawing #)",
@@ -168,8 +168,8 @@ const CRUSHER_DATA = {
         "Cone Liners: KSD-1200, KMD-1200, KSD-1750, KMD-1750, KSD/KMD-2200",
         "Gyratory & Impact Hammers: KKD / SMD-75, SMD-86",
       ],
-      prefillPart: "KSD-1750 / SMD-110 Liners (110G13L)",
-      prefillMaterial: "Mn18Cr2",
+      prefillPart: "KSD-1750 / SMD-110 Liners",
+      prefillMaterial: "110G13L",
     },
     ru: {
       title: "Отечественные ДРО: СМД-108/109/110 и КСД/КМД-1200/1750/2200",
@@ -183,13 +183,13 @@ const CRUSHER_DATA = {
         "Конусные брони: КСД/КМД-1200, КСД/КМД-1750, КСД/КМД-2200",
         "Била, молотки, клинья и футеровки: СМД-75, СМД-86",
       ],
-      prefillPart: "Броня КСД-1750 / Плита СМД-110 (110Г13Л)",
-      prefillMaterial: "Mn18Cr2",
+      prefillPart: "Броня КСД-1750 / Плита СМД-110",
+      prefillMaterial: "110G13L",
     },
     es: {
       title: "Chancadoras Estándar CIS: Series SMD y KSD / KMD",
       summary: "Placas de mandíbula y mantos cónicos en 110G13L / Mn18Cr2 para operaciones de áridos y distribuidores de repuestos.",
-      alloy: "110G13L (Mn13Cr2) / Mn18Cr2",
+      alloy: "110G13L / Mn13Cr2 / Mn18Cr2",
       tolerance: "Mecanizado CNC en caras de asiento",
       lead: "15–25 días EXW / FOB",
       nda: "Marcado confidencial según plano del comprador",
@@ -199,7 +199,7 @@ const CRUSHER_DATA = {
         "Piezas bajo plano o muestra física",
       ],
       prefillPart: "Forros KSD-1750 / SMD-110",
-      prefillMaterial: "Mn18Cr2",
+      prefillMaterial: "110G13L",
     },
     ar: {
       title: "كسارات سلسلة SMD و KSD / KMD",
@@ -213,7 +213,7 @@ const CRUSHER_DATA = {
         "بطانات مخروطية: KSD-1200, KSD-1750, KMD-2200",
       ],
       prefillPart: "بطانة كسارة KSD-1750 / SMD-110",
-      prefillMaterial: "Mn18Cr2",
+      prefillMaterial: "110G13L",
     },
   },
   terex: {
@@ -294,8 +294,8 @@ const CRUSHER_DATA = {
         "Valves & Flanges: WCB, CF8M (316), 2205 Duplex stainless",
         "Alloy & CNC: 42CrMo / 40Cr shafts, bronze bushings, bevel gears",
       ],
-      prefillPart: "Cr27 Impeller / Custom 316L or 42CrMo CNC Casting",
-      prefillMaterial: "Stainless / Duplex",
+      prefillPart: "Slurry pump impeller",
+      prefillMaterial: "Cr27",
     },
     ru: {
       title: "Насосы, клапаны, валы и точное литьё по чертежам",
@@ -309,8 +309,8 @@ const CRUSHER_DATA = {
         "Арматура: корпуса клапанов 316L / 2205 Duplex / WCB",
         "Привод: валы 42CrMo / 40Cr, шестерни, бронзовые втулки",
       ],
-      prefillPart: "Рабочее колесо Cr27 / Втулка или вал ЧПУ",
-      prefillMaterial: "High-Cr Iron",
+      prefillPart: "Рабочее колесо шламового насоса",
+      prefillMaterial: "Cr27",
     },
     es: {
       title: "Bombas de Pulpa Cr27, Válvulas y Ejes Mecanizados CNC",
@@ -324,8 +324,8 @@ const CRUSHER_DATA = {
         "Válvulas y bridas: Inox 316L / 2205 / WCB",
         "Transmisión CNC: ejes 42CrMo, engranajes, bujes de bronce",
       ],
-      prefillPart: "Impulsor Cr27 / Pieza CNC 316L o 42CrMo",
-      prefillMaterial: "High-Cr Iron",
+      prefillPart: "Impulsor de bomba de lodos",
+      prefillMaterial: "Cr27",
     },
     ar: {
       title: "مضخات الملاط Cr27 وهياكل الصمامات وأعمدة CNC",
@@ -339,14 +339,17 @@ const CRUSHER_DATA = {
         "هياكل صمامات 316L / Duplex / WCB",
         "تروس وأعمدة 42CrMo وجلب برونزية حسب الرسم",
       ],
-      prefillPart: "مروحة مضخة Cr27 / صب 316L أو 42CrMo",
-      prefillMaterial: "High-Cr Iron",
+      prefillPart: "دفاعة مضخة ملاط",
+      prefillMaterial: "Cr27",
     },
   },
 };
 
 const TRANSLATIONS = {
   en: {
+    guideOrder: "Send the part number, drawing, quantity and destination.",
+    guideDetails: "Full specifications",
+    guideClose: "Close",
     pageTitle: "China Dianzan Foundry | Custom Crusher Wear Parts & CNC Castings",
     brandName: "China Dianzan Foundry",
     brandLoc: "Gongyi, Henan · China",
@@ -356,17 +359,16 @@ const TRANSLATIONS = {
     navRfq: "Direct RFQ",
     headerEmail: "Email",
     headerWa: "WhatsApp",
-    heroTitle: "Wear Castings & CNC Components — Strictly to Your Drawing",
-    heroLead:
-      "Direct foundry pouring and heavy vertical CNC machining in Henan, China. Supplying Mn13/Mn18/Mn22 crusher wear liners, high-chrome blow bars, and multi-alloy pump castings strictly to 2D/3D drawings or OEM numbers.",
+    heroTitle: "Crusher wear parts & CNC castings",
+    heroLead: "We cast and machine jaw plates, cone liners, blow bars and pump parts in Henan, China. Send a drawing, part number or stock list for a quote.",
     specLabelAlloys: "Wear & Alloy Grades",
     specValAlloys: "Mn13 / Mn18 / Mn22 · Cr27 · 316L",
     specLabelTolerance: "In-House Machining",
     specValTolerance: "CNC Turning & Boring to Drawing",
     specLabelLead: "Production & Casting",
     specValLead: "Typical 15–25 Days · NDA",
-    ctaQuote: "Send Drawing for 24h Quote",
-    ctaCatalog: "Download 2026 Catalog (PDF)",
+    ctaQuote: "Request a quote",
+    ctaCatalog: "2026 catalog · PDF",
     vidTab1: "Heat Treatment & Quench",
     vidTab2: "Pouring & CNC Tour",
     vidCap1: "Mn18Cr2 cone crusher mantles exiting heat-treatment furnace before water quenching.",
@@ -391,7 +393,7 @@ const TRANSLATIONS = {
     lblCoveredModels: "Verified Models & Parts",
     btnPrefillRfq: "Pre-fill Quote Form With This Spec",
     idx1Title: "01 Austenitic Manganese Steel",
-    idx1Desc: "Water-quenched Mn13Cr2, Mn18Cr2, and Mn22Cr2 (110G13L) work-hardening liners engineered for granite, basalt, and iron ore impact.",
+    idx1Desc: "Water-quenched Mn13Cr2, Mn18Cr2, and Mn22Cr2 / 110G13L work-hardening liners engineered for granite, basalt, and iron ore impact.",
     idx2Title: "02 High-Chrome, Stainless & Alloy Steels",
     idx2Desc: "Cr20 / Cr26 / Cr27 white irons, stainless/duplex (304, 316L, 2205), and structural alloy steels (WCB, 40Cr, 42CrMo GB/T 3077) for blow bars, pumps, and shafts.",
     idx3Title: "03 NDA Custom Marking & Vertical CNC",
@@ -465,10 +467,9 @@ const TRANSLATIONS = {
     phPart: "e.g. HP300 Mantle, SMD-110 Jaw Plate, or Custom Drawing",
     lblMaterial: "Material Grade",
     optMn18: "Mn18Cr2 Upgraded High-Manganese (18% Mn)",
-    optMn13: "Mn13Cr2 / 110G13L Standard Manganese (GOST)",
+    optMn13: "Mn13Cr2",
     optMn22: "Mn22Cr2 Heavy-Duty High Manganese",
-    optCr: "Cr20 / Cr26 / Cr27 High-Chrome White Iron",
-    optSS: "304 / 316L / 2205 Duplex Stainless",
+    optSS: "304 / 316L stainless · 2205 duplex",
     optAlloy: "WCB / 40Cr / 42CrMo Carbon & Alloy Steel",
     optIron: "GGG Ductile Iron / Copper & Bronze",
     lblMarking: "Casting Marking Preference",
@@ -481,6 +482,7 @@ const TRANSLATIONS = {
     phContact: "e.g. Ivan, Mining Supply LLC (+7 / info@...)",
     lblNotes: "Machining Scope & Notes",
     phNotes: "Rough blank or finish CNC per drawing, format (PDF/DWG/STEP)...",
+    sendWithFile: "Send with file via FormSubmit",
     btnSubmitOnline: "Submit Online Inquiry",
     btnSendWa: "WhatsApp",
     btnSendEmail: "Email Draft",
@@ -493,9 +495,9 @@ const TRANSLATIONS = {
     lblPhone: "Direct Phone",
     defaultEmailSubject: "Quote Request — China Dianzan Foundry",
     defaultGreeting: "Hello China Dianzan Foundry team, please send your quotation for our crusher wear parts / casting drawing.",
-    formHint: "Submit online above, or attach PDF/DWG/STEP drawings directly inside WhatsApp, Telegram, or Email.",
+    formHint: "Attach files manually in email, WhatsApp or Telegram.",
     msgOnlineSending: "Sending inquiry to sales@dianzanfoundry.com...",
-    msgOnlineSent: "Sent to sales@dianzanfoundry.com! To attach PDF/DWG/STEP files, use WhatsApp or Email below.",
+    msgOnlineSent: "Inquiry accepted. We will reply using the contact details provided.",
     msgOnlineErr: "Online send failed — please use Email Draft or WhatsApp below.",
     msgNeedContact: "Please enter your Email or WhatsApp contact so we can reply with your quote.",
     msgEmailOpened: "Opening your email app for sales@dianzanfoundry.com — or send via:",
@@ -504,8 +506,37 @@ const TRANSLATIONS = {
     msgCopied: "Specification copied to clipboard.",
     footerCopy: "China Dianzan Foundry & Machinery · Dugou Industrial Park, Gongyi, Henan, China",
     footerTop: "Back to top",
+    dealerLink: "Dealer supply",
+    dealerTitle: "Supply for dealers & repair shops",
+    dealerText: "Quoting a tender or restocking several models? Send your parts list with quantities, delivery point and bid deadline. Tell us if you need neutral castings, your own part numbers or an NDA. We’ll review each item against your drawings.",
+    dealerAction: "Request a batch quote",
+    dealerPart: "Multiple parts — see list",
+    unknownGrade: "Per drawing / mixed grades / please advise",
+    fileLabel: "Add a drawing, photo or parts list (optional)",
+    filePolicy: "Submitting this form with a file sends it through FormSubmit. For confidential drawings or larger files, email us directly.",
+    fileLimits: "One file up to 10 MB",
+    fileError: "Choose a non-empty file in a listed format within the size limit.",
+    clearFile: "Remove file",
+    fileWait: "Finish submission on FormSubmit. Wait for confirmation before sending again.",
+    needPart: "Enter a model, part number or attach a file.",
+    optGost: "110G13L (110Г13Л) · GOST",
+    line0Tag: "Mn13Cr2 / Mn18Cr2 / 110G13L",
+    line0Name: "Jaw Crusher Plates",
+    line0Desc: "Fixed & swing jaw dies for Metso C-series, Sandvik CJ, and CIS SMD-108/109/110/111.",
+    line1Tag: "Mn18Cr2 / Mn22Cr2 · CNC Bore",
+    line1Name: "Cone Crusher Liners",
+    line1Desc: "Mantles & bowl liners for Metso HP/GP, Sandvik CH/CS, Symons, and KSD/KMD-1750.",
+    line2Tag: "Cr20 / Cr26 / Cr27 White Iron",
+    line2Name: "High-Chrome Wear Parts",
+    line2Desc: "Impactor blow bars, quarry hammers, and slurry pump impellers & volutes.",
+    line3Tag: "316L / 2205 · 42CrMo · WCB · NDA",
+    line3Name: "Custom CNC Castings",
+    line3Desc: "200–5,000 kg castings & finish-machined shafts/housings to 2D/3D buyer drawings.",
   },
   ru: {
+    guideOrder: "Укажите номер детали, чертёж, количество и пункт доставки.",
+    guideDetails: "Все характеристики",
+    guideClose: "Закрыть",
     pageTitle: "Литейный завод China Dianzan | Брони СМД, КСД/КМД, Metso и детали по чертежам",
     brandName: "China Dianzan Foundry",
     brandLoc: "Гунъи, Хэнань · Китай",
@@ -515,17 +546,16 @@ const TRANSLATIONS = {
     navRfq: "Запрос расчёта",
     headerEmail: "Почта",
     headerWa: "WhatsApp",
-    heroTitle: "Износостойкое литьё и ЧПУ обработка — строго по вашим чертежам",
-    heroLead:
-      "Прямой литейный завод с собственной плавкой и карусельными станками ЧПУ в Китае (пров. Хэнань). Поставляем брони, щековые плиты, била из стали 110Г13Л / Mn18Cr2 / Mn22Cr2 и насосное литьё строго по 2D/3D чертежам или каталожным номерам.",
+    heroTitle: "Брони дробилок и литьё с обработкой на ЧПУ",
+    heroLead: "Отливаем и обрабатываем щековые плиты, конусные брони, била и детали насосов в Хэнани, Китай. Для расчёта пришлите чертёж, номер детали или список позиций.",
     specLabelAlloys: "Сплавы и стали",
     specValAlloys: "110Г13Л / Mn18Cr2 · Cr27 · 316L",
     specLabelTolerance: "Мехобработка ЧПУ",
     specValTolerance: "ЧПУ проточка по чертежу",
     specLabelLead: "Срок и отгрузка",
     specValLead: "Обычно 15–25 дней · NDA",
-    ctaQuote: "Отправить чертёж на расчёт",
-    ctaCatalog: "Скачать каталог (PDF)",
+    ctaQuote: "Запросить цену",
+    ctaCatalog: "Каталог 2026 · PDF",
     vidTab1: "Термообработка и закалка",
     vidTab2: "Плавка и ЧПУ цех",
     vidCap1: "Выход броней конусных дробилок Mn18Cr2 из печи на резкую закалку в воде.",
@@ -624,10 +654,9 @@ const TRANSLATIONS = {
     phPart: "Напр.: Броня КСД-1750, Щека СМД-110 или № чертежа",
     lblMaterial: "Марка стали / чугуна",
     optMn18: "Mn18Cr2 усиленная высокомарганцовистая (18% Mn)",
-    optMn13: "110Г13Л / Mn13Cr2 стандартная (ГОСТ 977-88)",
+    optMn13: "Mn13Cr2",
     optMn22: "Mn22Cr2 сверхпрочная марганцовистая",
-    optCr: "Cr20 / Cr26 / Cr27 высокохромистый чугун",
-    optSS: "304 / 316L / 2205 Duplex нержавеющая сталь",
+    optSS: "304 / 316L нержавеющая · 2205 дуплекс",
     optAlloy: "WCB / 40Cr / 42CrMo конструкционная сталь",
     optIron: "ВЧШГ высокопрочный чугун / бронза",
     lblMarking: "Клеймение отливки",
@@ -640,6 +669,7 @@ const TRANSLATIONS = {
     phContact: "Напр.: Алексей, ООО «...» (+7... / mail@...)",
     lblNotes: "Требования к ЧПУ и чертежу",
     phNotes: "Заготовка или чистовая ЧПУ обработка по чертежу (PDF/DWG/STEP)...",
+    sendWithFile: "Отправить с файлом через FormSubmit",
     btnSubmitOnline: "Отправить заявку на сайте",
     btnSendWa: "Отправить в WhatsApp",
     btnSendEmail: "Открыть в Почте",
@@ -652,9 +682,9 @@ const TRANSLATIONS = {
     lblPhone: "Телефон",
     defaultEmailSubject: "Запрос расчёта — China Dianzan Foundry",
     defaultGreeting: "Здравствуйте! Просим рассчитать стоимость и сроки изготовления отливок/броней по нашему запросу.",
-    formHint: "Отправьте заявку на сайте выше или прикрепите чертёж (PDF/DWG/STEP) в WhatsApp, Telegram или Почту.",
+    formHint: "В почте, WhatsApp и Telegram прикрепите файлы вручную.",
     msgOnlineSending: "Отправляем заявку на sales@dianzanfoundry.com...",
-    msgOnlineSent: "Заявка отправлена на sales@dianzanfoundry.com! Чтобы приложить файл чертежа PDF/DWG/STEP, отправьте его в WhatsApp или на почту.",
+    msgOnlineSent: "Заявка принята. Ответим по указанным контактам.",
     msgOnlineErr: "Не удалось отправить с сайта — используйте «Открыть в Почте» или WhatsApp ниже.",
     msgNeedContact: "Укажите, пожалуйста, ваш Email или WhatsApp, чтобы мы могли отправить расчёт.",
     msgEmailOpened: "Открываем почту на sales@dianzanfoundry.com — или отправьте через:",
@@ -663,8 +693,37 @@ const TRANSLATIONS = {
     msgCopied: "Текст запроса скопирован в буфер обмена.",
     footerCopy: "China Dianzan Foundry & Machinery · Промпарк Дугоу, г. Гунъи, пров. Хэнань, КНР",
     footerTop: "Наверх",
+    dealerLink: "Для дилеров",
+    dealerTitle: "Поставки для дилеров и ремонтных предприятий",
+    dealerText: "Готовите тендер или пополняете склад? Пришлите перечень деталей, количество, пункт доставки и срок подачи предложения. Укажите, нужны ли отливки без маркировки, ваш номер детали или соглашение о конфиденциальности. Проверим каждую позицию по чертежам.",
+    dealerAction: "Запросить расчёт по списку",
+    dealerPart: "Несколько позиций по списку",
+    unknownGrade: "По чертежу / разные марки / требуется подбор",
+    fileLabel: "Чертёж, фото или список деталей (необязательно)",
+    filePolicy: "Файл передаётся через FormSubmit только при отправке заявки на сайте. Конфиденциальные чертежи и большие файлы отправляйте напрямую на почту.",
+    fileLimits: "Один файл до 10 МБ",
+    fileError: "Выберите непустой файл указанного формата в пределах допустимого размера.",
+    clearFile: "Удалить файл",
+    fileWait: "Завершите отправку в FormSubmit. Дождитесь подтверждения перед повторной отправкой.",
+    needPart: "Укажите модель, номер детали или приложите файл.",
+    optGost: "110Г13Л · ГОСТ",
+    line0Tag: "110Г13Л / Mn18Cr2 / Mn22Cr2",
+    line0Name: "Щековые дробящие плиты",
+    line0Desc: "Неподвижные и подвижные щёки для СМД-108/109/110/111, Metso C-серии и Sandvik CJ.",
+    line1Tag: "Mn18Cr2 / Mn22Cr2 · ЧПУ расточка",
+    line1Name: "Брони конусных дробилок",
+    line1Desc: "Подвижные и неподвижные конусы для КСД/КМД-1200/1750/2200, Metso HP и Sandvik CH.",
+    line2Tag: "Cr20 / Cr26 / Cr27 чугун",
+    line2Name: "Била и детали из Cr26/Cr27",
+    line2Desc: "Била роторных дробилок, молотки и рабочие колеса шламовых насосов Cr27.",
+    line3Tag: "316L / 2205 · 42CrMo · WCB · NDA",
+    line3Name: "Литьё и ЧПУ по чертежам",
+    line3Desc: "Отливки 200–5000 кг, валы 42CrMo и корпуса клапанов строго по вашим чертежам.",
   },
   es: {
+    guideOrder: "Indique la referencia, la cantidad y el destino. Puede adjuntar un plano o una foto.",
+    guideDetails: "Ficha completa en inglés",
+    guideClose: "Cerrar",
     pageTitle: "China Dianzan Foundry | Repuestos de Desgaste para Chancadoras y CNC Bajo Plano",
     brandName: "China Dianzan Foundry",
     brandLoc: "Gongyi, Henan · China",
@@ -674,17 +733,16 @@ const TRANSLATIONS = {
     navRfq: "Cotización",
     headerEmail: "Email",
     headerWa: "WhatsApp",
-    heroTitle: "Repuestos de Desgaste y Piezas CNC — Bajo Plano",
-    heroLead:
-      "Fundición directa en Henan, China con torno vertical CNC propio. Fabricamos mantos, cóncavos, mandíbulas en Mn13/Mn18/Mn22, barras Cr26 y bombas de pulpa estrictamente según su plano 2D/3D o número de parte.",
+    heroTitle: "Piezas de desgaste y fundición CNC",
+    heroLead: "Fabricamos placas de mandíbula, mantos, barras de impacto y piezas de bombas en Henan, China. Envíenos un plano, una referencia o una lista para cotizar.",
     specLabelAlloys: "Aleaciones",
     specValAlloys: "Mn13 / Mn18 / Mn22 · Cr27 · 316L",
     specLabelTolerance: "Mecanizado CNC",
     specValTolerance: "Torneado CNC según plano",
     specLabelLead: "Plazo y NDA",
     specValLead: "Típico 15–25 Días · NDA",
-    ctaQuote: "Enviar Plano para Cotizar",
-    ctaCatalog: "Descargar Catálogo (PDF)",
+    ctaQuote: "Pedir cotización",
+    ctaCatalog: "Catálogo 2026 · PDF",
     vidTab1: "Tratamiento Térmico",
     vidTab2: "Fundición y CNC",
     vidCap1: "Mantos de chancadora Mn18Cr2 saliendo del horno hacia temple en agua.",
@@ -783,10 +841,9 @@ const TRANSLATIONS = {
     phPart: "Ej.: Manto HP300, Mandíbula C125 o Nº de parte",
     lblMaterial: "Grado de Material",
     optMn18: "Mn18Cr2 Alto Manganeso Reforzado (18% Mn)",
-    optMn13: "Mn13Cr2 / 110G13L Manganeso Estándar",
+    optMn13: "Mn13Cr2",
     optMn22: "Mn22Cr2 Uso Severo",
-    optCr: "Cr20 / Cr26 / Cr27 Hierro Alto Cromo",
-    optSS: "304 / 316L / 2205 Duplex Inoxidable",
+    optSS: "304 / 316L inoxidable · 2205 dúplex",
     optAlloy: "WCB / 40Cr / 42CrMo Acero Aleado",
     optIron: "Hierro Dúctil / Bronce",
     lblMarking: "Marcado de Fundición",
@@ -799,6 +856,7 @@ const TRANSLATIONS = {
     phContact: "Ej.: Carlos, Minera del Sur (+56 / ...)",
     lblNotes: "Notas de Mecanizado y Plano",
     phNotes: "Pieza en bruto o acabado CNC según plano, formato PDF/DWG/STEP...",
+    sendWithFile: "Enviar archivo mediante FormSubmit",
     btnSubmitOnline: "Enviar Consulta Online",
     btnSendWa: "Enviar por WhatsApp",
     btnSendEmail: "Abrir Borrador Email",
@@ -811,9 +869,9 @@ const TRANSLATIONS = {
     lblPhone: "Teléfono Directo",
     defaultEmailSubject: "Solicitud de Cotización — China Dianzan Foundry",
     defaultGreeting: "Hola equipo de China Dianzan Foundry, por favor envíennos cotización para nuestros repuestos o planos.",
-    formHint: "Envíe su consulta arriba o adjunte su plano PDF/DWG/STEP en WhatsApp, Telegram o Email.",
+    formHint: "Adjunte los archivos manualmente en el correo, WhatsApp o Telegram.",
     msgOnlineSending: "Enviando consulta a sales@dianzanfoundry.com...",
-    msgOnlineSent: "¡Enviado a sales@dianzanfoundry.com! Para adjuntar planos PDF/DWG/STEP, use Email o WhatsApp abajo.",
+    msgOnlineSent: "Consulta recibida. Responderemos a los datos de contacto indicados.",
     msgOnlineErr: "Error al enviar — use Borrador Email o WhatsApp abajo.",
     msgNeedContact: "Ingrese su Email o WhatsApp para poder enviarle la cotización.",
     msgEmailOpened: "Abriendo correo para sales@dianzanfoundry.com — o envíe desde:",
@@ -822,8 +880,37 @@ const TRANSLATIONS = {
     msgCopied: "Texto de cotización copiado.",
     footerCopy: "China Dianzan Foundry & Machinery · Gongyi, Henan, China",
     footerTop: "Volver arriba",
+    dealerLink: "Distribuidores",
+    dealerTitle: "Suministro para distribuidores y talleres",
+    dealerText: "¿Prepara una licitación o repone existencias para varios modelos? Envíenos la lista de piezas con cantidades, destino y fecha límite. Indique si necesita piezas sin marca, su propia numeración o un acuerdo de confidencialidad. Revisaremos cada partida según los planos.",
+    dealerAction: "Cotizar una lista de piezas",
+    dealerPart: "Varias piezas según lista",
+    unknownGrade: "Según plano / varias calidades / por definir",
+    fileLabel: "Adjuntar plano, foto o lista de piezas (opcional)",
+    filePolicy: "Solo el envío en línea transfiere el archivo a través de FormSubmit. Envíe los planos confidenciales o archivos grandes directamente por correo.",
+    fileLimits: "Un archivo de hasta 10 MB",
+    fileError: "Elija un archivo no vacío del formato y tamaño indicados.",
+    clearFile: "Quitar archivo",
+    fileWait: "Complete el envío en FormSubmit. Espere la confirmación antes de reenviar.",
+    needPart: "Indique un modelo o referencia, o adjunte un archivo.",
+    optGost: "110G13L (110Г13Л) · GOST",
+    line0Tag: "Mn13Cr2 / Mn18Cr2 / 110G13L",
+    line0Name: "Placas de mandíbula",
+    line0Desc: "Placas fijas y móviles para Metso C, Sandvik CJ y SMD-108/109/110/111.",
+    line1Tag: "Mn18Cr2 / Mn22Cr2 · CNC",
+    line1Name: "Revestimientos de cono",
+    line1Desc: "Mantos y cóncavos para Metso HP/GP, Sandvik CH/CS, Symons y KSD/KMD.",
+    line2Tag: "Cr20 / Cr26 / Cr27",
+    line2Name: "Piezas de alto cromo",
+    line2Desc: "Barras de impacto, martillos, impulsores y volutas de bombas de lodos.",
+    line3Tag: "316L / 2205 · 42CrMo · WCB",
+    line3Name: "Fundición y mecanizado CNC",
+    line3Desc: "Piezas fundidas de 200 a 5.000 kg, ejes y carcasas mecanizados según plano.",
   },
   ar: {
+    guideOrder: "حدّد رقم القطعة والكمية والوجهة. يمكنك إرفاق رسم أو صورة.",
+    guideDetails: "المواصفات الكاملة بالإنجليزية",
+    guideClose: "إغلاق",
     pageTitle: "مسبك China Dianzan | قطع غيار الكسارات المقاومة للتآكل والتشغيل CNC",
     brandName: "China Dianzan Foundry",
     brandLoc: "غونغيي، خنان · الصين",
@@ -833,17 +920,16 @@ const TRANSLATIONS = {
     navRfq: "طلب عرض سعر",
     headerEmail: "البريد",
     headerWa: "واتساب",
-    heroTitle: "سبائك مقاومة للتآكل وتشغيل CNC — بدقة حسب رسمك الهندسي",
-    heroLead:
-      "مسبك فولاذ مباشر وورشة خراطة رأسية CNC في مقاطعة خنان بالصين. نصنع بطانات الكسارات Mn13/Mn18/Mn22، قضبان الصدم عالية الكروم، ومسبوكات المضخات والصمامات طبقاً للرسومات الهندسية 2D/3D أو أرقام القطع الأصلية.",
+    heroTitle: "قطع تآكل الكسارات والمسبوكات المشغّلة CNC",
+    heroLead: "نصنع ألواح الفك وبطانات الكسارات المخروطية وقضبان الصدم وقطع المضخات في خنان بالصين. أرسل رسمًا أو رقم القطعة أو قائمة للحصول على عرض سعر.",
     specLabelAlloys: "درجات السبائك",
     specValAlloys: "Mn13 / Mn18 / Mn22 · Cr27 · 316L",
     specLabelTolerance: "دقة التشغيل CNC",
     specValTolerance: "تشغيل CNC حسب الرسم",
     specLabelLead: "مدة التسليم والسرية",
     specValLead: "15–25 يوم تقريباً · NDA",
-    ctaQuote: "أرسل الرسم لعرض سعر خلال 24 ساعة",
-    ctaCatalog: "تحميل الكتالوج (PDF)",
+    ctaQuote: "اطلب عرض سعر",
+    ctaCatalog: "كتالوج 2026 · PDF",
     vidTab1: "المعالجة الحرارية والتبريد",
     vidTab2: "جولة الصب وورشة CNC",
     vidCap1: "خروج مخاريط سحق Mn18Cr2 من فرن المعالجة الحرارية إلى التبريد المائي.",
@@ -944,10 +1030,9 @@ const TRANSLATIONS = {
     phPart: "مثال: بطانة HP300 أو فك C125",
     lblMaterial: "نوع السبيكة",
     optMn18: "فولاذ منغنيز عالي مقوى Mn18Cr2",
-    optMn13: "فولاذ منغنيز قياسي Mn13Cr2 / 110G13L",
+    optMn13: "Mn13Cr2",
     optMn22: "فولاذ منغنيز فائق التحمل Mn22Cr2",
-    optCr: "حديد عالي الكروم Cr20 / Cr26 / Cr27",
-    optSS: "فولاذ مقاوم للصدأ 304 / 316L / 2205",
+    optSS: "304 / 316L مقاوم للصدأ · 2205 دوبلكس",
     optAlloy: "فولاذ كربوني وسبائكي WCB / 42CrMo",
     optIron: "حديد مطيل / برونز",
     lblMarking: "تفضيل النقش والعلامة",
@@ -960,6 +1045,7 @@ const TRANSLATIONS = {
     phContact: "مثال: أحمد، شركة المحاجر (+966...)",
     lblNotes: "ملاحظات التشغيل والرسم",
     phNotes: "صب خام أو تشطيب CNC حسب الرسم، صيغة الملف PDF/DWG/STEP...",
+    sendWithFile: "إرسال الملف عبر FormSubmit",
     btnSubmitOnline: "إرسال الطلب مباشرة",
     btnSendWa: "إرسال عبر واتساب",
     btnSendEmail: "فتح مسودة بريد إلكتروني",
@@ -972,9 +1058,9 @@ const TRANSLATIONS = {
     lblPhone: "الهاتف المباشر",
     defaultEmailSubject: "طلب عرض سعر — China Dianzan Foundry",
     defaultGreeting: "مرحباً فريق China Dianzan Foundry، نرجو تزويدنا بعرض سعر لقطع غيار الكسارات أو الرسومات الهندسية.",
-    formHint: "أرسل الطلب مباشرة أعلاه أو أرفق ملف الرسم PDF/DWG/STEP عبر واتساب أو البريد الإلكتروني.",
+    formHint: "أرفق الملفات يدويًا في البريد أو واتساب أو تيليجرام.",
     msgOnlineSending: "جارٍ إرسال الطلب إلى sales@dianzanfoundry.com...",
-    msgOnlineSent: "تم الإرسال إلى sales@dianzanfoundry.com! لإرفاق الرسومات استخدم واتساب أو البريد.",
+    msgOnlineSent: "تم استلام طلبك وسنرد عبر بيانات الاتصال المقدمة.",
     msgOnlineErr: "تعذر الإرسال المباشر — يرجى الإرسال عبر البريد الإلكتروني أو واتساب أدناه.",
     msgNeedContact: "يرجى إدخال بريدك الإلكتروني أو رقم الواتساب حتى نتمكن من إرسال عرض السعر.",
     msgEmailOpened: "تم فتح البريد إلى sales@dianzanfoundry.com — أو أرسل عبر:",
@@ -983,6 +1069,32 @@ const TRANSLATIONS = {
     msgCopied: "تم نسخ تفاصيل طلب التسعير.",
     footerCopy: "China Dianzan Foundry & Machinery · غونغيي، خنان، الصين",
     footerTop: "العودة للأعلى",
+    dealerLink: "للموزعين",
+    dealerTitle: "توريد للموزعين وورش الصيانة",
+    dealerText: "هل تجهّز عرضًا لمناقصة أو تجدّد مخزون قطع الغيار؟ أرسل قائمة القطع والكميات ووجهة التسليم والموعد النهائي. حدّد إن كنت تحتاج إلى قطع بلا علامة أو أرقامك الخاصة أو اتفاقية سرية. سنراجع كل بند وفقًا لرسوماتك.",
+    dealerAction: "اطلب تسعير قائمة القطع",
+    dealerPart: "قطع متعددة حسب القائمة",
+    unknownGrade: "حسب الرسم أو عدة درجات أو حسب التوصية",
+    fileLabel: "أرفق رسمًا أو صورة أو قائمة قطع (اختياري)",
+    filePolicy: "يُنقل الملف عبر FormSubmit فقط عند إرسال الطلب من الموقع. أرسل الرسومات السرية أو الملفات الكبيرة مباشرة إلى بريدنا.",
+    fileLimits: "ملف واحد حتى 10 ميغابايت",
+    fileError: "اختر ملفًا غير فارغ بالصيغة والحجم المحددين.",
+    clearFile: "إزالة الملف",
+    fileWait: "أكمل الإرسال في FormSubmit وانتظر التأكيد قبل إعادة الإرسال.",
+    needPart: "أدخل الطراز أو رقم القطعة أو أرفق ملفًا.",
+    optGost: "110G13L (110Г13Л) · GOST",
+    line0Tag: "Mn13Cr2 / Mn18Cr2 / 110G13L",
+    line0Name: "ألواح الكسارات الفكية",
+    line0Desc: "ألواح ثابتة ومتحركة لطرازات Metso C وSandvik CJ وSMD-108/109/110/111.",
+    line1Tag: "Mn18Cr2 / Mn22Cr2 · CNC",
+    line1Name: "بطانات الكسارات المخروطية",
+    line1Desc: "بطانات للمخاريط والأوعية لطرازات Metso HP/GP وSandvik CH/CS وSymons وKSD/KMD.",
+    line2Tag: "Cr20 / Cr26 / Cr27",
+    line2Name: "قطع مقاومة للتآكل عالية الكروم",
+    line2Desc: "قضبان صدم ومطارق ودفّاعات وأغلفة مضخات الملاط.",
+    line3Tag: "316L / 2205 · 42CrMo · WCB",
+    line3Name: "مسبوكات وتشغيل CNC",
+    line3Desc: "مسبوكات بوزن 200 إلى 5000 كجم وأعمدة وأغلفة مشغّلة حسب الرسم.",
   },
 };
 
@@ -1001,11 +1113,73 @@ function getDict() {
   return TRANSLATIONS[currentLang] || TRANSLATIONS.en;
 }
 
+// Product pages have dedicated English and Russian URLs. Spanish and Arabic
+// buyers see a local order guide before choosing the full English datasheet.
+function setProductLinks(lang) {
+  const prefix = lang === "ru" ? "/ru/" : "/";
+  document.querySelectorAll(".product-link-card").forEach(card => {
+    card.href = prefix + card.dataset.line + "/";
+    if (lang === "es" || lang === "ar") card.setAttribute("aria-haspopup", "dialog");
+    else card.removeAttribute("aria-haspopup");
+  });
+}
+
+function initOrderGuide() {
+  const guide = document.getElementById("orderGuide");
+  if (!guide) return;
+  document.querySelectorAll(".product-link-card").forEach(card => {
+    card.addEventListener("click", event => {
+      if (!["es", "ar"].includes(currentLang) || !guide.showModal ||
+          event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const title = card.querySelector("h4").textContent;
+      guide.querySelector("h3").textContent = title;
+      guide.querySelector(".guide-spec").textContent = card.querySelector(".prod-tag").textContent;
+      guide.querySelector(".guide-summary").textContent = card.querySelector("p").textContent;
+      guide.querySelector(".guide-details").href = card.href;
+      guide.showModal();
+    });
+  });
+  guide.querySelector(".guide-close").addEventListener("click", () => guide.close());
+  guide.querySelector(".guide-quote").addEventListener("click", () => {
+    guide.close();
+    startListInquiry(guide.querySelector("h3").textContent);
+  });
+}
+
+function focusInquiry() {
+  const form = document.getElementById("rfqForm");
+  form?.scrollIntoView({ block: "start" });
+  document.getElementById("partName")?.focus({ preventScroll: true });
+}
+
+function startListInquiry(label) {
+  const part = document.getElementById("partName");
+  const grade = document.getElementById("materialGrade");
+  if (!part.value.trim() || part.value === lastSuggestion) {
+    part.value = lastSuggestion = label;
+    grade.value = "Per drawing / mixed grades";
+  }
+  focusInquiry();
+}
+
+let lastSuggestion = "";
+
 function setLanguage(lang) {
-  if (!TRANSLATIONS[lang]) lang = "en";
+  if (!Object.prototype.hasOwnProperty.call(TRANSLATIONS, lang)) lang = "en";
+  const part = document.getElementById("partName");
+  const wasSuggested = part && lastSuggestion && part.value === lastSuggestion;
+  const oldDict = getDict();
+  const previousLang = currentLang;
   currentLang = lang;
   const dict = getDict();
 
+  if (wasSuggested) {
+    const oldKey = Object.keys(oldDict).find(key => oldDict[key] === lastSuggestion);
+    const model = Object.values(CRUSHER_DATA).find(series => series[previousLang]?.prefillPart === lastSuggestion);
+    part.value = lastSuggestion = dict[oldKey] || model?.[lang]?.prefillPart || lastSuggestion;
+  }
+  setProductLinks(lang);
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   if (document.documentElement.dataset.pageType !== "product" && dict.pageTitle) {
@@ -1013,7 +1187,9 @@ function setLanguage(lang) {
   }
 
   try {
-    localStorage.setItem("dianzan_lang", lang);
+    if (document.documentElement.dataset.pageType !== "product") {
+      localStorage.setItem("dianzan_lang", lang);
+    }
   } catch (_) {}
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -1047,6 +1223,9 @@ function setLanguage(lang) {
   }
 
   renderCrusherPanel(currentCrusher);
+  if (document.getElementById("rfqAttachment")?.files.length) {
+    document.getElementById("submitOnlineBtn").textContent = dict.sendWithFile;
+  }
 }
 
 function renderCrusherPanel(key) {
@@ -1111,12 +1290,10 @@ function initCrusherMatcher() {
     const loc = entry[currentLang] || entry.en;
     const partInput = document.getElementById("partName");
     const matSelect = document.getElementById("materialGrade");
-    if (partInput) partInput.value = loc.prefillPart;
+    if (partInput) partInput.value = lastSuggestion = loc.prefillPart;
     if (matSelect && loc.prefillMaterial) matSelect.value = loc.prefillMaterial;
     window.dzTrack?.("matcher_prefill_rfq", { crusher_series: currentCrusher, material: loc.prefillMaterial || "" });
-    const rfq = document.getElementById("rfq");
-    if (rfq) rfq.scrollIntoView({ behavior: "smooth", block: "start" });
-    partInput?.focus({ preventScroll: true });
+    focusInquiry();
   });
 }
 
@@ -1293,7 +1470,7 @@ function initRfqActions() {
         `• Объём / Порт: ${qty || "-"}`,
         `• Контакт: ${contact || "-"}`,
         `• Примечание: ${notes || "-"}`,
-        "(Прикреплю чертёж в следующем сообщении)",
+
       ],
       es: [
         "Solicitud de Cotización (China Dianzan Foundry):",
@@ -1303,7 +1480,7 @@ function initRfqActions() {
         `• Cantidad / Puerto: ${qty || "-"}`,
         `• Contacto: ${contact || "-"}`,
         `• Notas: ${notes || "-"}`,
-        "(Adjuntaré el plano PDF/DWG/STEP a continuación)",
+
       ],
       ar: [
         "طلب عرض سعر (China Dianzan Foundry):",
@@ -1313,7 +1490,7 @@ function initRfqActions() {
         `• الكمية / الميناء: ${qty || "-"}`,
         `• بيانات التواصل: ${contact || "-"}`,
         `• ملاحظات: ${notes || "-"}`,
-        "(سيتم إرفاق الرسم الهندسي PDF/DWG/STEP)",
+
       ],
     };
 
@@ -1325,17 +1502,51 @@ function initRfqActions() {
       `• Qty / Port: ${qty || "-"}`,
       `• Contact: ${contact || "-"}`,
       `• Notes: ${notes || "-"}`,
-      "(Will attach PDF/DWG/STEP drawing next)",
+
     ];
 
     return { part: part || "Crusher Wear Parts", text: lines.join("\n") };
   }
 
+  const form = document.getElementById("rfqForm");
+  const fileInput = document.getElementById("rfqAttachment");
+  if (!form || !fileInput) return;
+  const remove = document.getElementById("removeFile");
   const submitOnlineBtn = document.getElementById("submitOnlineBtn");
+
+  function validFile(file) {
+    return file.size > 0 && file.size <= 10000000 &&
+      /\.(pdf|dwg|step|stp|xlsx?|jpg|jpeg|png)$/i.test(file.name);
+  }
+
+  function refreshAttachment() {
+    const file = fileInput.files[0];
+    remove.hidden = !file;
+    submitOnlineBtn.textContent = file ? getDict().sendWithFile : getDict().btnSubmitOnline;
+    const invalid = file && !validFile(file);
+    setStatus(invalid ? getDict().fileError : "", null, invalid);
+    fileInput.setAttribute("aria-invalid", String(Boolean(invalid)));
+  }
+  fileInput.addEventListener("change", refreshAttachment);
+  remove.addEventListener("click", () => {
+    fileInput.value = "";
+    refreshAttachment();
+    fileInput.focus();
+  });
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    submitOnlineBtn.click();
+  });
+  window.addEventListener("pageshow", event => {
+    if (event.persisted) {
+      submitOnlineBtn.disabled = false;
+      refreshAttachment();
+    }
+  });
   submitOnlineBtn?.addEventListener("click", async () => {
     const dict = getDict();
     const partModel = document.getElementById("partName")?.value.trim() || "";
-    const material = document.getElementById("materialGrade")?.value || "Mn18Cr2";
+    const material = document.getElementById("materialGrade")?.value || "Per drawing / mixed grades";
     const marking = document.getElementById("castingMark")?.value || "";
     const quantity = document.getElementById("quantity")?.value.trim() || "";
     const buyerContact = document.getElementById("buyerContact")?.value.trim() || "";
@@ -1345,6 +1556,32 @@ function initRfqActions() {
     if (!buyerContact) {
       setStatus(dict.msgNeedContact || "Please enter your Email or WhatsApp contact so we can reply with your quote.", null, true);
       document.getElementById("buyerContact")?.focus();
+      return;
+    }
+
+    const file = fileInput.files[0];
+    if (!partModel && !file && !rawNotes) {
+      setStatus(dict.needPart, null, true);
+      document.getElementById("partName").focus();
+      return;
+    }
+    if (file) {
+      if (!validFile(file)) {
+        refreshAttachment();
+        fileInput.focus();
+        return;
+      }
+      // Native multipart is needed for FormSubmit attachments. Keep drawings
+      // out of analytics, storage and URLs. Confirmation belongs to FormSubmit.
+      submitOnlineBtn.disabled = true;
+      setStatus(dict.fileWait);
+      try {
+        form.submit();
+        window.setTimeout(() => { submitOnlineBtn.disabled = false; }, 60000);
+      } catch (_) {
+        submitOnlineBtn.disabled = false;
+        setStatus(dict.msgOnlineErr, null, true);
+      }
       return;
     }
 
@@ -1428,10 +1665,18 @@ document.addEventListener("DOMContentLoaded", () => {
   initGalleryFilter();
   initLightbox();
   initRfqActions();
+  initOrderGuide();
+  document.getElementById("dealerQuote")?.addEventListener("click", () => {
+    window.dzTrack?.("dealer_quote_click");
+    startListInquiry(getDict().dealerPart);
+  });
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       setLanguage(btn.dataset.lang);
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", currentLang);
+      history.replaceState(null, "", url);
       window.dzTrack?.("language_switch", { lang: btn.dataset.lang });
     });
   });
@@ -1440,7 +1685,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const pageDefault = document.documentElement.dataset.defaultLang || "en";
   const pageType = document.documentElement.dataset.pageType || "home";
   let initial = pageDefault;
-  if (urlLang && TRANSLATIONS[urlLang]) {
+  if (pageType !== "product" && urlLang && Object.prototype.hasOwnProperty.call(TRANSLATIONS, urlLang)) {
     initial = urlLang;
   } else if (pageDefault === "en" && pageType !== "product") {
     try {

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="../assets/logo-dianzan.png" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../styles.css?v=20261219a" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Custom Castings &amp; Finish CNC — 200 to 5,000 kg to Drawing","description":"OEM contract foundry &amp; CNC machining strictly to 2D/3D buyer drawings (200–5,000 kg). Stainless/Duplex (304, 316L, 2205), alloy structural steel (40Cr, 42CrMo GB/T 3077, WCB), and bronze.","brand":{"@type":"Brand","name":"China Dianzan Foundry & Machinery"},"url":"https://dianzanfoundry.com/custom-cnc-castings/"}</script>
 </head>
 <body id="top" data-product-category="custom-cnc-castings">
@@ -33,7 +33,7 @@
         <a href="#specs">Specs &amp; Models</a>
         <a href="#workshop">Workshop Photos</a>
         <a href="#trust">QC &amp; NDA</a>
-        <a href="#rfq">Direct RFQ</a>
+        <a href="#rfqForm">Direct RFQ</a>
       </nav>
 
       <div class="header-actions">
@@ -78,7 +78,7 @@
           </dl>
 
           <div class="hero-cta-row">
-            <a href="#rfq" class="btn btn-primary btn-lg">Send Drawing for 24h Quote</a>
+            <a href="#rfqForm" class="btn btn-primary btn-lg">Send Drawing for 24h Quote</a>
             <a href="../assets/China-Dianzan-Catalog-EN-2026.pdf" download class="btn btn-outline-dark btn-lg">
               <span>Download 2026 Catalog (PDF)</span>
             </a>
@@ -341,7 +341,8 @@
             </div>
           </aside>
 
-          <form class="rfq-ivory-card" id="rfqForm">
+          <form id="rfqForm" class="rfq-ivory-card" method="post" enctype="multipart/form-data" action="https://formsubmit.co/sales@dianzanfoundry.com" novalidate>
+            <input type="hidden" name="_subject" value="Dianzan RFQ | Parts enquiry" />
             <div class="rfq-card-head">
               <h3>Send Drawing Specs for Direct Quote</h3>
               <span class="mono">24h Factory Response</span>
@@ -350,19 +351,23 @@
             <div class="form-grid">
               <div class="form-row">
                 <label for="partName">Part Name / Crusher Model / Drawing #</label>
-                <input type="text" id="partName" name="partName" value="Custom 42CrMo / 316L / WCB Casting to 2D/3D Drawing" placeholder="e.g. HP300 Mantle or C125 Jaw" />
+                <input type="text" id="partName" name="partName" placeholder="Custom 42CrMo / 316L / WCB Casting to 2D/3D Drawing" />
               </div>
 
               <div class="form-split">
                 <div class="form-row">
                   <label for="materialGrade">Alloy Requirement</label>
                   <select id="materialGrade" name="materialGrade">
+                    <option value="Per drawing / mixed grades" data-i18n="unknownGrade">Per drawing / mixed grades / please advise</option>
+                    <option value="110G13L" data-i18n="optGost">110G13L (110Г13Л) · GOST</option>
                     <option value="Mn18Cr2">Mn18Cr2 Upgraded High-Manganese (18% Mn)</option>
-                    <option value="Mn13Cr2">Mn13Cr2 / 110G13L Standard Manganese (GOST)</option>
+                    <option value="Mn13Cr2" data-i18n="optMn13">Mn13Cr2</option>
                     <option value="Mn22Cr2">Mn22Cr2 Heavy-Duty Manganese</option>
-                    <option value="High-Cr Iron">Cr20 / Cr26 / Cr27 High-Chrome White Iron</option>
-                    <option value="Stainless / Duplex">304 / 316L / 2205 Duplex Stainless</option>
-                    <option value="Carbon / Alloy Steel" selected="selected">WCB / 40Cr / 42CrMo Carbon &amp; Alloy Steel</option>
+                    <option value="Cr27">Cr27</option>
+                    <option value="Cr26">Cr26</option>
+                    <option value="Cr20">Cr20</option>
+                    <option value="Stainless / Duplex" data-i18n="optSS">304 / 316L stainless · 2205 duplex</option>
+                    <option value="Carbon / Alloy Steel">WCB / 40Cr / 42CrMo Carbon &amp; Alloy Steel</option>
                     <option value="Ductile Iron / Bronze">GGG Ductile Iron / Copper &amp; Bronze</option>
                   </select>
                 </div>
@@ -394,6 +399,14 @@
                 <textarea id="notes" name="notes" rows="2" placeholder="Rough blank or finish CNC per drawing, format (PDF/DWG/STEP)..."></textarea>
               </div>
 
+              <div class="form-row attachment-row">
+                <label for="rfqAttachment" data-i18n="fileLabel">Add a drawing, photo or parts list (optional)</label>
+                <div id="fileLimits"><span data-i18n="fileLimits">One file up to 10 MB</span> · <bdi>PDF, DWG, STEP/STP, XLS/XLSX, JPG, PNG</bdi></div>
+                <p id="filePolicy"><span data-i18n="filePolicy">Submitting this form with a file sends it through FormSubmit. For confidential drawings or larger files, email us directly.</span> <a dir="ltr" href="mailto:sales@dianzanfoundry.com">sales@dianzanfoundry.com</a></p>
+                <input type="file" id="rfqAttachment" name="attachment" accept=".pdf,.dwg,.step,.stp,.xls,.xlsx,.jpg,.jpeg,.png" aria-describedby="fileLimits filePolicy formFeedback" />
+                <button type="button" id="removeFile" data-i18n="clearFile" hidden>Remove file</button>
+              </div>
+
               <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
 
               <div class="form-actions">
@@ -403,7 +416,7 @@
                 <button type="button" id="sendTgBtn" class="btn btn-outline-bone btn-md">Telegram</button>
                 <button type="button" id="copyRfqBtn" class="btn btn-outline-bone btn-md">Copy Text</button>
               </div>
-              <p class="form-hint">Submit online above, or attach PDF/DWG/STEP drawings directly inside WhatsApp, Telegram, or Email.</p>
+              <p class="form-hint" data-i18n="formHint">Attach files manually in email, WhatsApp or Telegram.</p>
             </div>
           </form>
         </div>
@@ -441,6 +454,6 @@
   </div>
 
   <script src="../analytics.js" defer></script>
-  <script src="../app.js"></script>
+  <script src="../app.js?v=20261219a"></script>
 </body>
 </html>

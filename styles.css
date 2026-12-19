@@ -1721,3 +1721,62 @@ html[lang="ar"] .section-head h2 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Dealer enquiries and drawing uploads */
+#dealers, #rfqForm, #matcher { scroll-margin-top: 8rem; }
+.dealer-link, .guide-details { text-decoration: underline; text-underline-offset: 4px; font-weight: 600; }
+.dealer-link { color: var(--ink-monolith); padding: .4rem 0; }
+#dealers { background: var(--bg-monolith); color: var(--ink-monolith); }
+.dealer-row { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 2.5rem; }
+.dealer-row h2 { margin: 0 0 .65rem; font: 600 clamp(1.5rem,3vw,2.2rem)/1.2 var(--font-display); }
+.dealer-row p { margin: 0; max-width: 75ch; color: #d2d6db; }
+#orderGuide { width: min(90vw,32rem); padding: 1.5rem; border-radius: var(--radius-card); border: none; color: var(--ink-bone); }
+#orderGuide::backdrop { background: rgb(11 14 18 / .72); }
+#orderGuide h3 { margin: .5rem 0; font-size: 1.45rem; }
+.guide-close, #removeFile { background: none; border: 0; color: var(--accent-text-on-bone); cursor: pointer; font: inherit; text-decoration: underline; padding: .35rem 0; align-self: flex-start; }
+.guide-details { display: block; margin-top: 1rem; color: var(--accent-text-on-bone); }
+.rfq-ivory-card, .form-grid, .form-row, .form-split, .form-row input, .form-row select, .form-row textarea { min-width: 0; }
+.attachment-row { padding-block: .85rem; border-block: 1px solid #cbc4b5; font-size: .88rem; line-height: 1.4; }
+#filePolicy { margin: 0 0 .32rem; }
+#filePolicy a { text-decoration: underline; overflow-wrap: anywhere; color: var(--accent-text-on-bone); }
+#rfqAttachment { padding: .42rem; max-width: 100%; }
+#rfqAttachment::file-selector-button { border: 0; border-radius: .2rem; font: inherit; font-weight: 600; background: var(--bg-blueprint); color: white; padding: .48rem .75rem; cursor: pointer; }
+#rfqAttachment[aria-invalid="true"] { border-color: #a22509; }
+@media (max-width:1024px) {
+  /* Move existing workshop images above the fold without fetching duplicates. */
+  .hero-monolith { padding-top: 1.25rem; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: .95rem; padding-bottom: 1.6rem; }
+  .hero-copy, .hero-stage { display: contents; }
+  .hero-copy h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.45rem); }
+  .hero-copy .breadcrumb-bar { margin: 0; }
+  .hero-copy .eyebrow { display: none; }
+  .stage-photo-stack { order: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: .55rem; }
+  .stage-photo-card img { height: clamp(130px, 33vw, 255px); min-height: 0; }
+  .stage-photo-card figcaption { display: none; }
+  .hero-cta-row { order: 2; gap: .75rem; }
+  .hero-lead { order: 3; margin: 0; font-size: 1rem; }
+  .hero-specs { order: 4; margin: 0; gap: .45rem; }
+  .stage-video-panel { order: 5; min-width: 0; width: min(100%, 420px); justify-self: center; }
+  .dealer-row { align-items: start; flex-direction: column; gap: 1rem; }
+  .dealer-row button { white-space: normal; }
+}
+@media (max-width: 600px) {
+  .hero-cta-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+  .hero-cta-row .btn { padding: .65rem .3rem; font-size: .92rem; line-height: 1.25; height: 100%; }
+  .hero-cta-row .btn svg { display: none; }
+  .dealer-link { grid-column: 1/-1; text-align: center; }
+  .hero-specs { padding-block: .5rem; }
+  .spec-cell { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,3fr); gap: .4rem; padding: .45rem .6rem; align-items: center; }
+  .spec-cell dd { font-size: .76rem; }
+  .form-row input, .form-row select, .form-row textarea { font-size: 1rem; }
+  .rfq-ivory-head { flex-wrap: wrap; }
+}
+@media (min-width: 781px) and (max-width: 1320px) {
+  .header-inner { flex-wrap: wrap; padding-block: .6rem; gap: .5rem; }
+  .nav-links { order: 3; flex: 1 0 100%; justify-content: center; }
+}
+@media (max-width: 420px) {
+  .header-actions .btn { padding: .55rem .52rem; font-size: .82rem; }
+  .lang-btn { padding-inline: .38rem; }
+  .header-actions .btn svg { display: none; }
+}
