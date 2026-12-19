@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=20261219gallery" />
+  <link rel="stylesheet" href="../styles.css?v=20261219trio" />
   <link rel="canonical" href="https://dianzanfoundry.com/ru/" />
   <link rel="alternate" hreflang="ru" href="https://dianzanfoundry.com/ru/" />
   <link rel="alternate" hreflang="en" href="https://dianzanfoundry.com/" />
@@ -442,11 +442,19 @@
             </button>
             <figcaption data-i18n="galCap13">Обработанные тормозные диски у контрольного стола.</figcaption>
           </figure>
-          <figure class="gallery-card" data-category="precision">
-            <button type="button" class="gallery-trigger" data-img="../assets/gallery/cast-blade.jpg" data-caption-key="galCap14">
-              <img class="blade-shot" src="../assets/gallery/cast-blade.jpg" alt="Литая деталь с ребром и шестигранным отверстием." loading="lazy" decoding="async" />
-            </button>
-            <figcaption data-i18n="galCap14">Литая деталь с ребром и шестигранным отверстием.</figcaption>
+          <figure class="gallery-card" data-category="precision" id="casting-examples">
+            <div class="casting-trio" dir="ltr">
+              <button type="button" class="gallery-trigger" data-img="../assets/gallery/yokes.jpg" data-caption-key="galYokes">
+                <img src="../assets/gallery/yokes.jpg" alt="Вилки карданного вала и соединительное кольцо." loading="lazy" decoding="async" />
+              </button>
+              <button type="button" class="gallery-trigger" data-img="../assets/gallery/cast-brackets.webp" data-caption-key="galBrackets">
+                <img src="../assets/gallery/cast-brackets.webp" alt="Партия литых кронштейнов с обработанными отверстиями." loading="lazy" decoding="async" />
+              </button>
+              <button type="button" class="gallery-trigger" data-img="../assets/gallery/cast-blade.jpg" data-caption-key="galCap14">
+                <img src="../assets/gallery/cast-blade.jpg" alt="Литая деталь с ребром и шестигранным отверстием." loading="lazy" decoding="async" />
+              </button>
+            </div>
+            <figcaption data-i18n="castingTrio">Карданные вилки, литые кронштейны и отливка с ребром жёсткости.</figcaption>
           </figure>
         </div>
       </div>
@@ -705,6 +713,6 @@
   </div>
 
   <script src="../analytics.js" defer></script>
-  <script src="../app.js?v=20261219gallery"></script>
+  <script src="../app.js?v=20261219trio"></script>
 </body>
 </html>

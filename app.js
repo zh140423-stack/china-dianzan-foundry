@@ -535,6 +535,9 @@ const TRANSLATIONS = {
     fltHeavy: "Heavy components",
     galCap15: "Rows of cast hammers on the workshop floor.",
     hammerPair: "Crusher hammers in batches and a close-up of the pin bores.",
+    galYokes: "Driveshaft yokes and a coupling ring.",
+    galBrackets: "A batch of cast brackets with machined bores.",
+    castingTrio: "Driveshaft yokes, cast brackets and a ribbed casting.",
   },
   ru: {
     guideOrder: "Укажите номер детали, чертёж, количество и пункт доставки.",
@@ -725,6 +728,9 @@ const TRANSLATIONS = {
     fltHeavy: "Крупные детали",
     galCap15: "Партия литых молотков в цехе.",
     hammerPair: "Партия молотков дробилки и отверстия под пальцы крупным планом.",
+    galYokes: "Вилки карданного вала и соединительное кольцо.",
+    galBrackets: "Партия литых кронштейнов с обработанными отверстиями.",
+    castingTrio: "Карданные вилки, литые кронштейны и отливка с ребром жёсткости.",
   },
   es: {
     guideOrder: "Indique la referencia, la cantidad y el destino. Puede adjuntar un plano o una foto.",
@@ -915,6 +921,9 @@ const TRANSLATIONS = {
     fltHeavy: "Piezas de gran tamaño",
     galCap15: "Lote de martillos fundidos en el taller.",
     hammerPair: "Lote de martillos y detalle de los orificios para pasadores.",
+    galYokes: "Horquillas de transmisión y anillo de acoplamiento.",
+    galBrackets: "Lote de soportes fundidos con orificios mecanizados.",
+    castingTrio: "Horquillas de transmisión, soportes fundidos y una pieza fundida con nervadura.",
   },
   ar: {
     guideOrder: "حدّد رقم القطعة والكمية والوجهة. يمكنك إرفاق رسم أو صورة.",
@@ -1107,6 +1116,9 @@ const TRANSLATIONS = {
     fltHeavy: "قطع ثقيلة",
     galCap15: "صفوف من المطارق المصبوبة في الورشة.",
     hammerPair: "دفعة من مطارق الكسّارة وتفاصيل فتحات المحاور.",
+    galYokes: "شوك أعمدة نقل الحركة وحلقة توصيل.",
+    galBrackets: "مجموعة من الحوامل المصبوبة ذات فتحات مشغّلة آليًا.",
+    castingTrio: "شوك أعمدة نقل الحركة وحوامل مصبوبة وقطعة مصبوبة بضلع تقوية.",
   },
 };
 
