@@ -3,7 +3,6 @@ const SITE_CONFIG = {
   email: "sales@dianzanfoundry.com",
   whatsappDigits: "8615838088899",
   whatsappDisplay: "+86 158 3808 8899",
-  telegramHandle: "ChinaDianzan",
   catalogs: {
     en: "assets/China-Dianzan-Catalog-EN-2026.pdf",
     ru: "assets/China-Dianzan-Catalog-RU-2026.pdf",
@@ -443,7 +442,7 @@ const TRANSLATIONS = {
     trustHeading: "First-Order Transparency & Drawing RFQ",
     trustSub: "Every overseas trial PO is backed by verifiable shop-floor evidence prior to balance payment.",
     t1Title: "Live Floor Video Walk",
-    t1Desc: "Book a live WhatsApp or Telegram call directly on our floor to verify pouring, heat treatment, or CNC turning.",
+    t1Desc: "Book a live WhatsApp or Email call directly on our floor to verify pouring, heat treatment, or CNC turning.",
     t2Title: "Spectrometer Batch PDF",
     t2Desc: "Each furnace heat ships with an optical spectrometer chemical analysis matching Mn18Cr2 / 110G13L specs.",
     t3Title: "Actual Scale Weight Proof",
@@ -451,7 +450,7 @@ const TRANSLATIONS = {
     t4Title: "SGS / BV & NDA Ready",
     t4Desc: "Third-party inspectors welcome at Dugou Industrial Park; strict zero-third-party-logo casting under NDA.",
     wf1Title: "1. Share Drawing or OEM Part #",
-    wf1Desc: "Send PDF, DWG, STEP, or exact crusher model via email, WhatsApp, or Telegram.",
+    wf1Desc: "Send PDF, DWG, STEP, or exact crusher model via email or WhatsApp.",
     wf2Title: "2. 24h Weight & Factory Quote",
     wf2Desc: "Confirm piece weight, alloy grade, CNC scope, and EXW / FOB / CIF pricing within 24 hours.",
     wf3Title: "3. Pouring, Quench & CNC QC",
@@ -495,7 +494,7 @@ const TRANSLATIONS = {
     lblPhone: "Direct Phone",
     defaultEmailSubject: "Quote Request — China Dianzan Foundry",
     defaultGreeting: "Hello China Dianzan Foundry team, please send your quotation for our crusher wear parts / casting drawing.",
-    formHint: "Attach files manually in email, WhatsApp or Telegram.",
+    formHint: "Attach files manually in email, WhatsApp or Email.",
     msgOnlineSending: "Sending inquiry to sales@dianzanfoundry.com...",
     msgOnlineSent: "Inquiry accepted. We will reply using the contact details provided.",
     msgOnlineErr: "Online send failed — please use Email Draft or WhatsApp below.",
@@ -636,7 +635,7 @@ const TRANSLATIONS = {
     trustHeading: "Протокол доверия первой поставки и запрос по чертежу",
     trustSub: "Работаем открыто с российскими, казахстанскими и зарубежными покупателями до оплаты остатка.",
     t1Title: "Видеозвонок прямо из цеха",
-    t1Desc: "Созвонимся по WhatsApp или Telegram из цеха: покажем плавку, закалку и обработку на станке.",
+    t1Desc: "Созвонимся по WhatsApp или email из цеха: покажем плавку, закалку и обработку на станке.",
     t2Title: "Паспорт спектрометра на плавку",
     t2Desc: "На каждую партию выдаём протокол спектрального анализа химсостава (110Г13Л / Mn18Cr2).",
     t3Title: "Фото реального взвешивания",
@@ -644,7 +643,7 @@ const TRANSLATIONS = {
     t4Title: "SGS / BV и маркировка по NDA",
     t4Desc: "Допускаем вашего инспектора или SGS/BV на завод в Гунъи; отливаем без чужих клейм по NDA.",
     wf1Title: "1. Пришлите чертёж или артикул OEM",
-    wf1Desc: "PDF, DWG, STEP или точная модель дробилки на почту, WhatsApp или Telegram.",
+    wf1Desc: "PDF, DWG, STEP или точная модель дробилки на почту, WhatsApp или email.",
     wf2Title: "2. Расчёт веса и цены за 24 часа",
     wf2Desc: "Назовём точный вес отливки, марку стали и цену EXW / FCA граница КНР / CIF порт.",
     wf3Title: "3. Плавка, закалка и контроль ЧПУ",
@@ -688,7 +687,7 @@ const TRANSLATIONS = {
     lblPhone: "Телефон",
     defaultEmailSubject: "Запрос расчёта — China Dianzan Foundry",
     defaultGreeting: "Здравствуйте! Просим рассчитать стоимость и сроки изготовления отливок/броней по нашему запросу.",
-    formHint: "В почте, WhatsApp и Telegram прикрепите файлы вручную.",
+    formHint: "В почте и WhatsApp прикрепите файлы вручную.",
     msgOnlineSending: "Отправляем заявку на sales@dianzanfoundry.com...",
     msgOnlineSent: "Заявка принята. Ответим по указанным контактам.",
     msgOnlineErr: "Не удалось отправить с сайта — используйте «Открыть в Почте» или WhatsApp ниже.",
@@ -829,7 +828,7 @@ const TRANSLATIONS = {
     trustHeading: "Protocolo de Transparencia y Cotización por Plano",
     trustSub: "Cada orden de prueba cuenta con respaldo técnico verificable antes del pago final.",
     t1Title: "Video en Vivo desde Planta",
-    t1Desc: "Agende videollamada por WhatsApp o Telegram para ver la colada, temple o torneado CNC en vivo.",
+    t1Desc: "Agende videollamada por WhatsApp o correo para ver la colada, temple o torneado CNC en vivo.",
     t2Title: "Reporte de Espectrómetro",
     t2Desc: "Cada colada incluye análisis químico verificando el porcentaje exacto de Mn y Cr.",
     t3Title: "Pesaje Real en Báscula",
@@ -837,7 +836,7 @@ const TRANSLATIONS = {
     t4Title: "Listo para SGS / BV y NDA",
     t4Desc: "Inspección de terceros bienvenida en fábrica; confidencialidad total sin logos ajenos.",
     wf1Title: "1. Envíe su plano o número de parte",
-    wf1Desc: "Comparta PDF, DWG, STEP o modelo exacto por email, WhatsApp o Telegram.",
+    wf1Desc: "Comparta PDF, DWG, STEP o modelo exacto por email, WhatsApp o correo.",
     wf2Title: "2. Peso y cotización en 24 horas",
     wf2Desc: "Confirmamos peso unitario, aleación, alcance CNC y precio EXW / FOB / CIF.",
     wf3Title: "3. Colada, temple y control CNC",
@@ -881,7 +880,7 @@ const TRANSLATIONS = {
     lblPhone: "Teléfono Directo",
     defaultEmailSubject: "Solicitud de Cotización — China Dianzan Foundry",
     defaultGreeting: "Hola equipo de China Dianzan Foundry, por favor envíennos cotización para nuestros repuestos o planos.",
-    formHint: "Adjunte los archivos manualmente en el correo, WhatsApp o Telegram.",
+    formHint: "Adjunte los archivos manualmente en el correo, WhatsApp o correo.",
     msgOnlineSending: "Enviando consulta a sales@dianzanfoundry.com...",
     msgOnlineSent: "Consulta recibida. Responderemos a los datos de contacto indicados.",
     msgOnlineErr: "Error al enviar — use Borrador Email o WhatsApp abajo.",
@@ -1446,9 +1445,6 @@ function refreshDirectContactLinks(dict) {
   document.querySelectorAll("[data-config-wa]").forEach((el) => {
     el.setAttribute("href", `https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${greeting}`);
   });
-  document.querySelectorAll("[data-config-tg]").forEach((el) => {
-    el.setAttribute("href", `https://t.me/${SITE_CONFIG.telegramHandle}?text=${greeting}`);
-  });
   document.querySelectorAll("[data-config-tel]").forEach((el) => {
     el.setAttribute("href", `tel:+${SITE_CONFIG.whatsappDigits}`);
   });
@@ -1650,14 +1646,6 @@ function initRfqActions() {
       navigator.clipboard.writeText(SITE_CONFIG.email).catch(() => {});
     }
     window.location.href = `mailto:${SITE_CONFIG.email}?subject=${subject}&body=${body}`;
-  });
-
-  document.getElementById("sendTgBtn")?.addEventListener("click", () => {
-    const payload = buildPayload();
-    const material = document.getElementById("materialGrade")?.value || "";
-    window.dzTrack?.("rfq_channel_click", { channel: "telegram", material });
-    setStatus(getDict().msgOpened);
-    window.open(`https://t.me/${SITE_CONFIG.telegramHandle}?text=${encodeURIComponent(payload.text)}`, "_blank", "noopener,noreferrer");
   });
 
   document.getElementById("copyRfqBtn")?.addEventListener("click", async () => {
