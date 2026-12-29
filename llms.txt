@@ -1,0 +1,32 @@
+# China Dianzan Foundry
+
+> Direct steel foundry and heavy vertical CNC workshop in Gongyi, Henan, China. Manganese steel crusher wear liners (Mn13Cr2, Mn18Cr2, Mn22Cr2, 110G13L), high-chrome blow bars and slurry pump castings (Cr20, Cr26, Cr27), and custom steel castings (200–5,000 kg) machined strictly to 2D/3D drawings.
+
+## Core Pages (English & Russian)
+- [Home (EN)](https://dianzanfoundry.com/): Crusher wear parts & CNC castings to drawing, alloy guide, and direct RFQ.
+- [Главная (RU)](https://dianzanfoundry.com/ru/): Литейный завод в Китае — брони дробилок 110Г13Л / Mn18Cr2 / Mn22Cr2 и литьё с ЧПУ.
+- [Jaw Crusher Plates (EN)](https://dianzanfoundry.com/jaw-crusher-plates/) | [Щековые плиты (RU)](https://dianzanfoundry.com/ru/jaw-crusher-plates/)
+- [Cone Crusher Liners (EN)](https://dianzanfoundry.com/cone-crusher-liners/) | [Брони конусных дробилок (RU)](https://dianzanfoundry.com/ru/cone-crusher-liners/)
+- [High-Chrome Wear Parts (EN)](https://dianzanfoundry.com/high-chrome-wear-parts/) | [Высокохромистое литьё (RU)](https://dianzanfoundry.com/ru/high-chrome-wear-parts/)
+- [Custom CNC Castings (EN)](https://dianzanfoundry.com/custom-cnc-castings/) | [Стальное литьё с ЧПУ (RU)](https://dianzanfoundry.com/ru/custom-cnc-castings/)
+
+## Model-Specific Parts Catalog (EN / RU / PT-BR)
+- [Parts Directory (EN)](https://dianzanfoundry.com/parts/) | [Каталог запчастей (RU)](https://dianzanfoundry.com/ru/parts/) | [Catálogo de Peças (PT-BR)](https://dianzanfoundry.com/pt-br/)
+- Metso C106 Jaw Plates: [EN](https://dianzanfoundry.com/parts/c106/) | [RU](https://dianzanfoundry.com/ru/parts/c106/) | [PT-BR](https://dianzanfoundry.com/pt-br/c106/)
+- Metso HP300 Cone Liners: [EN](https://dianzanfoundry.com/parts/hp300/) | [RU](https://dianzanfoundry.com/ru/parts/hp300/) | [PT-BR](https://dianzanfoundry.com/pt-br/hp300/)
+- Sandvik CH440 Cone Liners: [EN](https://dianzanfoundry.com/parts/ch440/) | [RU](https://dianzanfoundry.com/ru/parts/ch440/) | [PT-BR](https://dianzanfoundry.com/pt-br/ch440/)
+- CIS SMD-109 Jaw Plates: [EN](https://dianzanfoundry.com/parts/smd-109/) | [RU](https://dianzanfoundry.com/ru/parts/smd-109/) | [PT-BR](https://dianzanfoundry.com/pt-br/smd-109/)
+- CIS KSD/KMD-1750 Cone Liners: [EN](https://dianzanfoundry.com/parts/ksd-kmd-1750/) | [RU](https://dianzanfoundry.com/ru/parts/ksd-kmd-1750/) | [PT-BR](https://dianzanfoundry.com/pt-br/ksd-kmd-1750/)
+- HSI Blow Bars, Crusher Hammers, Bushings, Machined Flanges, Heavy Castings (EN / RU / PT-BR).
+
+## Alloys & Quality Control
+- Austenitic Manganese Steels: Mn13Cr2, Mn18Cr2, Mn22Cr2, GOST 110G13L (water-quenched heat treatment).
+- High-Chrome White Irons: Cr20, Cr26, Cr27 (HRC verified).
+- Structural & Corrosion-Resistant Steels: WCB, 40Cr, 42CrMo, 304, 316L, 2205 Duplex.
+- Pre-shipment verification: optical spectrometer chemical report, hardness check, dimensional check, and UT/MT inspection on request.
+
+## Quotation Inputs & Contact
+- Required for quoting: 2D/3D drawing or OEM part number, alloy grade (or rock/ore type), quantity, and destination port.
+- Email: sales@dianzanfoundry.com
+- WhatsApp: +86 158 3808 8899
+- Sitemap: https://dianzanfoundry.com/sitemap.xml
