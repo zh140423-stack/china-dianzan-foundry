@@ -21,7 +21,7 @@
 .part-lead { color:#d1d8e1; font-size:1.12rem; max-width:68ch; margin:1.15rem 0 1.45rem }
 .part-intro figure { margin:0 }
 .parts-page figure img,.parts-list img { width:100%; height:auto; object-fit:cover; aspect-ratio:1.6; border-radius:8px }
-.parts-page .jaw-photo { object-position:50% 44.35% }
+.parts-page .jaw-photo { object-position:center }
 .parts-page .bar-photo { object-fit:contain; background:white }
 .parts-page figcaption { color:var(--ink-monolith-muted); font-size:.9rem; padding-top:.55rem }
 .part-details { align-items:start; padding-block:clamp(2rem,4vw,3.6rem) }
@@ -32,6 +32,23 @@
 .part-quote p:last-child { margin-bottom:0 }
 .part-quote .btn-ink { background:var(--bg-blueprint); color:white }
 .part-quote a:not(.btn) { color:var(--accent-text-on-bone) }
+.part-quick-rfq { margin-top:1.35rem; padding-top:1.2rem; border-top:1px solid var(--border-bone); display:grid; gap:.78rem }
+.part-rfq-title { font:600 1.05rem/1.3 var(--font-display); margin:0 0 .15rem; color:var(--ink-bone) }
+.part-rfq-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.72rem }
+.part-rfq-field { display:flex; flex-direction:column; gap:.28rem; min-width:0 }
+.part-rfq-field label { font:600 .84rem/1.3 var(--font-mono); color:var(--ink-bone-muted) }
+.part-quick-rfq input,.part-quick-rfq select,.part-quick-rfq textarea { width:100%; max-width:100%; box-sizing:border-box; padding:.62rem .78rem; background:#fff; color:#111418; font:400 .96rem/1.4 "Source Sans 3",Arial,sans-serif; border:1px solid #c5cbd4; border-radius:6px; transition:border-color .15s ease,box-shadow .15s ease }
+.part-quick-rfq select { appearance:auto }
+.part-quick-rfq textarea { resize:vertical; min-height:3.6rem }
+.part-quick-rfq input:focus,.part-quick-rfq select:focus,.part-quick-rfq textarea:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(196,90,26,.16) }
+.part-rfq-submit { justify-self:start; width:100%; justify-content:center; cursor:pointer }
+.part-rfq-submit[disabled] { opacity:.68; cursor:wait }
+.part-rfq-status { font-size:.92rem; line-height:1.45; min-height:0 }
+.part-rfq-status:empty { display:none }
+.part-rfq-status.is-success { padding:.7rem .85rem; border-radius:6px; background:#edf7f0; border:1px solid #8ec9a1; color:#154727 }
+.part-rfq-status.is-error { padding:.75rem .9rem; border-radius:6px; background:#fdf3ef; border:1px solid #e3a792; color:#5a1f0e }
+.part-rfq-fallback { display:flex; flex-wrap:wrap; gap:.55rem .9rem; margin-top:.55rem; font-weight:600 }
+.part-rfq-fallback a { text-decoration:underline; text-underline-offset:3px }
 .part-more { border-top:1px solid var(--border-bone); padding-block:2rem }
 .part-more p { color:var(--ink-bone-muted); max-width:90ch }
 .part-more h2 { margin-bottom:1.25rem }
@@ -52,6 +69,7 @@
 }
 @media(max-width:570px) {
  .parts-list { grid-template-columns:1fr }
+ .part-rfq-grid { grid-template-columns:1fr }
  .part-lead { font-size:1rem }
  .parts-page .brand { font-size:.92rem }
  .parts-page .brand img { width:28px; height:28px }

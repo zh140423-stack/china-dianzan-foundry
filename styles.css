@@ -1804,9 +1804,8 @@ html[lang="ar"] .section-head h2 {
 .gallery-trigger .pallet-shot, .stage-photo-card .pallet-shot { object-fit: contain; background: white; }
 .gallery-trigger img.jaw-frame, .stage-photo-card img.jaw-frame,
 .lightbox-frame img.jaw-frame {
-  /* Show just the photograph inside the original vertical phone capture. */
   object-fit: cover;
-  object-position: 50% 44.35%;
+  object-position: center;
 }
 .gallery-trigger img.jaw-frame { transform: scale(1.015); }
 .gallery-trigger:hover img.jaw-frame { transform: scale(1.04); }
