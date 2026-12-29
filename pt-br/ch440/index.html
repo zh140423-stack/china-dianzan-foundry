@@ -17,8 +17,9 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="/assets/logo-dianzan.png">
   <link rel="stylesheet" href="/styles.css?v=20261219trio">
-  <link rel="stylesheet" href="/parts.css?v=20261229c">
+  <link rel="stylesheet" href="/parts.css?v=20261230a">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Peças por modelo", "item": "https://dianzanfoundry.com/pt-br/"}, {"@type": "ListItem", "position": 2, "name": "Mantos e côncavos para CH440", "item": "https://dianzanfoundry.com/pt-br/ch440/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qual é a diferença entre o Manto A e o Manto B no Sandvik CH440?", "acceptedAnswer": {"@type": "Answer", "text": "O Manto A é o perfil padrão usado na maioria dos côncavos de EC até F, enquanto o Manto B possui geometria superior mais íngreme e estreita, projetada principalmente para câmaras finas e extrafinas como EF ou MF em APFs mais fechados. Sempre confirme o código do côncavo e a letra do manto antes do pedido."}}, {"@type": "Question", "name": "Posso mudar a câmara do CH440 de C para MC ou M sem trocar o manto?", "acceptedAnswer": {"@type": "Answer", "text": "Na maioria dos casos sim, pois o Manto A combina com os côncavos EC, C, MC, M e MF, desde que o curso excêntrico e o curso do Hydroset permaneçam dentro dos limites operacionais. Envie o código atual do côncavo, o ajuste do excêntrico e a granulometria alvo para conferirmos o encaixe antes da fundição."}}, {"@type": "Question", "name": "Qual liga de aço manganês rende melhor no CH440 em granito ou basalto?", "acceptedAnswer": {"@type": "Answer", "text": "O Mn18Cr2 é a primeira opção para granito, basalto e gnaisse por combinar encruamento consistente com alta tenacidade. Em quartzito muito abrasivo ou seixo rolado sob alimentação afogada constante, o Mn22Cr2 amplia a vida útil na zona inferior de britagem."}}, {"@type": "Question", "name": "Quais cotas de usinagem são críticas nos mantos e côncavos do CH440?", "acceptedAnswer": {"@type": "Answer", "text": "Os pontos críticos em CNC incluem os cones externos de assentamento e as travas antirrotação do côncavo na carcaça superior, além do cone interno do manto, folga da borda inferior e apoio da porca de travamento. Todas as superfícies usinadas são conferidas conforme o desenho confirmado antes do embarque."}}]}</script>
   <script defer src="/analytics.js"></script>
   <script defer src="/parts.js?v=20261229c"></script>
 
@@ -97,6 +98,146 @@
     <p><a href="/cone-crusher-liners/#rfqForm" data-track-event="part_form_open">Formulário completo em inglês →</a></p>
   </aside>
 </section>
+<section class="container part-tech">
+  <h2>Guia de Câmaras e Combinação Manto/Côncavo do CH440</h2>
+  <p class="part-section-sub">O Sandvik CH440 utiliza sete opções padrão de côncavos combinadas ao Manto A ou Manto B para circuitos secundários e terciários. Confirme o código da câmara atual e o curso excêntrico antes de alterar o perfil.</p>
+  <div class="part-table-wrap">
+    <table class="part-table">
+      <thead>
+        <tr>
+          <th>Câmara</th>
+          <th>Manto Compatível</th>
+          <th>Alimentação e Rocha Típica</th>
+          <th>Pontos de Encaixe e Operação</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>EC (Extra Grossa)</td>
+          <td>Manto A</td>
+          <td>Alimentação secundária graúda vinda de mandíbula primária; granito, minério de ferro ou calcário</td>
+          <td>Verifique folga do anel de desgaste na carcaça superior e bucha excêntrica de maior curso</td>
+        </tr>
+        <tr>
+          <td>C (Grossa)</td>
+          <td>Manto A</td>
+          <td>Britagem secundária padrão em pedreiras de alta produção para brita e lastro</td>
+          <td>Inspecione travas antirrotação do côncavo e a faixa de apoio superior antes da montagem</td>
+        </tr>
+        <tr>
+          <td>MC (Média Grossa)</td>
+          <td>Manto A</td>
+          <td>Transição entre alimentação grossa e granulometria mais controlada em rocha dura</td>
+          <td>Confirme o curso útil do eixo principal Hydroset para manter a pressão dentro da faixa segura</td>
+        </tr>
+        <tr>
+          <td>M (Média)</td>
+          <td>Manto A</td>
+          <td>Britagem secundária a terciária de basalto, granito, gnaisse e cascalho</td>
+          <td>Câmara equilibrada para plantas em dois estágios; mantenha alimentação afogada constante</td>
+        </tr>
+        <tr>
+          <td>MF (Média Fina)</td>
+          <td>Manto A ou B</td>
+          <td>Britagem terciária de agregados cúbicos com topo de alimentação moderado</td>
+          <td>Confirme se o britador utiliza Manto A (maior capacidade) ou Manto B (perfil mais fino)</td>
+        </tr>
+        <tr>
+          <td>F (Fina)</td>
+          <td>Manto A ou B</td>
+          <td>Pedrisco e agregados finos para asfalto em rochas abrasivas</td>
+          <td>Zona paralela mais estreita acentua desgaste na borda inferior; recomenda-se Mn18Cr2 ou Mn22Cr2</td>
+        </tr>
+        <tr>
+          <td>EF (Extra Fina)</td>
+          <td>Manto B</td>
+          <td>Britagem terciária extrafina e produção de areia industrial</td>
+          <td>Exige alimentação peneirada sem excesso de finos; confirme revisão do desenho e conicidade do Manto B</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="part-table-note">Nota: Códigos originais exatos, tolerâncias de assentamento na carcaça superior e compatibilidade com o excêntrico são sempre validados contra o desenho ou lista de peças do comprador antes da liberação do molde.</p>
+</section>
+<section class="container part-tech">
+  <h2>Seleção de Aço Manganês e Tratamento Térmico</h2>
+  <p class="part-section-sub">Cada manto e côncavo CH440 recebe tratamento térmico de solubilização a 1050–1100 °C com têmpera rápida em água, assegurando matriz austenítica limpa que encrua progressivamente sob compressão.</p>
+  <div class="part-table-wrap">
+    <table class="part-table">
+      <thead>
+        <tr>
+          <th>Liga de Aço</th>
+          <th>Composição Nominal</th>
+          <th>Dureza (Inicial → Encruada)</th>
+          <th>Condições de Rocha e Impacto</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mn13Cr2 (110Г13Л)</td>
+          <td>Mn 11–14%, Cr 1,5–2,5%, C 1,0–1,3%</td>
+          <td>~190–220 HB → 450–500 HB em serviço</td>
+          <td>Calcário, dolomita e rochas de média abrasividade com maiores cargas de impacto</td>
+        </tr>
+        <tr>
+          <td>Mn18Cr2 (110Г13Х2Л)</td>
+          <td>Mn 17–19%, Cr 1,8–2,5%, C 1,05–1,35%</td>
+          <td>~200–230 HB → 480–530 HB em serviço</td>
+          <td>Padrão versátil para CH440 em granito, basalto, diabásio e pedreiras de rocha dura</td>
+        </tr>
+        <tr>
+          <td>Mn22Cr2</td>
+          <td>Mn 20–23%, Cr 1,8–2,5%, C 1,15–1,40%</td>
+          <td>~210–240 HB → 500–550 HB em serviço</td>
+          <td>Quartzito rico em sílica, seixo rolado e câmaras finas (MF/F/EF) com alimentação afogada</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="container part-tech">
+  <h2>Checklist de Desgaste Prematuro e Montagem no CH440</h2>
+  <p class="part-section-sub">Revise estes quatro pontos operacionais e de inspeção sempre que a vida útil do revestimento cair ou surgirem picos de pressão no Hydroset.</p>
+  <div class="part-grid-2">
+    <div class="part-card">
+      <h3>01 · Alimentação Descentralizada ou Segregada</h3>
+      <p><strong>Sintoma:</strong> desgaste vertical desigual em um lado do côncavo, picos de pressão e ovalização da câmara. Centralize a calha de alimentação diretamente sobre a aranha e mantenha nível constante de afogamento.</p>
+    </div>
+    <div class="part-card">
+      <h3>02 · Liga de Manganês Incompatível com a Rocha</h3>
+      <p><strong>Sintoma:</strong> desgaste acelerado na zona inferior (Mn13Cr2 em rocha muito abrasiva) ou microtrincas (Mn22Cr2 sob impacto severo). Ajuste a liga ao teor de sílica e ao tamanho máximo de alimentação.</p>
+    </div>
+    <div class="part-card">
+      <h3>03 · Assentamento na Carcaça Superior e Cabeça</h3>
+      <p><strong>Sintoma:</strong> movimentação do côncavo na carcaça ou trincas no assento do manto. Elimine rebarbas nas superfícies de apoio, valide o contato cônico CNC e aplique massa epóxi nova sem vazios internos.</p>
+    </div>
+    <div class="part-card">
+      <h3>04 · Documentação de Controle de Qualidade</h3>
+      <p><strong>Entregáveis:</strong> cada remessa CH440 pode seguir com relatório químico de espectrometria por corrida, folha dimensional CNC dos cones usinados e ensaio de ultrassom (UT) ou partículas magnéticas (MT) sob solicitação.</p>
+    </div>
+  </div>
+</section>
+<section class="container part-tech">
+  <h2>Perguntas Técnicas Frequentes sobre o CH440</h2>
+  <div class="part-faq">
+    <details>
+      <summary>Qual é a diferença entre o Manto A e o Manto B no Sandvik CH440?</summary>
+      <p>O Manto A é o perfil padrão usado na maioria dos côncavos de EC até F, enquanto o Manto B possui geometria superior mais íngreme e estreita, projetada principalmente para câmaras finas e extrafinas como EF ou MF em APFs mais fechados. Sempre confirme o código do côncavo e a letra do manto antes do pedido.</p>
+    </details>
+    <details>
+      <summary>Posso mudar a câmara do CH440 de C para MC ou M sem trocar o manto?</summary>
+      <p>Na maioria dos casos sim, pois o Manto A combina com os côncavos EC, C, MC, M e MF, desde que o curso excêntrico e o curso do Hydroset permaneçam dentro dos limites operacionais. Envie o código atual do côncavo, o ajuste do excêntrico e a granulometria alvo para conferirmos o encaixe antes da fundição.</p>
+    </details>
+    <details>
+      <summary>Qual liga de aço manganês rende melhor no CH440 em granito ou basalto?</summary>
+      <p>O Mn18Cr2 é a primeira opção para granito, basalto e gnaisse por combinar encruamento consistente com alta tenacidade. Em quartzito muito abrasivo ou seixo rolado sob alimentação afogada constante, o Mn22Cr2 amplia a vida útil na zona inferior de britagem.</p>
+    </details>
+    <details>
+      <summary>Quais cotas de usinagem são críticas nos mantos e côncavos do CH440?</summary>
+      <p>Os pontos críticos em CNC incluem os cones externos de assentamento e as travas antirrotação do côncavo na carcaça superior, além do cone interno do manto, folga da borda inferior e apoio da porca de travamento. Todas as superfícies usinadas são conferidas conforme o desenho confirmado antes do embarque.</p>
+    </details>
+  </div>
+</section>
 <section class="container part-more part-split">
   <div>
     <h2>Peças relacionadas</h2>
@@ -110,7 +251,7 @@
 <footer><div class="container parts-bottom">
   <span>China Dianzan Foundry &amp; Machinery · Fundição e usinagem em Gongyi, China</span>
   <a href="https://wa.me/8615838088899">WhatsApp +86 158 3808 8899</a>
-  <a href="/assets/China-Dianzan-Catalog-EN-2026.pdf" target="_blank" rel="noopener noreferrer">2026 PDF Catalog</a>
+  <a href="/assets/China-Dianzan-Catalog-EN-2026.pdf" target="_blank" rel="noopener noreferrer">Catálogo PDF 2026 (EN)</a>
 </div></footer>
 </body>
 </html>
