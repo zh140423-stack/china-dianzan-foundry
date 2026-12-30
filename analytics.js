@@ -1,5 +1,5 @@
 /* ==========================================================================
-   China Dianzan Foundry & Machinery — Privacy-Safe Analytics & Direct RFQ
+   China Dianzan Foundry — Privacy-Safe Analytics & Direct RFQ
    - Tracks pageviews, traffic source/UTM attribution, contact clicks,
      PDF catalog downloads, crusher matcher & gallery actions, and RFQ events.
    - Strictly strips/blocks any buyer PII (emails, phones, names, notes, URLs).
@@ -72,8 +72,14 @@
     if (src.includes("telegram") || med.includes("telegram") || ref.includes("t.me") || ref.includes("telegram")) {
       return "telegram";
     }
+    if (src.includes("zalo") || med.includes("zalo") || ref.includes("zalo.")) {
+      return "zalo";
+    }
     if (src.includes("email") || med.includes("email") || med === "edm" || src.includes("zoho") || src.includes("mail")) {
       return "email";
+    }
+    if (src.includes("directory") || med.includes("directory") || src.includes("b2b_dir") || med === "listing") {
+      return "directory";
     }
     if (src.includes("facebook") || src === "fb" || ref.includes("facebook.") || ref.includes("fb.com")) {
       return "facebook";
@@ -87,13 +93,19 @@
     if (src.includes("linkedin") || ref.includes("linkedin.")) {
       return "linkedin";
     }
+    if (ref.includes("chatgpt.") || ref.includes("perplexity.") || ref.includes("claude.") || ref.includes("copilot.")) {
+      return "ai_search";
+    }
     if (ref.includes("google.") || src === "google") {
       return med.includes("cpc") || med.includes("ads") ? "google_ads" : "organic_google";
     }
     if (ref.includes("yandex.") || src === "yandex") {
       return med.includes("cpc") || med.includes("direct") ? "yandex_ads" : "organic_yandex";
     }
-    if (ref.includes("bing.") || ref.includes("duckduckgo.") || ref.includes("baidu.")) {
+    if (ref.includes("bing.") || src === "bing") {
+      return med.includes("cpc") || med.includes("ads") ? "bing_ads" : "organic_bing";
+    }
+    if (ref.includes("duckduckgo.") || ref.includes("baidu.")) {
       return "organic_search";
     }
     if (!ref || ref === location.hostname.toLowerCase()) {
@@ -222,6 +234,7 @@
       utm_source: attr.utm_source,
       utm_medium: attr.utm_medium,
       utm_campaign: attr.utm_campaign,
+      utm_content: attr.utm_content,
       ...(extraParams || {})
     });
 
@@ -279,7 +292,13 @@
       Page_Category: pageCategory,
       Language: (document.documentElement && document.documentElement.lang) || "en",
       Source_Channel: attr.source_channel || "direct",
-      UTM_Campaign: attr.utm_campaign || "none"
+      UTM_Source: attr.utm_source || "none",
+      UTM_Medium: attr.utm_medium || "none",
+      UTM_Campaign: attr.utm_campaign || "none",
+      UTM_Content: attr.utm_content || "none",
+      Landing_Path: attr.landing_path || location.pathname,
+      Ref_Host: attr.ref_host || "direct",
+      Submitted_From_Path: location.pathname
     };
 
     const controller = typeof AbortController === "function" ? new AbortController() : null;
