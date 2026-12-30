@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="/assets/logo-dianzan.png">
   <link rel="stylesheet" href="/styles.css?v=20261219trio">
-  <link rel="stylesheet" href="/parts.css?v=20261230a">
+  <link rel="stylesheet" href="/parts.css?v=20261230b">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Parts by model", "item": "https://dianzanfoundry.com/parts/"}, {"@type": "ListItem", "position": 2, "name": "HP300 mantle and bowl liner", "item": "https://dianzanfoundry.com/parts/hp300/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I switch my HP300 from a Coarse to a Medium or Fine chamber using only a new bowl liner?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes on standard HP300 configurations, because a single standard mantle profile often pairs with multiple bowl liner cavities, while Extra Fine or Heavy Duty setups may require a matched mantle. Always send both existing part numbers so our engineers confirm the feed opening, nip angle, and clamping ring clearance before casting."}}, {"@type": "Question", "name": "Should I choose Mn18Cr2 or Mn22Cr2 for HP300 cone liners?", "acceptedAnswer": {"@type": "Answer", "text": "Mn18Cr2 is the most widely used baseline for granite, basalt, and hard quarry stone because it balances work-hardening with crack resistance. Upgrade to Mn22Cr2 when crushing highly abrasive high-silica rock under steady choke-fed compression where abrasion limits liner life rather than heavy tramp-iron shock."}}, {"@type": "Question", "name": "How do you verify seating fitment before shipping HP300 mantles and bowl liners?", "acceptedAnswer": {"@type": "Answer", "text": "Every machined seating surface, head taper interface, locking groove, and bowl-liner seat is finish-turned on vertical CNC lathes and checked against your confirmed drawing or OEM reference before dispatch. Dimensional inspection sheets and spectrometer chemistry reports are supplied with each batch."}}, {"@type": "Question", "name": "What information do you need if I do not have a formal CAD drawing?", "acceptedAnswer": {"@type": "Answer", "text": "Provide the HP300 chamber designation (EC, C, M, F, or EF), both OEM part numbers stamped on the castings or parts list, your rock type, and whether you run standard or heavy-duty liners. Clear photos of the casting markings and worn profile help us verify the exact configuration prior to quoting."}}]}</script>
   <script defer src="/analytics.js"></script>
@@ -98,114 +98,125 @@
     <p><a href="/cone-crusher-liners/#rfqForm" data-track-event="part_form_open">Full enquiry form →</a></p>
   </aside>
 </section>
-<section class="container part-tech">
-  <h2>HP300 Chamber &amp; Liner Configuration Guide</h2>
-  <p class="part-section-sub">Selecting the right cavity on a Metso Nordberg HP300 determines throughput, gradation, and wear life. Use this reference to align your feed size and duty cycle with the matching mantle and bowl liner pair.</p>
-  <div class="part-table-wrap">
-    <table class="part-table">
-      <thead>
-        <tr>
-          <th>Chamber</th>
-          <th>Crushing Role</th>
-          <th>Mantle &amp; Bowl Liner Pairing</th>
-          <th>Standard vs. Heavy-Duty Wall Guidance</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>EC (Extra Coarse)</td>
-          <td>Secondary reduction of large primary-jaw discharge</td>
-          <td>Coarse-cavity bowl liner paired with standard or coarse-duty mantle for wide feed opening</td>
-          <td>Standard wall preserves maximum feed throat; heavy-duty wall suits high-silica rock when feed top size is controlled</td>
-        </tr>
-        <tr>
-          <td>C (Coarse)</td>
-          <td>General secondary quarry and mining aggregate</td>
-          <td>Standard HP300 mantle paired with Coarse bowl liner for balanced reduction ratio</td>
-          <td>Heavy-duty bowl liner recommended on abrasive granite or basalt to extend intervals between change-outs</td>
-        </tr>
-        <tr>
-          <td>M (Medium)</td>
-          <td>Secondary-to-tertiary bridge and road-base production</td>
-          <td>Standard mantle paired with Medium bowl liner; verify clamping cylinder stroke before switching from C</td>
-          <td>Standard wall keeps cavity volume high; heavy-duty option improves wear utilization in continuous 2-shift quarries</td>
-        </tr>
-        <tr>
-          <td>F (Fine)</td>
-          <td>Tertiary cubical aggregate and chip production</td>
-          <td>Fine bowl liner paired with standard or short-head style mantle depending on closed-side setting</td>
-          <td>Heavy-duty or Mn22Cr2 wall helps resist concentrated bottom-zone grooving at tight CSS settings</td>
-        </tr>
-        <tr>
-          <td>EF (Extra Fine)</td>
-          <td>Fine tertiary crushing and manufactured sand feed</td>
-          <td>Dedicated Extra Fine bowl liner and matched mantle profile with longer parallel zone</td>
-          <td>Tight choke feeding and uniform wall thickness control are critical; confirm exact drawing revision before ordering</td>
-        </tr>
-      </tbody>
-    </table>
+<section class="container part-tech-hub">
+  <h2>Technical reference &amp; alloy selection</h2>
+  <div class="part-drawers">
+    <details class="part-drawer" open>
+      <summary><span class="part-drawer-head"><span class="part-drawer-title">HP300 Chamber &amp; Liner Configuration Guide</span></span></summary>
+      <div class="part-drawer-body">
+        <p class="part-section-sub">Selecting the right cavity on a Metso Nordberg HP300 determines throughput, gradation, and wear life. Use this reference to align your feed size and duty cycle with the matching mantle and bowl liner pair.</p>
+          <div class="part-table-wrap">
+            <table class="part-table">
+              <thead>
+                <tr>
+                  <th>Chamber</th>
+                  <th>Crushing Role</th>
+                  <th>Mantle &amp; Bowl Liner Pairing</th>
+                  <th>Standard vs. Heavy-Duty Wall Guidance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>EC (Extra Coarse)</td>
+                  <td>Secondary reduction of large primary-jaw discharge</td>
+                  <td>Coarse-cavity bowl liner paired with standard or coarse-duty mantle for wide feed opening</td>
+                  <td>Standard wall preserves maximum feed throat; heavy-duty wall suits high-silica rock when feed top size is controlled</td>
+                </tr>
+                <tr>
+                  <td>C (Coarse)</td>
+                  <td>General secondary quarry and mining aggregate</td>
+                  <td>Standard HP300 mantle paired with Coarse bowl liner for balanced reduction ratio</td>
+                  <td>Heavy-duty bowl liner recommended on abrasive granite or basalt to extend intervals between change-outs</td>
+                </tr>
+                <tr>
+                  <td>M (Medium)</td>
+                  <td>Secondary-to-tertiary bridge and road-base production</td>
+                  <td>Standard mantle paired with Medium bowl liner; verify clamping cylinder stroke before switching from C</td>
+                  <td>Standard wall keeps cavity volume high; heavy-duty option improves wear utilization in continuous 2-shift quarries</td>
+                </tr>
+                <tr>
+                  <td>F (Fine)</td>
+                  <td>Tertiary cubical aggregate and chip production</td>
+                  <td>Fine bowl liner paired with standard or short-head style mantle depending on closed-side setting</td>
+                  <td>Heavy-duty or Mn22Cr2 wall helps resist concentrated bottom-zone grooving at tight CSS settings</td>
+                </tr>
+                <tr>
+                  <td>EF (Extra Fine)</td>
+                  <td>Fine tertiary crushing and manufactured sand feed</td>
+                  <td>Dedicated Extra Fine bowl liner and matched mantle profile with longer parallel zone</td>
+                  <td>Tight choke feeding and uniform wall thickness control are critical; confirm exact drawing revision before ordering</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="part-table-note">Note: Exact OEM part numbers, torch-ring clearances, and CNC machining tolerances are always confirmed against your buyer drawing or parts list before pattern release and pouring.</p>
+      </div>
+    </details>
+    <details class="part-drawer">
+      <summary><span class="part-drawer-head"><span class="part-drawer-title">High-Manganese Alloy &amp; Heat-Treatment Selection</span><span class="part-drawer-meta">Mn13Cr2 · Mn18Cr2 · Mn22Cr2 · 1050–1100°C</span></span></summary>
+      <div class="part-drawer-body">
+        <p class="part-section-sub">All HP300 wear liners undergo solution water-toughening heat treatment at 1050–1100°C followed by rapid water quenching to achieve a uniform austenitic microstructure free of brittle carbide networks.</p>
+          <div class="part-table-wrap">
+            <table class="part-table">
+              <thead>
+                <tr>
+                  <th>Alloy Grade</th>
+                  <th>Nominal Chemistry</th>
+                  <th>Hardness (Initial → Work-Hardened)</th>
+                  <th>Recommended Rock &amp; Impact Duty</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Mn13Cr2 (110Г13Л)</td>
+                  <td>Mn 11–14%, Cr 1.5–2.5%, C 1.0–1.3%</td>
+                  <td>~190–220 HB → 450–500 HB under impact</td>
+                  <td>Limestone, dolomite, and medium-abrasive stone with higher shock or occasional tramp-iron loads</td>
+                </tr>
+                <tr>
+                  <td>Mn18Cr2 (110Г13Х2Л)</td>
+                  <td>Mn 17–19%, Cr 1.8–2.5%, C 1.05–1.35%</td>
+                  <td>~200–230 HB → 480–530 HB in service</td>
+                  <td>All-round HP300 standard for granite, basalt, trap rock, and hard quarry aggregate</td>
+                </tr>
+                <tr>
+                  <td>Mn22Cr2</td>
+                  <td>Mn 20–23%, Cr 1.8–2.5%, C 1.15–1.40%</td>
+                  <td>~210–240 HB → 500–550 HB in service</td>
+                  <td>High-silica quartzite, river gravel, and severe abrasion under stable choke-fed compression</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+      </div>
+    </details>
+    <details class="part-drawer">
+      <summary><span class="part-drawer-head"><span class="part-drawer-title">Premature Wear &amp; Fitment Troubleshooting Checklist</span><span class="part-drawer-meta">4 field &amp; pre-shipment checks</span></span></summary>
+      <div class="part-drawer-body">
+        <p class="part-section-sub">Before blaming alloy quality when liner life drops, review these four field and pre-shipment checkpoints with your maintenance team.</p>
+          <div class="part-grid-2">
+            <div class="part-card">
+              <h3>01 · Off-Center or Non-Choke Feeding</h3>
+              <p><strong>Symptom:</strong> One-sided bowl grooving, oval wear patterns, and low metal utilization. Maintain a centered, 360-degree choke-fed level above the feed plate so rock-on-rock compression distributes wear evenly around the chamber.</p>
+            </div>
+            <div class="part-card">
+              <h3>02 · Mismatched Manganese Grade</h3>
+              <p><strong>Symptom:</strong> Rapid parallel-zone abrasion (grade too soft) or circumferential cracking (excessive Mn under severe shock). Match Mn13Cr2, Mn18Cr2, or Mn22Cr2 to actual silica content, feed size, and impact severity.</p>
+            </div>
+            <div class="part-card">
+              <h3>03 · Seating-Surface &amp; Backing-Compound Fit</h3>
+              <p><strong>Symptom:</strong> Mantle spinning on the head, loose locking nut, or cracked lower lip. Inspect head and bowl seating tapers for galling, verify CNC-turned contact bands, and pour fresh epoxy backing compound without air pockets.</p>
+            </div>
+            <div class="part-card">
+              <h3>04 · Pre-Shipment QC Deliverables</h3>
+              <p><strong>Verification:</strong> Every HP300 batch can be supplied with optical emission spectrometer heat chemistry reports, CNC dimensional inspection sheets for machined seating faces, and ultrasonic (UT) or magnetic particle (MT) testing on request.</p>
+            </div>
+          </div>
+      </div>
+    </details>
   </div>
-  <p class="part-table-note">Note: Exact OEM part numbers, torch-ring clearances, and CNC machining tolerances are always confirmed against your buyer drawing or parts list before pattern release and pouring.</p>
 </section>
-<section class="container part-tech">
-  <h2>High-Manganese Alloy &amp; Heat-Treatment Selection</h2>
-  <p class="part-section-sub">All HP300 wear liners undergo solution water-toughening heat treatment at 1050–1100°C followed by rapid water quenching to achieve a uniform austenitic microstructure free of brittle carbide networks.</p>
-  <div class="part-table-wrap">
-    <table class="part-table">
-      <thead>
-        <tr>
-          <th>Alloy Grade</th>
-          <th>Nominal Chemistry</th>
-          <th>Hardness (Initial → Work-Hardened)</th>
-          <th>Recommended Rock &amp; Impact Duty</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Mn13Cr2 (110Г13Л)</td>
-          <td>Mn 11–14%, Cr 1.5–2.5%, C 1.0–1.3%</td>
-          <td>~190–220 HB → 450–500 HB under impact</td>
-          <td>Limestone, dolomite, and medium-abrasive stone with higher shock or occasional tramp-iron loads</td>
-        </tr>
-        <tr>
-          <td>Mn18Cr2 (110Г13Х2Л)</td>
-          <td>Mn 17–19%, Cr 1.8–2.5%, C 1.05–1.35%</td>
-          <td>~200–230 HB → 480–530 HB in service</td>
-          <td>All-round HP300 standard for granite, basalt, trap rock, and hard quarry aggregate</td>
-        </tr>
-        <tr>
-          <td>Mn22Cr2</td>
-          <td>Mn 20–23%, Cr 1.8–2.5%, C 1.15–1.40%</td>
-          <td>~210–240 HB → 500–550 HB in service</td>
-          <td>High-silica quartzite, river gravel, and severe abrasion under stable choke-fed compression</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-<section class="container part-tech">
-  <h2>Premature Wear &amp; Fitment Troubleshooting Checklist</h2>
-  <p class="part-section-sub">Before blaming alloy quality when liner life drops, review these four field and pre-shipment checkpoints with your maintenance team.</p>
-  <div class="part-grid-2">
-    <div class="part-card">
-      <h3>01 · Off-Center or Non-Choke Feeding</h3>
-      <p><strong>Symptom:</strong> One-sided bowl grooving, oval wear patterns, and low metal utilization. Maintain a centered, 360-degree choke-fed level above the feed plate so rock-on-rock compression distributes wear evenly around the chamber.</p>
-    </div>
-    <div class="part-card">
-      <h3>02 · Mismatched Manganese Grade</h3>
-      <p><strong>Symptom:</strong> Rapid parallel-zone abrasion (grade too soft) or circumferential cracking (excessive Mn under severe shock). Match Mn13Cr2, Mn18Cr2, or Mn22Cr2 to actual silica content, feed size, and impact severity.</p>
-    </div>
-    <div class="part-card">
-      <h3>03 · Seating-Surface &amp; Backing-Compound Fit</h3>
-      <p><strong>Symptom:</strong> Mantle spinning on the head, loose locking nut, or cracked lower lip. Inspect head and bowl seating tapers for galling, verify CNC-turned contact bands, and pour fresh epoxy backing compound without air pockets.</p>
-    </div>
-    <div class="part-card">
-      <h3>04 · Pre-Shipment QC Deliverables</h3>
-      <p><strong>Verification:</strong> Every HP300 batch can be supplied with optical emission spectrometer heat chemistry reports, CNC dimensional inspection sheets for machined seating faces, and ultrasonic (UT) or magnetic particle (MT) testing on request.</p>
-    </div>
-  </div>
-</section>
-<section class="container part-tech">
+<section class="container part-faq-band">
   <h2>HP300 Liner Technical FAQ</h2>
   <div class="part-faq">
     <details>

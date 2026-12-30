@@ -24,11 +24,11 @@
 .parts-page .jaw-photo { object-position:center }
 .parts-page .bar-photo { object-fit:contain; background:white }
 .parts-page figcaption { color:var(--ink-monolith-muted); font-size:.9rem; padding-top:.55rem }
-.part-details { align-items:start; padding-block:clamp(2rem,4vw,3.6rem) }
-.part-details ol { padding:0; list-style:none; counter-reset:spec; margin:1.25rem 0 }
-.part-details li { display:flex; gap:1.2rem; border-top:1px solid var(--border-bone); padding:.8rem 0; counter-increment:spec }
+.part-details { align-items:start; padding-block:clamp(2.5rem,5vw,4.2rem) }
+.part-details ol { padding:0; list-style:none; counter-reset:spec; margin:1.35rem 0 }
+.part-details li { display:flex; gap:1.2rem; border-top:1px solid var(--border-bone); padding:.85rem 0; counter-increment:spec }
 .part-details li::before { content:counter(spec, decimal-leading-zero); font:600 1rem/1.6 var(--font-mono); color:var(--accent-text-on-bone) }
-.part-quote { scroll-margin:2rem; border-top:4px solid var(--accent); background:white; padding:clamp(1.2rem,3vw,2.2rem); box-shadow:0 4px 14px #1114180a }
+.part-quote { scroll-margin:2rem; border-top:4px solid var(--accent); border-radius:0 0 8px 8px; background:white; padding:clamp(1.4rem,3vw,2.3rem); box-shadow:0 4px 14px #1114180a }
 .part-quote p:last-child { margin-bottom:0 }
 .part-quote .btn-ink { background:var(--bg-blueprint); color:white }
 .part-quote a:not(.btn) { color:var(--accent-text-on-bone) }
@@ -49,7 +49,7 @@
 .part-rfq-status.is-error { padding:.75rem .9rem; border-radius:6px; background:#fdf3ef; border:1px solid #e3a792; color:#5a1f0e }
 .part-rfq-fallback { display:flex; flex-wrap:wrap; gap:.55rem .9rem; margin-top:.55rem; font-weight:600 }
 .part-rfq-fallback a { text-decoration:underline; text-underline-offset:3px }
-.part-more { border-top:1px solid var(--border-bone); padding-block:2rem }
+.part-more { border-top:1px solid var(--border-bone); padding-block:clamp(2.4rem,4.5vw,3.6rem) }
 .part-more p { color:var(--ink-bone-muted); max-width:90ch }
 .part-more h2 { margin-bottom:1.25rem }
 .parts-page input { padding:.82rem 1rem; background:white; color:#111; font:inherit; width:min(100%,34rem); border-radius:6px; border:1px solid var(--border-bone) }
@@ -61,30 +61,50 @@
 .parts-list strong { display:block; font-size:1.3rem; line-height:1.27 }
 .parts-list span { display:block; margin-top:.65rem; color:var(--ink-bone-muted); font:.85rem/1.5 var(--font-mono) }
 .parts-page video { border-radius:8px; background:#0B0E12; margin-top:1.2rem; width:100%; max-height:19rem }
-.part-tech { border-top:1px solid var(--border-bone); padding-block:clamp(2rem,4vw,3.4rem) }
-.part-tech h2 { margin:0 0 .55rem }
-.part-tech h3 { font:600 1.15rem/1.3 var(--font-display); margin:0 0 .48rem; color:var(--ink-bone) }
-.part-section-sub { color:var(--ink-bone-muted); max-width:76ch; margin:0 0 1.3rem; font-size:1.02rem; line-height:1.55 }
-.part-table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid var(--border-bone); border-radius:8px; background:var(--bg-bone-surface); box-shadow:0 2px 10px #11141808; margin:1.05rem 0 1.15rem }
-.part-table { width:100%; border-collapse:collapse; min-width:600px; font-size:.95rem; line-height:1.45 }
-.part-table th,.part-table td { text-align:left; vertical-align:top; padding:.78rem .95rem; border-bottom:1px solid var(--border-bone) }
-.part-table thead th { background:var(--bg-blueprint); color:var(--ink-blueprint); font:600 .82rem/1.35 var(--font-mono); letter-spacing:.02em; text-transform:uppercase; border-bottom:2px solid var(--accent) }
+.part-tech,.part-tech-hub { border-top:1px solid var(--border-bone); padding-block:clamp(2.6rem,5vw,4.4rem) }
+.part-tech h2,.part-tech-hub > h2 { margin:0 0 1.45rem }
+.part-tech h3,.part-tech-hub h3 { font:600 1.06rem/1.35 var(--font-display); margin:0 0 .45rem; color:var(--ink-bone); letter-spacing:-.01em }
+.part-drawers { display:grid; gap:.95rem }
+.part-drawer { min-width:0; max-width:100%; background:var(--bg-bone-surface); border:1px solid var(--border-bone); border-radius:10px; transition:border-color .16s ease }
+.part-drawer:hover { border-color:#bdb5a6 }
+.part-drawer[open] { border-color:#c4bcb0 }
+.part-drawer > summary { cursor:pointer; list-style:none; padding:1.2rem 1.4rem; display:flex; align-items:center; justify-content:space-between; gap:1.1rem; border-radius:9px; transition:background-color .15s ease }
+.part-drawer > summary::-webkit-details-marker { display:none }
+.part-drawer > summary:hover { background:#faf8f4 }
+.part-drawer[open] > summary { border-bottom-left-radius:0; border-bottom-right-radius:0 }
+.part-drawer > summary:focus-visible { outline:2px solid var(--accent); outline-offset:-2px }
+.part-drawer-head { display:flex; flex-direction:column; gap:.28rem; min-width:0 }
+.part-drawer-title { font:600 1.16rem/1.3 var(--font-display); color:var(--ink-bone); letter-spacing:-.01em; text-wrap:balance }
+.part-drawer-meta { font:500 .82rem/1.4 var(--font-mono); color:var(--ink-bone-muted) }
+.part-drawer > summary::after { content:"+"; display:inline-flex; align-items:center; justify-content:center; width:1.85rem; height:1.85rem; border-radius:999px; background:#f5f2eb; font:600 1.15rem/1 var(--font-mono); color:var(--accent-text-on-bone); flex-shrink:0; transition:background-color .15s ease,color .15s ease }
+.part-drawer > summary:hover::after { background:#ede7dc }
+.part-drawer[open] > summary::after { content:"−"; background:#f3ebe2 }
+.part-drawer-body { padding:1.2rem 1.4rem 1.45rem; border-top:1px solid #ebe6dc; min-width:0 }
+.part-section-sub { color:var(--ink-bone-muted); max-width:74ch; margin:0 0 1.15rem; font-size:.98rem; line-height:1.6 }
+.part-table-wrap { max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid #e2ddd3; border-radius:8px; background:var(--bg-bone-surface); margin:.9rem 0 1rem }
+.part-table { width:100%; border-collapse:collapse; min-width:600px; font-size:.94rem; line-height:1.5; font-variant-numeric:tabular-nums }
+.part-table th,.part-table td { text-align:left; vertical-align:top; padding:.82rem 1rem; border-bottom:1px solid #ece8df }
+.part-table thead th { background:#f1ede6; color:var(--ink-bone); font:600 .78rem/1.35 var(--font-mono); letter-spacing:.04em; text-transform:uppercase; border-bottom:2px solid #c6bfb2 }
 .part-table tbody tr:last-child td { border-bottom:none }
-.part-table tbody tr:nth-child(even) { background:#faf8f4 }
+.part-table tbody tr:nth-child(even) { background:#fbfaf7 }
 .part-table td:first-child { font-weight:700; color:var(--ink-bone); white-space:nowrap }
-.part-table-note { font-size:.92rem; color:var(--ink-bone-muted); margin:.45rem 0 0; max-width:80ch; line-height:1.55 }
-.part-grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.15rem; margin-top:1.15rem }
-.part-card { background:var(--bg-bone-surface); border:1px solid var(--border-bone); border-top:3px solid var(--accent); border-radius:8px; padding:1.15rem 1.25rem; box-shadow:0 2px 10px #11141806 }
-.part-card p { margin:0; color:var(--ink-bone-muted); line-height:1.58; font-size:.96rem }
+.part-table-note { font-size:.9rem; color:var(--ink-bone-muted); margin:.6rem 0 0; max-width:78ch; line-height:1.58 }
+.part-grid-2 { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-top:.95rem }
+.part-card { background:#faf8f4; border:1px solid #e6e1d7; border-radius:8px; padding:1.1rem 1.2rem }
+.part-card p { margin:0; color:var(--ink-bone-muted); line-height:1.6; font-size:.95rem }
 .part-card strong { color:var(--ink-bone) }
-.part-faq { display:grid; gap:.75rem; margin-top:1.15rem; max-width:88ch }
-.part-faq details { background:var(--bg-bone-surface); border:1px solid var(--border-bone); border-radius:8px; transition:border-color .15s ease }
-.part-faq details[open] { border-color:var(--accent) }
-.part-faq summary { cursor:pointer; list-style:none; padding:.95rem 1.15rem; font:600 1.04rem/1.35 var(--font-display); color:var(--ink-bone); display:flex; align-items:center; justify-content:space-between; gap:1rem }
+.part-faq-band { border-top:1px solid var(--border-bone); padding-block:clamp(2.4rem,4.5vw,3.9rem) }
+.part-faq-band > h2 { margin:0 0 1.35rem }
+.part-faq { display:block; margin-top:0; max-width:82ch; border-top:1px solid var(--border-bone) }
+.part-faq details { background:transparent; border:none; border-bottom:1px solid var(--border-bone); border-radius:0; transition:background-color .15s ease }
+.part-faq details[open] { border-bottom-color:#c6bfb2 }
+.part-faq summary { cursor:pointer; list-style:none; padding:1.05rem .35rem; font:600 1.04rem/1.4 var(--font-display); color:var(--ink-bone); display:flex; align-items:center; justify-content:space-between; gap:1rem; transition:color .15s ease }
+.part-faq summary:hover { color:var(--accent-text-on-bone) }
+.part-faq summary:focus-visible { outline:2px solid var(--accent); outline-offset:2px; border-radius:4px }
 .part-faq summary::-webkit-details-marker { display:none }
-.part-faq summary::after { content:"+"; font:600 1.2rem/1 var(--font-mono); color:var(--accent-text-on-bone); flex-shrink:0 }
+.part-faq summary::after { content:"+"; font:600 1.15rem/1 var(--font-mono); color:var(--accent-text-on-bone); flex-shrink:0 }
 .part-faq details[open] summary::after { content:"−" }
-.part-faq details p { margin:0; padding:0 1.15rem 1rem; color:var(--ink-bone-muted); line-height:1.6; font-size:.96rem }
+.part-faq details p { margin:0; padding:0 1.8rem 1.15rem .35rem; color:var(--ink-bone-muted); line-height:1.65; font-size:.96rem; max-width:74ch }
 .parts-bottom { font-size:.95rem }
 @media(max-width:880px) {
  .part-split { grid-template-columns:1fr }
@@ -104,6 +124,10 @@
  .parts-links nav { gap:.6rem 1rem }
  .parts-page .btn { white-space:normal }
  .parts-page .part-quote .part-actions { gap:.6rem }
+ .part-drawer > summary { padding:1rem 1.05rem; gap:.75rem }
+ .part-drawer-body { padding:1rem 1.05rem 1.2rem }
+ .part-drawer-title { font-size:1.06rem }
+ .part-faq details p { padding:0 .35rem 1.05rem }
 }
 .lang-toggle .parts-pt { display:inline-flex; align-items:center; font:600 .76rem/1 var(--font-mono); padding-inline:.55rem; text-decoration:none; color:var(--ink-monolith-muted) }
 .lang-toggle .parts-pt:hover { background:var(--bg-monolith-hover); color:white }
