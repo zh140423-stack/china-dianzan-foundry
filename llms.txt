@@ -13,10 +13,14 @@
 ## Model-Specific Parts Catalog (EN / RU / PT-BR)
 - [Parts Directory (EN)](https://dianzanfoundry.com/parts/) | [Каталог запчастей (RU)](https://dianzanfoundry.com/ru/parts/) | [Catálogo de Peças (PT-BR)](https://dianzanfoundry.com/pt-br/)
 - Metso C106 Jaw Plates: [EN](https://dianzanfoundry.com/parts/c106/) | [RU](https://dianzanfoundry.com/ru/parts/c106/) | [PT-BR](https://dianzanfoundry.com/pt-br/c106/)
+- Metso C125 Jaw Plates: [EN](https://dianzanfoundry.com/parts/c125/) | [RU](https://dianzanfoundry.com/ru/parts/c125/) | [PT-BR](https://dianzanfoundry.com/pt-br/c125/)
 - Metso HP300 Cone Liners: [EN](https://dianzanfoundry.com/parts/hp300/) | [RU](https://dianzanfoundry.com/ru/parts/hp300/) | [PT-BR](https://dianzanfoundry.com/pt-br/hp300/)
+- Metso HP400 Cone Liners: [EN](https://dianzanfoundry.com/parts/hp400/) | [RU](https://dianzanfoundry.com/ru/parts/hp400/) | [PT-BR](https://dianzanfoundry.com/pt-br/hp400/)
 - Sandvik CH440 Cone Liners: [EN](https://dianzanfoundry.com/parts/ch440/) | [RU](https://dianzanfoundry.com/ru/parts/ch440/) | [PT-BR](https://dianzanfoundry.com/pt-br/ch440/)
 - CIS SMD-109 Jaw Plates: [EN](https://dianzanfoundry.com/parts/smd-109/) | [RU](https://dianzanfoundry.com/ru/parts/smd-109/) | [PT-BR](https://dianzanfoundry.com/pt-br/smd-109/)
+- CIS SMD-110 / SMD-110A Jaw Plates: [EN](https://dianzanfoundry.com/parts/smd-110/) | [RU](https://dianzanfoundry.com/ru/parts/smd-110/) | [PT-BR](https://dianzanfoundry.com/pt-br/smd-110/)
 - CIS KSD/KMD-1750 Cone Liners: [EN](https://dianzanfoundry.com/parts/ksd-kmd-1750/) | [RU](https://dianzanfoundry.com/ru/parts/ksd-kmd-1750/) | [PT-BR](https://dianzanfoundry.com/pt-br/ksd-kmd-1750/)
+- CIS KSD/KMD-2200 Cone Liners: [EN](https://dianzanfoundry.com/parts/ksd-kmd-2200/) | [RU](https://dianzanfoundry.com/ru/parts/ksd-kmd-2200/) | [PT-BR](https://dianzanfoundry.com/pt-br/ksd-kmd-2200/)
 - HSI Blow Bars, Crusher Hammers, Bushings, Machined Flanges, Heavy Castings (EN / RU / PT-BR).
 
 ## Alloys & Quality Control
