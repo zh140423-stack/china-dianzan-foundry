@@ -2,7 +2,7 @@
 .parts-links .container,.parts-links nav,.parts-langs,.parts-actions,.parts-top,.parts-bottom { display:flex; flex-wrap:wrap; gap:.75rem 1.3rem; align-items:center }
 .parts-links .container,.parts-top,.parts-bottom { justify-content:space-between }
 .parts-links h2 { font:700 1.28rem/1.25 var(--font-display); margin:0; color:var(--ink-primary) }
-.parts-links a,.part-more a { color:var(--accent); font-weight:600; text-decoration-thickness:1px }
+.parts-links a:not(.btn),.part-more a:not(.btn) { color:var(--accent); font-weight:600; text-decoration-thickness:1px }
 .parts-page { overflow-wrap:anywhere; color:var(--ink-primary); background:var(--bg-alt); font-family:var(--font-body) }
 .parts-page header { position:sticky; top:0; z-index:60; background:rgba(255,255,255,0.96); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); color:var(--ink-primary); border-bottom:1px solid var(--border-hairline) }
 .part-intro { background:linear-gradient(180deg,#F6F8FC 0%,#FFFFFF 100%); color:var(--ink-primary); border-bottom:1px solid var(--border-hairline); padding:clamp(1.8rem,4vw,3.9rem) 0 }
@@ -36,6 +36,7 @@
 .part-quote { scroll-margin:2rem; border:1px solid var(--border-hairline); border-top:4px solid var(--accent); border-radius:12px; background:#ffffff; padding:clamp(1.4rem,3vw,2.3rem); box-shadow:var(--shadow-card) }
 .part-quote p { color:var(--ink-muted) }
 .part-quote p:last-child { margin-bottom:0 }
+.part-quote .btn-primary { color:#ffffff }
 .part-quote .btn-ink { background:var(--ink-primary); color:#ffffff; border-color:var(--ink-primary) }
 .part-quote .btn-ink:hover { background:#1E293B; border-color:#1E293B }
 .part-quote a:not(.btn) { color:var(--accent); font-weight:600 }
